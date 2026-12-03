@@ -40,6 +40,26 @@ Schönheitsfehler: lieber weniger Fälle als erfundene Belege.
 - **Nicht gezählt:** Tode vor Handlungsbeginn, namenlose Massenopfer,
   bloß angedrohte Tode.
 
+## Warum (noch) keine 250 Opern
+
+Der Korpus ist mit Wikipedia als alleiniger Quelle weitgehend ausgeschöpft.
+Belastbare Zahlen aus dem Erweiterungsversuch:
+
+- 90 weitere Opern/Figuren aus dem Repertoire geprüft (Barock bis Gegenwart),
+  davon rund 15 % mit einem Satz, der den Tod der Figur wirklich belegt.
+  Der Rest scheitert nicht an der Oper, sondern an der Quelle: Bei Nischenopern
+  besteht der Artikel aus Werkdaten, Besetzung und Rezeption — ohne Handlung.
+- Der Massenabruf über die MediaWiki-API (`prop=extracts` mit 20 Titeln pro
+  Request) liefert leere Texte; ein Import tausender Artikel in einem Zug ist
+  damit nicht möglich.
+- Wikidata hat für Opernfiguren keine brauchbare Todesursache
+  (`P1441` + `P509` ergab 0 Treffer); der Endpoint war zudem im Ausfallmodus
+  auf 1 Request/Minute gedrosselt.
+
+Für 250 Werke braucht es daher einen anderen Textkorpus: Libretti
+(IMSLP, Wikisource) oder Opernführer-Synopsen. Das ist ein eigener
+Arbeitsschritt — die Prüfregel bleibt dieselbe: kein Fall ohne wörtlichen Beleg.
+
 ## Aufbau
 
 ```

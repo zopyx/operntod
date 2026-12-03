@@ -1,0 +1,57 @@
+[
+ {
+  "fail": true,
+  "opera": "La Didone",
+  "figure": "Didone"
+ },
+ {
+  "fail": true,
+  "opera": "Il Sant’Alessio",
+  "figure": "Alessio"
+ },
+ {
+  "fail": true,
+  "opera": "Ercole amante",
+  "figure": "Ercole"
+ },
+ {
+  "id": "r2-3",
+  "opera": "Acis and Galatea",
+  "composer": "Georg Friedrich Händel",
+  "premiere": 1718,
+  "article": "Acis and Galatea (Masque)",
+  "figure": "Acis",
+  "aliases": [
+   "Acis"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Polyphem erschlagen",
+  "lang": "de",
+  "title": "Acis and Galatea (Masque)",
+  "url": "https://de.wikipedia.org/wiki/Acis_and_Galatea_(Masque)",
+  "sentences": [
+   "Der Riese erschlägt Acis mit einem Felsblock."
+  ]
+ },
+ {
+  "fail": true,
+  "opera": "Tamerlano",
+  "figure": "Bajazet"
+ },
+ {
+  "fail": true,
+  "opera": "Alceste",
+  "figure": "Alceste"
+ },
+ {
+  "fail": true,
+  "opera": "Iphigénie en Tauride",
+  "figure": "Thoas"
+ },
+ {
+  "fail": true,
+  "opera": "Marino Faliero",
+  "figure": "Marino Faliero"
+ }
+]
