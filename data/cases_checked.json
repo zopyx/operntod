@@ -1,0 +1,3426 @@
+[
+ {
+  "id": "dido",
+  "opera": "Dido and Aeneas",
+  "composer": "Henry Purcell",
+  "premiere": 1689,
+  "article": "Dido and Aeneas",
+  "figure": "Dido",
+  "aliases": [
+   "Dido"
+  ],
+  "sex": "w",
+  "cause": "suizid",
+  "detail": "Stürzt sich in die Flammen des Scheiterhaufens",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Als Aeneas gegangen ist, spürt Dido, dass sie nicht mehr weiter leben kann, und begeht Selbstmord.",
+   "Übersetzung (PDF) (177 kB) Dido and Aeneas – Anatomie eines Selbstmords."
+  ],
+  "src": {
+   "title": "Dido and Aeneas",
+   "url": "https://de.wikipedia.org/wiki/Dido_and_Aeneas",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "seneca",
+  "opera": "L'incoronazione di Poppea",
+  "composer": "Claudio Monteverdi",
+  "premiere": 1643,
+  "article": "L’incoronazione di Poppea",
+  "figure": "Seneca",
+  "aliases": [
+   "Seneca"
+  ],
+  "sex": "m",
+  "cause": "suizid",
+  "detail": "Öffnet sich auf Neros Befehl die Adern",
+  "age": "60+",
+  "certainty": "belegt",
+  "evidence": [
+   "Dieser beschließt, Seneca den Selbstmord zu befehlen.",
+   "Als seine frühere Geliebte Drusilla erscheint, geht er zum Schein auf ein Liebesspiel ein. === Zweiter Akt === Seneca preist die Beschaulichkeit seines Landlebens, als ihm Liberto den tödlichen Befehl Nerones überbringt."
+  ],
+  "src": {
+   "title": "L’incoronazione di Poppea",
+   "url": "https://de.wikipedia.org/wiki/L%E2%80%99incoronazione_di_Poppea",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "mitridate",
+  "opera": "Mitridate, re di Ponto",
+  "composer": "Wolfgang Amadeus Mozart",
+  "premiere": 1770,
+  "article": "Mitridate, re di Ponto",
+  "figure": "Mitridate",
+  "aliases": [
+   "Mitridate"
+  ],
+  "sex": "m",
+  "cause": "suizid",
+  "detail": "Stürzt sich in sein Schwert, nachdem er sich verraten glaubt",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Basierend auf dem gleichnamigen Bühnenstück von Jean Racine handelt es sich bei der Titelfigur um König Mitridates VI.",
+   "Er lässt die Nachricht von seinem Tod verbreiten, um seine beiden Söhne auf die Probe zu stellen."
+  ],
+  "src": {
+   "title": "Mitridate, re di Ponto",
+   "url": "https://de.wikipedia.org/wiki/Mitridate,_re_di_Ponto",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "komtur",
+  "opera": "Don Giovanni",
+  "composer": "Wolfgang Amadeus Mozart",
+  "premiere": 1787,
+  "article": "Don Giovanni",
+  "figure": "Der Komtur",
+  "aliases": [
+   "Komtur",
+   "Commendatore"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Don Giovanni im Duell erstochen, kehrt als Statue zurück",
+  "age": "60+",
+  "certainty": "belegt",
+  "evidence": [
+   "Die Schlussszene zitiert überdies die Melodie der Szene des ersten Zweikampfs, die für den Komtur tödlich endet.",
+   "Der Komtur erzwingt ein Duell und wird von Don Giovanni erstochen."
+  ],
+  "src": {
+   "title": "Don Giovanni",
+   "url": "https://de.wikipedia.org/wiki/Don_Giovanni",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "dongiovanni",
+  "opera": "Don Giovanni",
+  "composer": "Wolfgang Amadeus Mozart",
+  "premiere": 1787,
+  "article": "Don Giovanni",
+  "figure": "Don Giovanni",
+  "aliases": [
+   "Don Giovanni"
+  ],
+  "sex": "m",
+  "cause": "uebernatuerlich",
+  "detail": "Von höllischen Mächten verschlungen",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Der Komtur erzwingt ein Duell und wird von Don Giovanni erstochen.",
+   "Unverändert zu den vorherigen Bearbeitungen des Don-Juan-Themas liegen die dramatischen Schwerpunkte zu Beginn der Oper, wenn Don Giovanni den Komtur tötet, und am Ende, wenn er für seine Taten bestraft wird."
+  ],
+  "src": {
+   "title": "Don Giovanni",
+   "url": "https://de.wikipedia.org/wiki/Don_Giovanni",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "euridice",
+  "opera": "Orfeo ed Euridice",
+  "composer": "Christoph Willibald Gluck",
+  "premiere": 1762,
+  "article": "Orfeo ed Euridice",
+  "figure": "Euridice",
+  "aliases": [
+   "Euridice",
+   "Eurydike"
+  ],
+  "sex": "w",
+  "cause": "uebernatuerlich",
+  "detail": "Zweiter Tod, weil Orpheus sich nach ihr umwendet",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Die für Legros ergänzte Arie „L’espoir renaît dans mon âme“ (I:4) ist hingegen eine traditionelle virtuose Abgangsarie. === Orchester === Orchesterbesetzung der italienischen Fassung Orfeo ed Euridice, Wien 1762: Holzbläser: zwei Flöten, zwei Chalumeaux, zwei Oboen, zwei Englischhörner, zwei Fagotte Blechbläser: zwei Zinken, zwei Hörner, zwei Trompeten, drei Posaunen Pauken Harfe Streicher Cembalo Orchesterbesetzung des Atto d’Orfeo aus Le feste d’Apollo, Parma 1769: Holzbläser: zwei Flöten, zwei Oboen, zwei Fagotte Blechbläser: zwei Hörner, zwei Trompeten Pauken Harfe Streicher Cembalo Orchesterbesetzung der französischen Fassung Orphée et Euridice, Paris 1774: Holzbläser: zwei Flöten, zwei Oboen, zwei Klarinetten, zwei Fagotte Blechbläser: zwei Hörner, zwei Trompeten, drei Posaunen Pauken Streicher Bühnenmusik: Oboe, Harfe Orchesterbesetzung der Fassung von Hector Berlioz, Paris 1859: Holzbläser: zwei Flöten, zwei Oboen, zwei Klarinetten, zwei Fagotte Blechbläser: zwei Hörner, zwei Cornets à pistons, zwei Trompeten, drei Posaunen Pauken Harfe Streicher Bühnenmusik: Oboe, Klarinette, Harfe, Streicher (solistisch) === Musiknummern Wien 1762 === Die Wiener Fassung von 1762 enthält die folgenden Musikstücke (deutsche Textanfänge nach der Übersetzung bei Opera-Guide): Ouvertüre Erster Akt Szene 1 Chor und Solo (Hirten und Nymphen, Orpheus): „Ah, se intorno a quest’urna funesta“ – „O wenn in diesen dunklen Hainen“ Rezitativ (Orfeo): „Basta, basta, o compagni“ – „O Freunde, dieses Klagen vermehrt nur meine Leiden!“ Ballett: Larghetto Chor (Hirten und Nymphen): „Ah, se intorno a quest’urna funesta“ – „O wenn in diesen dunklen Hainen“ Arie (Orfeo): „Chiamo il mio ben così“ – „So klag’ ich ihren Tod“ Rezitativ (Orfeo): „Euridice, Euridice, ombra cara“ – „Eurydike, Eurydike!",
+   "Che ascoltai?“ – „Wie, ich soll sie wiedersehn?“ Zweiter Akt Szene 1 Ballett: Maestoso Chor (Furien und Geister): „Chi mai dell’Erebo fra le caligini“ – „Wer ist der Sterbliche“ Übernahme aus Don Juan, Nr. 15: Allegro non troppo Ballett: Presto Chor (Furien und Geister): „Chi mai dell’Erebo fra le caligini“ – „Wer ist der Sterbliche“ Ballett: Maestoso Solo und Chor (Orfeo, Furien und Geister): „Deh placatevi con me“ – „Ach, erbarmet, erbarmet euch mein!“ Chor (Furien und Geister): „Misero giovane, che vuoi, che mediti“ – „Jammernder Sterblicher, was willst, was suchst du hier?“ Arie (Orfeo): „Mille pene“ – „Tausend Qualen, drohende Schatten“ Chor (Furien und Geister): „Ah, quale incognito affetto flebile“ – „Welch ungewohnter Trieb“ Arie (Orfeo): „Men tiranne“ – „Todesgötter, höret gnädig“ Chor (Furien und Geister): „Ah, quale incognito affetto flebile“ – „Sein sanftes Trauerlied“ Szene 2 Ballett: Andante Arioso (Orfeo, Chor): „Che puro ciel“ – „Welch reiner Himmel deckt diesen Ort!“ Übernahme aus Ezio (Prag 1750), Nr. 7: Arie des Massimo „Se povero il ruscello“ Chor (Helden und Heldinnen): „Vieni a’ regni del riposo“ – „Komm ins Reich beglückter Schatten“ Ballett: Andante Rezitativ und Chor (Orfeo, Helden und Heldinnen): „Anime avventurose“ – „O sel’ge, beglückte Schatten“ Chor (Helden und Heldinnen): „Torna, o bella, al tuo consorte“ – „Aus dem Reich beglückter Schatten“ Dritter Akt Szene 1 Rezitativ (Orfeo, Euridice): „Vieni, segui i miei passi“ – „So komm, Eurydike, folge mir“ Duett (Orfeo, Euridice): „Vieni appaga il tuo consorte“ – „Komm, und vertrau meiner Treue!“ Rezitativ (Euridice): „Qual vita è questa mai“ – „Ach, warum bleibet er“ Arie (Euridice): „Che fiero momento“ – „Welch grausame Wandlung“ Rezitativ (Orfeo, Euridice): „Ecco in nuovo tormento!“ – „Ach, nun erneut sich mein Jammer!“ Arie (Orfeo): „Che farò senza Euridice?“ – „Ach, ich habe sie verloren“ Übernahme aus L’ivrogne corrigé, Nr. 5: Arie des Cléon „Avec nous il prit naissance“ Rezitativ (Orfeo): „Ah finisca, e per sempre“ – „So mag der tiefe Schmerz mit meinem Leben enden!“ Szene 2 Rezitativ (Amore, Orfeo, Euridice): „Orfeo, che fai?“ – „Halt ein! was tust du?“ Szene 3 Ballett: Maestoso Ballett: (Grazioso) – Allegro – Andante – Allegro Soli und Chor (Orfeo, Amore, Euridice, Hirten und Hirtinnen): „Trionfi Amore“ – „Triumph sei Amor“ === Musiknummern Paris 1774 === Die Pariser Fassung von 1774 enthält die folgenden Musikstücke: Erster Akt Szene 1 Chor (Orphée, Hirten und Hirtinnen): „Ah!"
+  ],
+  "src": {
+   "title": "Orfeo ed Euridice",
+   "url": "https://de.wikipedia.org/wiki/Orfeo_ed_Euridice",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "kaspar",
+  "opera": "Der Freischütz",
+  "composer": "Carl Maria von Weber",
+  "premiere": 1821,
+  "article": "Der Freischütz",
+  "figure": "Kaspar",
+  "aliases": [
+   "Kaspar"
+  ],
+  "sex": "m",
+  "cause": "uebernatuerlich",
+  "detail": "Von der letzten, dem Teufel geweihten Kugel getroffen",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Die Jäger besingen die Freuden der Jagd (Jägerchor: Was gleicht wohl auf Erden dem Jägervergnügen), Kaspar hat sich in einem Baum versteckt.",
+   "Doch das Erscheinen des Eremiten bei Agathe hat die siebte Freikugel umgelenkt: Nicht Agathe, sondern Kaspar wird tödlich getroffen."
+  ],
+  "src": {
+   "title": "Der Freischütz",
+   "url": "https://de.wikipedia.org/wiki/Der_Freisch%C3%BCtz",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "norma",
+  "opera": "Norma",
+  "composer": "Vincenzo Bellini",
+  "premiere": 1831,
+  "article": "Norma (Oper)",
+  "figure": "Norma",
+  "aliases": [
+   "Norma"
+  ],
+  "sex": "w",
+  "cause": "suizid",
+  "detail": "Besteigt mit Pollione den Scheiterhaufen",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Doch als sich herausstellt, dass Adalgisa von Pollione spricht und dieser im gleichen Moment erscheint, bricht Norma in Wut aus, und es kommt zu einer furchtbaren Szene zwischen den dreien.",
+   "Sehr selten haben sich Mezzosoprane an diese schon für Soprane anstrengende Rolle herangewagt, wie in den 1970er Jahren Shirley Verrett (selten) oder 2013 Cecilia Bartoli. ==== Adalgisa ==== Die Partie der Adalgisa ist im Original ein „normaler“ Sopran und wird in den Duetten mit Norma in die gleiche Höhe geführt, aber im Gegensatz zu Norma nie in für einen Sopran ungewöhnliche Tiefen."
+  ],
+  "src": {
+   "title": "Norma (Oper)",
+   "url": "https://de.wikipedia.org/wiki/Norma_(Oper)",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "pollione",
+  "opera": "Norma",
+  "composer": "Vincenzo Bellini",
+  "premiere": 1831,
+  "article": "Norma (Oper)",
+  "figure": "Pollione",
+  "aliases": [
+   "Pollione"
+  ],
+  "sex": "m",
+  "cause": "suizid",
+  "detail": "Besteigt mit Norma den Scheiterhaufen",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Als der verzweifelte Pollione ihr den Dolch entreißen will, ruft sie die Gallier zusammen und lässt einen Scheiterhaufen errichten für eine Priesterin, die das Keuschheitsgebot gebrochen habe.",
+   "Doch als sich herausstellt, dass Adalgisa von Pollione spricht und dieser im gleichen Moment erscheint, bricht Norma in Wut aus, und es kommt zu einer furchtbaren Szene zwischen den dreien."
+  ],
+  "src": {
+   "title": "Norma (Oper)",
+   "url": "https://de.wikipedia.org/wiki/Norma_(Oper)",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "arturo",
+  "opera": "Lucia di Lammermoor",
+  "composer": "Gaetano Donizetti",
+  "premiere": 1835,
+  "article": "Lucia di Lammermoor",
+  "figure": "Arturo",
+  "aliases": [
+   "Arturo"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Lucia in der Hochzeitsnacht erstochen",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Enrico fürchtet um seine Macht und ist wütend, dass seine Schwester Lucia sich weigert, Arturo Bucklaw zu heiraten, den Enrico als seinen einzigen möglichen Retter aus einer Notsituation ansieht.",
+   "Doch da mischt sich Normanno ein und berichtet, er habe beobachtet, dass sich Lucia seit einiger Zeit heimlich im Wald mit einem Mann treffe, der ihr das Leben gerettet habe."
+  ],
+  "src": {
+   "title": "Lucia di Lammermoor",
+   "url": "https://de.wikipedia.org/wiki/Lucia_di_Lammermoor",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "lucia",
+  "opera": "Lucia di Lammermoor",
+  "composer": "Gaetano Donizetti",
+  "premiere": 1835,
+  "article": "Lucia di Lammermoor",
+  "figure": "Lucia",
+  "aliases": [
+   "Lucia"
+  ],
+  "sex": "w",
+  "cause": "natur",
+  "detail": "Stirbt nach dem Wahnsinnsanfall",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Die Basis dazu liefert das Libretto Cammaranos: Die Figur der sensiblen und zerbrechlichen Lucia und ihre Liebe zu Edgardo ist eingebettet in die Grundkonstellation einer an Romeo und Julia erinnernden Familienfehde, und in eine für die Schauerromantik typische, etwas morbide Gruselstimmung mit Erzählungen von Mord und Geistern, fatalen Schwüren und Flüchen, Gräbern, Wahnsinn und Selbstmord.",
+   "Trotz einer Starbesetzung mit Henriette Sontag als Lucia, sowie Rosmunda Pisaroni und Domenico Donzelli hatte dieses Werk keinen Erfolg."
+  ],
+  "src": {
+   "title": "Lucia di Lammermoor",
+   "url": "https://de.wikipedia.org/wiki/Lucia_di_Lammermoor",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "annabolena",
+  "opera": "Anna Bolena",
+  "composer": "Gaetano Donizetti",
+  "premiere": 1830,
+  "article": "Anna Bolena",
+  "figure": "Anna Bolena",
+  "aliases": [
+   "Anna Bolena",
+   "Bolena"
+  ],
+  "sex": "w",
+  "cause": "hinrichtung",
+  "detail": "Wird im Tower hingerichtet",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Die Mühe hatte sich gelohnt: Mit Anna Bolena, seiner 35.",
+   "Dezember 1830 bescherte ihm einen Triumph und machte ihn zum führenden Komponisten des italienischen Musiktheaters neben Bellini, dessen Oper La sonnambula ebenfalls mit Pasta und dem Tenor Rubini einige Monate später in der gleichen Spielzeit und am selben Theater uraufgeführt wurde."
+  ],
+  "src": {
+   "title": "Anna Bolena",
+   "url": "https://de.wikipedia.org/wiki/Anna_Bolena",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "mariastuarda",
+  "opera": "Maria Stuarda",
+  "composer": "Gaetano Donizetti",
+  "premiere": 1835,
+  "article": "Maria Stuarda",
+  "figure": "Maria Stuarda",
+  "aliases": [
+   "Maria Stuarda"
+  ],
+  "sex": "w",
+  "cause": "hinrichtung",
+  "detail": "Wird enthauptet",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Talbot und die Höflinge bitten Elisabetta, an diesem Freudentag der gefangenen Maria Stuarda wieder die Freiheit zu schenken.",
+   "Einzig und allein Cecil, der Baron von Burleigh, ist von unerbittlichem Hass gegen Maria erfüllt und fordert ihren Tod."
+  ],
+  "src": {
+   "title": "Maria Stuarda",
+   "url": "https://de.wikipedia.org/wiki/Maria_Stuarda",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "devereux",
+  "opera": "Roberto Devereux",
+  "composer": "Gaetano Donizetti",
+  "premiere": 1837,
+  "article": "Roberto Devereux",
+  "figure": "Roberto Devereux",
+  "aliases": [
+   "Roberto",
+   "Devereux"
+  ],
+  "sex": "m",
+  "cause": "hinrichtung",
+  "detail": "Wird hingerichtet",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Doch zu spät: Ein Kanonenschuss verkündet Robertos Tod.",
+   "Doch Nottingham erklärt, dass er sie zurückgehalten habe, weil er Robertos Tod wollte."
+  ],
+  "src": {
+   "title": "Roberto Devereux",
+   "url": "https://de.wikipedia.org/wiki/Roberto_Devereux",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "gennaro",
+  "opera": "Lucrezia Borgia",
+  "composer": "Gaetano Donizetti",
+  "premiere": 1833,
+  "article": "Lucrezia Borgia (Oper)",
+  "figure": "Gennaro",
+  "aliases": [
+   "Gennaro"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von der eigenen Mutter unwissentlich vergiftet",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Zu spät erkennt sie, dass Gennaro entgegen ihrem Wunsch nicht geflohen ist, sondern sich ebenfalls unter den Vergifteten befindet.",
+   "Gennaro lehnt jede Belohnung dafür ab und Lucrezia schöpft Hoffnung, doch Alfonso zwingt sie, eigenhändig Gennaro den vergifteten „Borgia-Wein“ einzuschenken."
+  ],
+  "src": {
+   "title": "Lucrezia Borgia (Oper)",
+   "url": "https://de.wikipedia.org/wiki/Lucrezia_Borgia_(Oper)",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "lucrezia",
+  "opera": "Lucrezia Borgia",
+  "composer": "Gaetano Donizetti",
+  "premiere": 1833,
+  "article": "Lucrezia Borgia (Oper)",
+  "figure": "Lucrezia Borgia",
+  "aliases": [
+   "Lucrezia"
+  ],
+  "sex": "w",
+  "cause": "suizid",
+  "detail": "Trinkt das Gift, das sie selbst bereitete",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Da erscheint Lucrezia und erklärt triumphierend, dass sie aus Rache für die in Venedig erfahrenen Beleidigungen den Wein vergiftet habe.",
+   "Gennaro lehnt jede Belohnung dafür ab und Lucrezia schöpft Hoffnung, doch Alfonso zwingt sie, eigenhändig Gennaro den vergifteten „Borgia-Wein“ einzuschenken."
+  ],
+  "src": {
+   "title": "Lucrezia Borgia (Oper)",
+   "url": "https://de.wikipedia.org/wiki/Lucrezia_Borgia_(Oper)",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "riccardo",
+  "opera": "I puritani",
+  "composer": "Vincenzo Bellini",
+  "premiere": 1835,
+  "article": "I puritani",
+  "figure": "Riccardo",
+  "aliases": [
+   "Riccardo"
+  ],
+  "sex": "m",
+  "cause": "suizid",
+  "detail": "Tötet sich, als er Elvira verloren glaubt",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Doch da erscheinen die Wachen und Riccardo, um Arturo gefangen zu nehmen und verkünden ihm das Todesurteil.",
+   "Giorgio versucht ihm klarzumachen, dass Elvira nur eine Hoffnung auf Gesundheit habe, wenn Arturo lebt, und dass Riccardo es ewig bereuen werde, wenn er ihr das Leben zerstöre („Se tra il buio un fantasma vedrai“)."
+  ],
+  "src": {
+   "title": "I puritani",
+   "url": "https://de.wikipedia.org/wiki/I_puritani",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "raoul",
+  "opera": "Les Huguenots",
+  "composer": "Giacomo Meyerbeer",
+  "premiere": 1836,
+  "article": "Les Huguenots",
+  "figure": "Raoul",
+  "aliases": [
+   "Raoul"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Wird im Bartholomäus-Massaker getötet",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Anders als in den Opern Wagners, wo der Tod der Heldinnen fast immer ein hehrer Opfertod ist, gleichsam eine Apotheose, stellt diese Szene das Sterben von Valentine und Raoul fast beiläufig als „Kollateralschaden“ dar.",
+   "Von manchen Autoren wurde dieses Ende als eine geradezu „moderne“ Darstellung eines sinnlosen Todes auf der Opernbühne verstanden; es darf jedoch nicht übersehen werden, dass letztlich gerade Raoul es ist, der – von Valentine angefleht zu schweigen – durch seinen „heroischen“ Ruf „Huguenot!“ die Aufmerksamkeit der katholischen Soldaten auf sich lenkt."
+  ],
+  "src": {
+   "title": "Les Huguenots",
+   "url": "https://de.wikipedia.org/wiki/Les_Huguenots",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "valentine",
+  "opera": "Les Huguenots",
+  "composer": "Giacomo Meyerbeer",
+  "premiere": 1836,
+  "article": "Les Huguenots",
+  "figure": "Valentine",
+  "aliases": [
+   "Valentine",
+   "Valentina"
+  ],
+  "sex": "w",
+  "cause": "mord",
+  "detail": "Stirbt im Massaker an Raouls Seite",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Anders als in den Opern Wagners, wo der Tod der Heldinnen fast immer ein hehrer Opfertod ist, gleichsam eine Apotheose, stellt diese Szene das Sterben von Valentine und Raoul fast beiläufig als „Kollateralschaden“ dar.",
+   "Von manchen Autoren wurde dieses Ende als eine geradezu „moderne“ Darstellung eines sinnlosen Todes auf der Opernbühne verstanden; es darf jedoch nicht übersehen werden, dass letztlich gerade Raoul es ist, der – von Valentine angefleht zu schweigen – durch seinen „heroischen“ Ruf „Huguenot!“ die Aufmerksamkeit der katholischen Soldaten auf sich lenkt."
+  ],
+  "src": {
+   "title": "Les Huguenots",
+   "url": "https://de.wikipedia.org/wiki/Les_Huguenots",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "marcel",
+  "opera": "Les Huguenots",
+  "composer": "Giacomo Meyerbeer",
+  "premiere": 1836,
+  "article": "Les Huguenots",
+  "figure": "Marcel",
+  "aliases": [
+   "Marcel"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Fällt im Massaker",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Nachdem Raoul verneint hat, berichtet Marcel, dass Nevers, der ihm im Kampf gegen die Meuchelmörder beistehen wollte, von diesen umgebracht wurde.",
+   "Die sich weigernden Frauen werden gnadenlos von den Katholiken ermordet."
+  ],
+  "src": {
+   "title": "Les Huguenots",
+   "url": "https://de.wikipedia.org/wiki/Les_Huguenots",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "jean",
+  "opera": "Le prophète",
+  "composer": "Giacomo Meyerbeer",
+  "premiere": 1849,
+  "article": "Le prophète",
+  "figure": "Jean",
+  "aliases": [
+   "Jean",
+   "Johann"
+  ],
+  "sex": "m",
+  "cause": "unfall",
+  "detail": "Stirbt beim Einsturz des Palastes",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Erst jetzt erkennt Berthe in Jean den Propheten, verflucht ihn und ersticht sich.",
+   "Lager der Wiedertäufer Nach dem fehlgeschlagenen Angriff auf Münster meutern Soldaten des Heeres der Wiedertäufer gegen Jean, beschimpfen ihn als falschen Propheten (« faux prophète ») und verlangen seinen Tod."
+  ],
+  "src": {
+   "title": "Le prophète",
+   "url": "https://de.wikipedia.org/wiki/Le_proph%C3%A8te",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "fides",
+  "opera": "Le prophète",
+  "composer": "Giacomo Meyerbeer",
+  "premiere": 1849,
+  "article": "Le prophète",
+  "figure": "Fidès",
+  "aliases": [
+   "Fidès",
+   "Fides"
+  ],
+  "sex": "w",
+  "cause": "unfall",
+  "detail": "Stirbt mit Jean in den Flammen",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "In einer Rede an das Volk bietet er seinen Tod an, falls er doch der Sohn von Fidès sei.",
+   "Jan van Leidens Mutter, eine der Hauptfiguren der Oper, war nicht Fidès, sondern Alit Bockel, die bereits 1521 starb."
+  ],
+  "src": {
+   "title": "Le prophète",
+   "url": "https://de.wikipedia.org/wiki/Le_proph%C3%A8te",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "senta",
+  "opera": "Der fliegende Holländer",
+  "composer": "Richard Wagner",
+  "premiere": 1843,
+  "article": "Der fliegende Holländer",
+  "figure": "Senta",
+  "aliases": [
+   "Senta"
+  ],
+  "sex": "w",
+  "cause": "suizid",
+  "detail": "Stürzt sich von der Klippe ins Meer",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Doch Senta setzt ihm nach, verkündet nochmals laut, ihm treu […] bis zum Tod zu sein, und stürzt sich von dem Felsen ins Meer.",
+   "Verlag Peter Lang, Frankfurt/M. – Berlin – Bern – New York – Paris – Wien 1993, ISBN 3-631-45891-6 == Aufnahmen == George London (Holländer), Leonie Rysanek (Senta), Giorgio Tozzi (Daland), Karl Liebl (Erik), Rosalind Elias (Mary), Richard Lewis (Steuermann), Orchestra and Chorus of the Royal Opera House Covent Garden, Dirigent: Antal Doráti (Decca 1962) Theo Adam (Holländer), Anja Silja (Senta), Martti Talvela (Daland), Ernst Kozub (Erik), Annelies Burmeister (Mary), Gerhard Unger (Steuermann), BBC Chorus, New Philharmonia Orchestra London, Dirigent: Otto Klemperer (EMI 1968) Thomas Stewart (Holländer), Gwyneth Jones (Senta), Karl Ridderbusch (Daland), Hermin Esser (Erik), Sieglinde Wagner (Mary), Harald Ek (Steuermann), Chor und Orchester der Bayreuther Festspiele 1971, Dirigent: Karl Böhm (DGG) Alfred Muff (Holländer), Ingrid Haubold (Senta), Erich Knodt (Daland), Peter Seiffert (Erik), Jörg Hering (Steuermann), Marga Schiml (Mary), Budapest Radio Chorus, ORF-Sinfonieorchester, Dirigent: Pinchas Steinberg (Naxos 1993) Pariser Urfassung von 1841: Terje Stensvold (Holländer), Astrid Weber (Senta), Franz-Josef Selig (Donald), Jörg Dürmüller (Georg), Simone Schröder (Mary), Kobie van Rensburg (Steuermann), WDR Rundfunkchor Köln, Prager Kammerchor, Cappella Coloniensis, Dirigent: Bruno Weil (DHM 2004) Harry Kupfer (Inszenierung und Regie), Simon Estes (Holländer), Lisbeth Balslev (Senta), Matti Salminen (Daland), Robert Schunk (Erik), Anny Schlemm (Mary), Graham Clark (Steuermann Dalands), Orchester, Chor und Sonderchor der Bayreuther Festspiele 1978, Dirigent: Woldemar Nelsson."
+  ],
+  "src": {
+   "title": "Der fliegende Holländer",
+   "url": "https://de.wikipedia.org/wiki/Der_fliegende_Holl%C3%A4nder",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "elisabeth",
+  "opera": "Tannhäuser",
+  "composer": "Richard Wagner",
+  "premiere": 1845,
+  "article": "Tannhäuser und der Sängerkrieg auf Wartburg",
+  "figure": "Elisabeth",
+  "aliases": [
+   "Elisabeth"
+  ],
+  "sex": "w",
+  "cause": "natur",
+  "detail": "Stirbt aus Kummer und Entsagung",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Tannhäuser bricht auf Elisabeths Bahre zusammen und stirbt, mit seinen letzten Worten Elisabeth um Hilfe bei Gott bittend.",
+   "Akt (Tannhäusers Pilgerfahrt) und ließ am Schluss Venus noch einmal auftreten und den Leichenzug der Elisabeth szenisch aufführen."
+  ],
+  "src": {
+   "title": "Tannhäuser und der Sängerkrieg auf Wartburg",
+   "url": "https://de.wikipedia.org/wiki/Tannh%C3%A4user_und_der_S%C3%A4ngerkrieg_auf_Wartburg",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "tannhaeuser",
+  "opera": "Tannhäuser",
+  "composer": "Richard Wagner",
+  "premiere": 1845,
+  "article": "Tannhäuser und der Sängerkrieg auf Wartburg",
+  "figure": "Tannhäuser",
+  "aliases": [
+   "Tannhäuser"
+  ],
+  "sex": "m",
+  "cause": "natur",
+  "detail": "Bricht über Elisabeths Bahre tot zusammen",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Tannhäuser bricht auf Elisabeths Bahre zusammen und stirbt, mit seinen letzten Worten Elisabeth um Hilfe bei Gott bittend.",
+   "Akt (Tannhäusers Pilgerfahrt) und ließ am Schluss Venus noch einmal auftreten und den Leichenzug der Elisabeth szenisch aufführen."
+  ],
+  "src": {
+   "title": "Tannhäuser und der Sängerkrieg auf Wartburg",
+   "url": "https://de.wikipedia.org/wiki/Tannh%C3%A4user_und_der_S%C3%A4ngerkrieg_auf_Wartburg",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "telramund",
+  "opera": "Lohengrin",
+  "composer": "Richard Wagner",
+  "premiere": 1850,
+  "article": "Lohengrin",
+  "figure": "Friedrich von Telramund",
+  "aliases": [
+   "Telramund"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Lohengrin im Gottesgericht erschlagen",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "In diesem Moment dringt Telramund in das Gemach ein.",
+   "Es kommt zu einem Kampf, in dessen Verlauf Telramund vom Fremden erschlagen wird."
+  ],
+  "src": {
+   "title": "Lohengrin",
+   "url": "https://de.wikipedia.org/wiki/Lohengrin",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "tristan",
+  "opera": "Tristan und Isolde",
+  "composer": "Richard Wagner",
+  "premiere": 1865,
+  "article": "Tristan und Isolde (Oper)",
+  "figure": "Tristan",
+  "aliases": [
+   "Tristan"
+  ],
+  "sex": "m",
+  "cause": "natur",
+  "detail": "Stirbt an der unheilbaren Wunde",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Tristan stürzt in ihre Arme, und beide versichern einander ihrer grenzenlosen Liebe, die selbst der Tod nicht beenden könne.",
+   "Dann aber stellt sich Tristan der Realität und fasst den Entschluss, Isolde um ihrer beider Geheimnis willen in das „Wunderreich der Nacht“, in den Tod, vorauszugehen."
+  ],
+  "src": {
+   "title": "Tristan und Isolde (Oper)",
+   "url": "https://de.wikipedia.org/wiki/Tristan_und_Isolde_(Oper)",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "isolde",
+  "opera": "Tristan und Isolde",
+  "composer": "Richard Wagner",
+  "premiere": 1865,
+  "article": "Tristan und Isolde (Oper)",
+  "figure": "Isolde",
+  "aliases": [
+   "Isolde"
+  ],
+  "sex": "w",
+  "cause": "natur",
+  "detail": "Liebestod über Tristans Leiche",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Sie ertrinkt „in des Welt-Atems wehendem All“ – „ertrinken, versinken, unbewusst – höchste Lust!“ sind Isoldes letzte Worte.",
+   "Dann aber stellt sich Tristan der Realität und fasst den Entschluss, Isolde um ihrer beider Geheimnis willen in das „Wunderreich der Nacht“, in den Tod, vorauszugehen."
+  ],
+  "src": {
+   "title": "Tristan und Isolde (Oper)",
+   "url": "https://de.wikipedia.org/wiki/Tristan_und_Isolde_(Oper)",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "melot",
+  "opera": "Tristan und Isolde",
+  "composer": "Richard Wagner",
+  "premiere": 1865,
+  "article": "Tristan und Isolde (Oper)",
+  "figure": "Melot",
+  "aliases": [
+   "Melot"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Kurwenal im Kampf getötet",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Ungeachtet der Warnung Brangänes vor Tristans Freund Melot, der den Liebenden nachspioniere, löscht Isolde selbst die Fackel, womit sie dem Geliebten das vereinbarte Zeichen zu kommen gibt.",
+   "Tristan stürzt in ihre Arme, und beide versichern einander ihrer grenzenlosen Liebe, die selbst der Tod nicht beenden könne."
+  ],
+  "src": {
+   "title": "Tristan und Isolde (Oper)",
+   "url": "https://de.wikipedia.org/wiki/Tristan_und_Isolde_(Oper)",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "kurwenal",
+  "opera": "Tristan und Isolde",
+  "composer": "Richard Wagner",
+  "premiere": 1865,
+  "article": "Tristan und Isolde (Oper)",
+  "figure": "Kurwenal",
+  "aliases": [
+   "Kurwenal"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Fällt im Kampf um Tristan",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Tristan dringt auf ihn ein, verteidigt sich aber nicht und sinkt, von Melot schwer verwundet, in Kurwenals Arme.",
+   "Dann aber stellt sich Tristan der Realität und fasst den Entschluss, Isolde um ihrer beider Geheimnis willen in das „Wunderreich der Nacht“, in den Tod, vorauszugehen."
+  ],
+  "src": {
+   "title": "Tristan und Isolde (Oper)",
+   "url": "https://de.wikipedia.org/wiki/Tristan_und_Isolde_(Oper)",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "rienzi",
+  "opera": "Rienzi",
+  "composer": "Richard Wagner",
+  "premiere": 1842,
+  "article": "Rienzi",
+  "figure": "Cola Rienzi",
+  "aliases": [
+   "Rienzi"
+  ],
+  "sex": "m",
+  "cause": "unfall",
+  "detail": "Stirbt im brennenden Kapitol",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Rienzi tritt auf, schlagartig erstirbt der Tumult.",
+   "Sie wollen ihr eigenes Heer von außen an die Stadt heranführen und gleichzeitig Rienzi beim bevorstehenden Friedensfest ermorden."
+  ],
+  "src": {
+   "title": "Rienzi",
+   "url": "https://de.wikipedia.org/wiki/Rienzi",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "siegmund",
+  "opera": "Die Walküre",
+  "composer": "Richard Wagner",
+  "premiere": 1870,
+  "article": "Die Walküre",
+  "figure": "Siegmund",
+  "aliases": [
+   "Siegmund"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Hunding im Kampf getötet",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Siegmund fällt, da Wotans Speer sein Schwert zerschlägt.",
+   "Sie erscheint Siegmund in der vierten Szene des zweiten Akts, der sogenannten Todesverkündung."
+  ],
+  "src": {
+   "title": "Die Walküre",
+   "url": "https://de.wikipedia.org/wiki/Die_Walk%C3%BCre",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "hunding",
+  "opera": "Die Walküre",
+  "composer": "Richard Wagner",
+  "premiere": 1870,
+  "article": "Die Walküre",
+  "figure": "Hunding",
+  "aliases": [
+   "Hunding"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Wotan mit einem Blick getötet",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Als Brünnhilde schließlich von Wotan den Auftrag erhält, das Kampfeslos zu Gunsten Hundings zu wenden, ist sie niedergeschlagen.",
+   "Sie erscheint Siegmund in der vierten Szene des zweiten Akts, der sogenannten Todesverkündung."
+  ],
+  "src": {
+   "title": "Die Walküre",
+   "url": "https://de.wikipedia.org/wiki/Die_Walk%C3%BCre",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "sieglinde",
+  "opera": "Die Walküre",
+  "composer": "Richard Wagner",
+  "premiere": 1870,
+  "article": "Die Walküre",
+  "figure": "Sieglinde",
+  "aliases": [
+   "Sieglinde"
+  ],
+  "sex": "w",
+  "cause": "natur",
+  "detail": "Stirbt bei der Geburt Siegfrieds",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Tief gerührt stellt sie fest, dass Siegmund nur an Sieglinde hängt und nichts von den Wonnen Walhalls, dem Traum aller Helden, wissen will.",
+   "Sie erscheint Siegmund in der vierten Szene des zweiten Akts, der sogenannten Todesverkündung."
+  ],
+  "src": {
+   "title": "Die Walküre",
+   "url": "https://de.wikipedia.org/wiki/Die_Walk%C3%BCre",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "fafner",
+  "opera": "Siegfried",
+  "composer": "Richard Wagner",
+  "premiere": 1876,
+  "article": "Siegfried (Oper)",
+  "figure": "Fafner",
+  "aliases": [
+   "Fafner"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Siegfried erstochen",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Alberich hält Wacht vor Fafners Höhle, der „Neidhöhle“, den Tag herbei sehnend, da sein über den Ring verhängter Fluch sich an Fafner erfüllen wird."
+  ],
+  "src": {
+   "title": "Siegfried (Oper)",
+   "url": "https://de.wikipedia.org/wiki/Siegfried_(Oper)",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "mime",
+  "opera": "Siegfried",
+  "composer": "Richard Wagner",
+  "premiere": 1876,
+  "article": "Siegfried (Oper)",
+  "figure": "Mime",
+  "aliases": [
+   "Mime"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Siegfried erschlagen",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Dieser versucht, den aufgebrachten Niblung zu beschwichtigen: Wotan erklärt seinen Verzicht auf den Ring; Gefahr drohe Alberich weder von Siegfrieds Schwert Nothung noch von Wotans Speer, vielmehr von der Hinterlist seines eigenen Bruders Mime.",
+   "Alberich hält Wacht vor Fafners Höhle, der „Neidhöhle“, den Tag herbei sehnend, da sein über den Ring verhängter Fluch sich an Fafner erfüllen wird."
+  ],
+  "src": {
+   "title": "Siegfried (Oper)",
+   "url": "https://de.wikipedia.org/wiki/Siegfried_(Oper)",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "siegfried",
+  "opera": "Götterdämmerung",
+  "composer": "Richard Wagner",
+  "premiere": 1876,
+  "article": "Götterdämmerung",
+  "figure": "Siegfried",
+  "aliases": [
+   "Siegfried"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Hagen hinterrücks erstochen",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Jetzt erscheint Brünnhilde und befiehlt, einen Scheiterhaufen am Rande des Rheins zu errichten, in dessen Flammen Siegfried, sie selbst und Grane verbrannt werden sollen.",
+   "Ursprünglich lautete der Titel: Siegfrieds Tod."
+  ],
+  "src": {
+   "title": "Götterdämmerung",
+   "url": "https://de.wikipedia.org/wiki/G%C3%B6tterd%C3%A4mmerung",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "bruennhilde",
+  "opera": "Götterdämmerung",
+  "composer": "Richard Wagner",
+  "premiere": 1876,
+  "article": "Götterdämmerung",
+  "figure": "Brünnhilde",
+  "aliases": [
+   "Brünnhilde",
+   "Brunnhilde"
+  ],
+  "sex": "w",
+  "cause": "suizid",
+  "detail": "Stürzt sich in Siegfrieds Scheiterhaufen",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Akt, Wotan zu Brünnhilde: „Vom Niblung jüngst vernahm ich die Mär, dass ein Weib der Zwerg bewältigt, des Gunst Gold ihm erzwang: des Hasses Frucht hegt eine Frau, des Neides Kraft kreisst ihr im Schoss […]“).",
+   "Das Geschwisterpaar erkennt den verschlagenen Hagen neidlos als Ratgeber an."
+  ],
+  "src": {
+   "title": "Götterdämmerung",
+   "url": "https://de.wikipedia.org/wiki/G%C3%B6tterd%C3%A4mmerung",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "hagen",
+  "opera": "Götterdämmerung",
+  "composer": "Richard Wagner",
+  "premiere": 1876,
+  "article": "Götterdämmerung",
+  "figure": "Hagen",
+  "aliases": [
+   "Hagen"
+  ],
+  "sex": "m",
+  "cause": "uebernatuerlich",
+  "detail": "Von den Rheintöchtern in die Tiefe gezogen",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Das Geschwisterpaar erkennt den verschlagenen Hagen neidlos als Ratgeber an.",
+   "Gunther stellt sich ihm in den Weg, doch Hagen erschlägt ihn und „greift nach Siegfrieds Hand; diese hebt sich drohend empor“."
+  ],
+  "src": {
+   "title": "Götterdämmerung",
+   "url": "https://de.wikipedia.org/wiki/G%C3%B6tterd%C3%A4mmerung",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "titurel",
+  "opera": "Parsifal",
+  "composer": "Richard Wagner",
+  "premiere": 1882,
+  "article": "Parsifal",
+  "figure": "Titurel",
+  "aliases": [
+   "Titurel"
+  ],
+  "sex": "m",
+  "cause": "natur",
+  "detail": "Stirbt, als Amfortas den Gral enthüllt",
+  "age": "60+",
+  "certainty": "belegt",
+  "evidence": [
+   "Nachdem Klingsor mittels seines Zaubergartens mehrere Ritter verführt und so der Gralsgemeinschaft abspenstig gemacht hat, beschließt Titurels Sohn Amfortas, zugleich dessen Nachfolger als Gralskönig, mit dem heiligen Speer bewaffnet gegen Klingsor in den Kampf zu ziehen.",
+   "Er unterliegt jedoch Kundrys Verführungskünsten und verliert so den Speer an Klingsor, der ihm mit dem (vergifteten) Speer eine Wunde schlägt, an welcher er seitdem entsetzlich leidet, denn die Wunde schließt sich nicht mehr: Mit jeder neuen Enthüllung des Grals, wodurch die gesamte Ritterschaft genährt wird, bricht sie von neuem auf."
+  ],
+  "src": {
+   "title": "Parsifal",
+   "url": "https://de.wikipedia.org/wiki/Parsifal",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "kundry",
+  "opera": "Parsifal",
+  "composer": "Richard Wagner",
+  "premiere": 1882,
+  "article": "Parsifal",
+  "figure": "Kundry",
+  "aliases": [
+   "Kundry"
+  ],
+  "sex": "w",
+  "cause": "natur",
+  "detail": "Sinkt entseelt nieder",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Er unterliegt jedoch Kundrys Verführungskünsten und verliert so den Speer an Klingsor, der ihm mit dem (vergifteten) Speer eine Wunde schlägt, an welcher er seitdem entsetzlich leidet, denn die Wunde schließt sich nicht mehr: Mit jeder neuen Enthüllung des Grals, wodurch die gesamte Ritterschaft genährt wird, bricht sie von neuem auf.",
+   "Kundry kennt seine Geschichte und erzählt vom Tod seiner Mutter."
+  ],
+  "src": {
+   "title": "Parsifal",
+   "url": "https://de.wikipedia.org/wiki/Parsifal",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "banco",
+  "opera": "Macbeth",
+  "composer": "Giuseppe Verdi",
+  "premiere": 1847,
+  "article": "Macbeth (Verdi)",
+  "figure": "Banco",
+  "aliases": [
+   "Banco",
+   "Banquo"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Macbeths Schergen ermordet",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Er beschließt, Banco und dessen Sohn Fleanzio ermorden zu lassen.",
+   "Drittes Bild: Glänzender Saal Bancos Tod durch einen Mörder wird dem König gemeldet, der an demselben Abend ein glänzendes Fest gibt."
+  ],
+  "src": {
+   "title": "Macbeth (Verdi)",
+   "url": "https://de.wikipedia.org/wiki/Macbeth_(Verdi)",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "ladymacbeth",
+  "opera": "Macbeth",
+  "composer": "Giuseppe Verdi",
+  "premiere": 1847,
+  "article": "Macbeth (Verdi)",
+  "figure": "Lady Macbeth",
+  "aliases": [
+   "Lady Macbeth"
+  ],
+  "sex": "w",
+  "cause": "suizid",
+  "detail": "Nimmt sich im Wahnsinn das Leben",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Lady Macbeth liest einen Brief ihres Gatten, in dem dieser die Ereignisse und die Ankunft des Königs mitteilt.",
+   "Die machthungrige Lady kann ihren Mann überreden, den König, der gerade mit seinem Gefolge das Schloss betritt, in der Nacht zu ermorden, um die Weissagung der Hexen zu befördern."
+  ],
+  "src": {
+   "title": "Macbeth (Verdi)",
+   "url": "https://de.wikipedia.org/wiki/Macbeth_(Verdi)",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "macbeth",
+  "opera": "Macbeth",
+  "composer": "Giuseppe Verdi",
+  "premiere": 1847,
+  "article": "Macbeth (Verdi)",
+  "figure": "Macbeth",
+  "aliases": [
+   "Macbeth"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Macduff getötet",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Sie beginnt mit der ersten Prophezeiung der Hexen und endet mit dem Tod Macbeths durch Macduff und der Thronbesteigung Malcolms.",
+   "Drittes Bild: Saal in der Burg Macbeth lässt der Tod seiner Frau gleichgültig, er gerät aber außer sich, als gemeldet wird, dass der Wald von Birnam gegen ihn anrücke."
+  ],
+  "src": {
+   "title": "Macbeth (Verdi)",
+   "url": "https://de.wikipedia.org/wiki/Macbeth_(Verdi)",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "gilda",
+  "opera": "Rigoletto",
+  "composer": "Giuseppe Verdi",
+  "premiere": 1851,
+  "article": "Rigoletto",
+  "figure": "Gilda",
+  "aliases": [
+   "Gilda"
+  ],
+  "sex": "w",
+  "cause": "mord",
+  "detail": "Von Sparafucile erstochen",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Unwahrscheinlich erscheint auch, dass Rigoletto, obwohl er ja Ende des ersten Aktes auf Grund böser Ahnungen zurückkehrt, bei der Entführung vor seinem eigenen Haus so gar keinen Verdacht schöpft; Monterone wird im zweiten Akt ohne rechten Grund quer durch den Palast in den Kerker geführt; Sparafucile schließlich, obwohl als professioneller Killer vorgestellt, führt den Mord so stümperhaft aus, dass Gilda „aus ihrem Leichensack krabbeln und ihrem Vater alle Zusammenhänge ausführlich erklären kann“.",
+   "Oder ist nicht ein musikdramaturgischer Bogen gespannt, wenn Gildas Arie das gleiche Tempo hat wie später ihre Erzählung über die Begegnung mit dem Duca (‚tutte le feste‘) und ebenso ‚Cortigiani‘, Rigolettos Ausbruch gegen die Höflinge?“ Dementsprechend hat Verdi das Werk mit ausführlichen Tempoangaben versehen, was jedoch nicht verhindert hat, dass es „Tradition geworden [ist] diese systematisch zu missachten."
+  ],
+  "src": {
+   "title": "Rigoletto",
+   "url": "https://de.wikipedia.org/wiki/Rigoletto",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "leonora",
+  "opera": "Il trovatore",
+  "composer": "Giuseppe Verdi",
+  "premiere": 1853,
+  "article": "Il trovatore",
+  "figure": "Leonora",
+  "aliases": [
+   "Leonora"
+  ],
+  "sex": "w",
+  "cause": "suizid",
+  "detail": "Trinkt Gift, um Manrico zu retten",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Die beiden sind nicht nur politische Gegner, sondern auch Rivalen im Kampf um die Gunst der schönen Leonora.",
+   "Zudem sind sie, wie erst am Ende der Oper enthüllt wird, Brüder: Lunas Bruder Garcia wurde als Kleinkind angeblich von einer Zigeunerin mit einem Zauber belegt, die deswegen auf dem Scheiterhaufen verbrannt wurde."
+  ],
+  "src": {
+   "title": "Il trovatore",
+   "url": "https://de.wikipedia.org/wiki/Il_trovatore",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "manrico",
+  "opera": "Il trovatore",
+  "composer": "Giuseppe Verdi",
+  "premiere": 1853,
+  "article": "Il trovatore",
+  "figure": "Manrico",
+  "aliases": [
+   "Manrico"
+  ],
+  "sex": "m",
+  "cause": "hinrichtung",
+  "detail": "Wird enthauptet",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Dort wird Azucena, die Manrico nach seinem Duell gesundgepflegt hat, von der Vision des grausamen Feuertodes ihrer Mutter verfolgt.",
+   "Azucena kann nicht verstehen, dass Manrico den im Duell unterlegenen Grafen von Luna nicht getötet hat, der ihn – auch aus politischen Gründen – weiterhin verfolgt."
+  ],
+  "src": {
+   "title": "Il trovatore",
+   "url": "https://de.wikipedia.org/wiki/Il_trovatore",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "azucena",
+  "opera": "Il trovatore",
+  "composer": "Giuseppe Verdi",
+  "premiere": 1853,
+  "article": "Il trovatore",
+  "figure": "Azucena",
+  "aliases": [
+   "Azucena"
+  ],
+  "sex": "w",
+  "cause": "hinrichtung",
+  "detail": "Wird zum Scheiterhaufen geführt",
+  "age": "?",
+  "certainty": "strittig",
+  "evidence": [
+   "Dort wird Azucena, die Manrico nach seinem Duell gesundgepflegt hat, von der Vision des grausamen Feuertodes ihrer Mutter verfolgt.",
+   "Azucena soll auf dem Scheiterhaufen verbrannt werden."
+  ],
+  "src": {
+   "title": "Il trovatore",
+   "url": "https://de.wikipedia.org/wiki/Il_trovatore",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "violetta",
+  "opera": "La traviata",
+  "composer": "Giuseppe Verdi",
+  "premiere": 1853,
+  "article": "La traviata",
+  "figure": "Violetta Valéry",
+  "aliases": [
+   "Violetta"
+  ],
+  "sex": "w",
+  "cause": "natur",
+  "detail": "Stirbt an der Schwindsucht",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Eine Oper über eine Kurtisane, die noch dazu an Tuberkulose stirbt, war für die damalige Zeit eine unerhörte Neuerung. == Handlung == === Erster Akt === Salon im Haus Violettas Paris, Mitte des 19."
+  ],
+  "src": {
+   "title": "La traviata",
+   "url": "https://de.wikipedia.org/wiki/La_traviata",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "boccanegra",
+  "opera": "Simon Boccanegra",
+  "composer": "Giuseppe Verdi",
+  "premiere": 1857,
+  "article": "Simon Boccanegra",
+  "figure": "Simon Boccanegra",
+  "aliases": [
+   "Boccanegra"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Paolo vergiftet",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Paolo und Pietro wollen den Korsaren Simon Boccanegra zum Dogen Genuas wählen lassen.",
+   "Fiesco verweigert jedoch die Hochzeit Marias mit dem Plebejer Simon und schließt sie in seinem Haus ein, wo sie drei Monate später stirbt."
+  ],
+  "src": {
+   "title": "Simon Boccanegra",
+   "url": "https://de.wikipedia.org/wiki/Simon_Boccanegra",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "paolo",
+  "opera": "Simon Boccanegra",
+  "composer": "Giuseppe Verdi",
+  "premiere": 1857,
+  "article": "Simon Boccanegra",
+  "figure": "Paolo Albiani",
+  "aliases": [
+   "Paolo"
+  ],
+  "sex": "m",
+  "cause": "hinrichtung",
+  "detail": "Wird hingerichtet",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Paolo und Pietro wollen den Korsaren Simon Boccanegra zum Dogen Genuas wählen lassen.",
+   "Fiesco verweigert jedoch die Hochzeit Marias mit dem Plebejer Simon und schließt sie in seinem Haus ein, wo sie drei Monate später stirbt."
+  ],
+  "src": {
+   "title": "Simon Boccanegra",
+   "url": "https://de.wikipedia.org/wiki/Simon_Boccanegra",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "gustavo",
+  "opera": "Un ballo in maschera",
+  "composer": "Giuseppe Verdi",
+  "premiere": 1859,
+  "article": "Un ballo in maschera",
+  "figure": "Gustavo",
+  "aliases": [
+   "Gustavo",
+   "Riccardo"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Anckarström erschossen",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Riccardo vergibt seinem Mörder und stirbt.",
+   "Er teilt Riccardo mit, dass Verschwörer im Anmarsch seien, die ihn ermorden wollen."
+  ],
+  "src": {
+   "title": "Un ballo in maschera",
+   "url": "https://de.wikipedia.org/wiki/Un_ballo_in_maschera",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "carlo",
+  "opera": "La forza del destino",
+  "composer": "Giuseppe Verdi",
+  "premiere": 1862,
+  "article": "La forza del destino",
+  "figure": "Don Carlo",
+  "aliases": [
+   "Don Carlo",
+   "Carlo"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Alvaro im Duell getötet",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Carlo wird tödlich verwundet und bleibt liegen.",
+   "Im vierten Akt ist der tödliche Dolchstoß des Don Carlo gegen seine Schwester Leonora und Carlos Tod hinter die Bühne verlegt."
+  ],
+  "src": {
+   "title": "La forza del destino",
+   "url": "https://de.wikipedia.org/wiki/La_forza_del_destino",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "leonora2",
+  "opera": "La forza del destino",
+  "composer": "Giuseppe Verdi",
+  "premiere": 1862,
+  "article": "La forza del destino",
+  "figure": "Leonora",
+  "aliases": [
+   "Leonora"
+  ],
+  "sex": "w",
+  "cause": "natur",
+  "detail": "Stirbt an den Folgen der Verletzung",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Im vierten Akt ist der tödliche Dolchstoß des Don Carlo gegen seine Schwester Leonora und Carlos Tod hinter die Bühne verlegt.",
+   "Tal zwischen unzugänglichen Felsen In der Klause betet Leonora für einen bald eintretenden Tod."
+  ],
+  "src": {
+   "title": "La forza del destino",
+   "url": "https://de.wikipedia.org/wiki/La_forza_del_destino",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "posa",
+  "opera": "Don Carlos",
+  "composer": "Giuseppe Verdi",
+  "premiere": 1867,
+  "article": "Don Carlos (Verdi)",
+  "figure": "Marquis von Posa",
+  "aliases": [
+   "Posa"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Carlos' Gefolge erschossen",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Das Duett zwischen Don Carlos und Posa ist hierbei deutlich länger.",
+   "Auch das „Erinnerungsmotiv“ im letzten Teil des Duetts, das in der Gartenszene und bei Posas Tod wiederkehrt, ist enthalten."
+  ],
+  "src": {
+   "title": "Don Carlos (Verdi)",
+   "url": "https://de.wikipedia.org/wiki/Don_Carlos_(Verdi)",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "radames",
+  "opera": "Aida",
+  "composer": "Giuseppe Verdi",
+  "premiere": 1871,
+  "article": "Aida (Oper)",
+  "figure": "Radames",
+  "aliases": [
+   "Radames",
+   "Radamès"
+  ],
+  "sex": "m",
+  "cause": "unfall",
+  "detail": "Lebendig in der Gruft eingeschlossen",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Sie verspricht Radamès das Leben, den Thron und ihre Liebe, wenn er auf Aida verzichte.",
+   "Radamès aber sieht keinen Sinn mehr in einem Leben ohne Aida, die er von Amneris getötet glaubt."
+  ],
+  "src": {
+   "title": "Aida (Oper)",
+   "url": "https://de.wikipedia.org/wiki/Aida_(Oper)",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "aida",
+  "opera": "Aida",
+  "composer": "Giuseppe Verdi",
+  "premiere": 1871,
+  "article": "Aida (Oper)",
+  "figure": "Aida",
+  "aliases": [
+   "Aida"
+  ],
+  "sex": "w",
+  "cause": "unfall",
+  "detail": "Teilt Radames' Tod in der Gruft",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Sie verspricht Radamès das Leben, den Thron und ihre Liebe, wenn er auf Aida verzichte.",
+   "Radamès aber sieht keinen Sinn mehr in einem Leben ohne Aida, die er von Amneris getötet glaubt."
+  ],
+  "src": {
+   "title": "Aida (Oper)",
+   "url": "https://de.wikipedia.org/wiki/Aida_(Oper)",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "amonasro",
+  "opera": "Aida",
+  "composer": "Giuseppe Verdi",
+  "premiere": 1871,
+  "article": "Aida (Oper)",
+  "figure": "Amonasro",
+  "aliases": [
+   "Amonasro"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Fällt im Kampf",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Einer der Gefangenen ist Amonasro, der äthiopische König und Aidas Vater.",
+   "Er gibt sich in Theben als Unterführer aus und schildert den angeblichen Tod des äthiopischen Königs."
+  ],
+  "src": {
+   "title": "Aida (Oper)",
+   "url": "https://de.wikipedia.org/wiki/Aida_(Oper)",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "desdemona",
+  "opera": "Otello",
+  "composer": "Giuseppe Verdi",
+  "premiere": 1887,
+  "article": "Otello (Verdi)",
+  "figure": "Desdemona",
+  "aliases": [
+   "Desdemona"
+  ],
+  "sex": "w",
+  "cause": "mord",
+  "detail": "Von Otello erdrosselt",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Desdemona bereitet sich auf die Bettruhe vor.",
+   "Otello erwürgt sie."
+  ],
+  "src": {
+   "title": "Otello (Verdi)",
+   "url": "https://de.wikipedia.org/wiki/Otello_(Verdi)",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "otello",
+  "opera": "Otello",
+  "composer": "Giuseppe Verdi",
+  "premiere": 1887,
+  "article": "Otello (Verdi)",
+  "figure": "Otello",
+  "aliases": [
+   "Otello"
+  ],
+  "sex": "m",
+  "cause": "suizid",
+  "detail": "Ersticht sich selbst",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Otello tritt zu der ermordeten Geliebten, und ehe es die Umstehenden verhindern können, stößt er sich einen Dolch ins Herz.",
+   "Otello erwürgt sie."
+  ],
+  "src": {
+   "title": "Otello (Verdi)",
+   "url": "https://de.wikipedia.org/wiki/Otello_(Verdi)",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "emilia",
+  "opera": "Otello",
+  "composer": "Giuseppe Verdi",
+  "premiere": 1887,
+  "article": "Otello (Verdi)",
+  "figure": "Emilia",
+  "aliases": [
+   "Emilia"
+  ],
+  "sex": "w",
+  "cause": "mord",
+  "detail": "Von Otello erstochen",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Sie entlässt Emilia, singt ein trauriges Lied („Canzone del salice“, das Lied von der Weide), betet und legt sich hin.",
+   "Otello erwürgt sie."
+  ],
+  "src": {
+   "title": "Otello (Verdi)",
+   "url": "https://de.wikipedia.org/wiki/Otello_(Verdi)",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "roderigo",
+  "opera": "Otello",
+  "composer": "Giuseppe Verdi",
+  "premiere": 1887,
+  "article": "Otello (Verdi)",
+  "figure": "Roderigo",
+  "aliases": [
+   "Roderigo",
+   "Rodrigo"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Jago erstochen",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Durch Emilias Aussage und die von dem hinzukommenden Montano wiedergegebenen letzten Worte Roderigos, der im Kampf gegen Cassio doch unterlegen ist, wird plötzlich klar, dass Jago für alles verantwortlich ist.",
+   "Otello tritt zu der ermordeten Geliebten, und ehe es die Umstehenden verhindern können, stößt er sich einen Dolch ins Herz."
+  ],
+  "src": {
+   "title": "Otello (Verdi)",
+   "url": "https://de.wikipedia.org/wiki/Otello_(Verdi)",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "boris",
+  "opera": "Boris Godunow",
+  "composer": "Modest Mussorgski",
+  "premiere": 1874,
+  "article": "Boris Godunow",
+  "figure": "Boris Godunow",
+  "aliases": [
+   "Boris"
+  ],
+  "sex": "m",
+  "cause": "natur",
+  "detail": "Stirbt nach Wahnvisionen und Zusammenbruch",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Nach dem Tod Fjodors und dem Aussterben der Rurikiden-Dynastie war Boris Godunow zwischen 1598 und 1605 Zar und Großfürst von Russland. == Abstammung == Boris Godunow wurde 1552 als Sohn des kleinadligen Gutsherren Fjodor Iwanowitsch Godunow und dessen erster Ehefrau Stepanida Iwanowna (Nachname unbekannt) geboren.",
+   "Boris Godunow starb in dieser labilen Situation unerwartet, vermutlich nach einem Schlaganfall, am 23."
+  ],
+  "src": {
+   "title": "Boris Godunow",
+   "url": "https://de.wikipedia.org/wiki/Boris_Godunow",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "lenski",
+  "opera": "Eugen Onegin",
+  "composer": "Pjotr Tschaikowski",
+  "premiere": 1879,
+  "article": "Eugen Onegin (Oper)",
+  "figure": "Lenski",
+  "aliases": [
+   "Lenski",
+   "Lenski"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Onegin im Duell erschossen",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Bild (auf einem Feld im Morgengrauen): Lenski wartet mit seinem Sekundanten Saretzki auf Onegin.",
+   "Onegin trifft Lenski tödlich."
+  ],
+  "src": {
+   "title": "Eugen Onegin (Oper)",
+   "url": "https://de.wikipedia.org/wiki/Eugen_Onegin_(Oper)",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "graefin",
+  "opera": "Pique Dame",
+  "composer": "Pjotr Tschaikowski",
+  "premiere": 1890,
+  "article": "Pique Dame (Oper)",
+  "figure": "Die alte Gräfin",
+  "aliases": [
+   "Gräfin"
+  ],
+  "sex": "w",
+  "cause": "natur",
+  "detail": "Stirbt vor Schreck über Hermanns Pistole",
+  "age": "60+",
+  "certainty": "belegt",
+  "evidence": [
+   "Auf einem Maskenball bekommt Hermann von Lisa den Schlüssel zum Zimmer der Gräfin, Lisas Großmutter.",
+   "Sie stirbt durch einen Herzschlag."
+  ],
+  "src": {
+   "title": "Pique Dame (Oper)",
+   "url": "https://de.wikipedia.org/wiki/Pique_Dame_(Oper)",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "lisa",
+  "opera": "Pique Dame",
+  "composer": "Pjotr Tschaikowski",
+  "premiere": 1890,
+  "article": "Pique Dame (Oper)",
+  "figure": "Lisa",
+  "aliases": [
+   "Lisa"
+  ],
+  "sex": "w",
+  "cause": "suizid",
+  "detail": "Ertränkt sich im Winterkanal",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Auf einem Maskenball bekommt Hermann von Lisa den Schlüssel zum Zimmer der Gräfin, Lisas Großmutter.",
+   "Sie stirbt durch einen Herzschlag."
+  ],
+  "src": {
+   "title": "Pique Dame (Oper)",
+   "url": "https://de.wikipedia.org/wiki/Pique_Dame_(Oper)",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "hermann",
+  "opera": "Pique Dame",
+  "composer": "Pjotr Tschaikowski",
+  "premiere": 1890,
+  "article": "Pique Dame (Oper)",
+  "figure": "Hermann",
+  "aliases": [
+   "Hermann"
+  ],
+  "sex": "m",
+  "cause": "suizid",
+  "detail": "Ersticht sich",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Auf einem Maskenball bekommt Hermann von Lisa den Schlüssel zum Zimmer der Gräfin, Lisas Großmutter.",
+   "Sie stirbt durch einen Herzschlag."
+  ],
+  "src": {
+   "title": "Pique Dame (Oper)",
+   "url": "https://de.wikipedia.org/wiki/Pique_Dame_(Oper)",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "carmen",
+  "opera": "Carmen",
+  "composer": "Georges Bizet",
+  "premiere": 1875,
+  "article": "Carmen (Oper)",
+  "figure": "Carmen",
+  "aliases": [
+   "Carmen"
+  ],
+  "sex": "w",
+  "cause": "mord",
+  "detail": "Von Don José erstochen",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Während diese ihren Freundinnen Glück verheißen, bedeuten sie für Carmen immer nur den Tod.",
+   "Während der Sieg Escamillos in der Arena bejubelt wird, ersticht José Carmen und bricht verzweifelt über ihrer Leiche zusammen."
+  ],
+  "src": {
+   "title": "Carmen",
+   "url": "https://de.wikipedia.org/wiki/Carmen",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "cassandre",
+  "opera": "Les Troyens",
+  "composer": "Hector Berlioz",
+  "premiere": 1863,
+  "article": "Les Troyens",
+  "figure": "Cassandre",
+  "aliases": [
+   "Cassandre",
+   "Cassandra"
+  ],
+  "sex": "w",
+  "cause": "suizid",
+  "detail": "Sucht den Tod im brennenden Troja",
+  "age": "?",
+  "certainty": "strittig",
+  "evidence": [
+   "Cassandre bestätigt die Vorhersehung Hectors.",
+   "Zusammen mit den meisten anderen Frauen entschließt sie sich für einen Tod in Freiheit."
+  ],
+  "src": {
+   "title": "Les Troyens",
+   "url": "https://de.wikipedia.org/wiki/Les_Troyens",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "didon",
+  "opera": "Les Troyens",
+  "composer": "Hector Berlioz",
+  "premiere": 1863,
+  "article": "Les Troyens",
+  "figure": "Didon",
+  "aliases": [
+   "Didon",
+   "Dido"
+  ],
+  "sex": "w",
+  "cause": "suizid",
+  "detail": "Stürzt sich in das Schwert",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Didon gedenkt der Flucht aus Tyros vor sieben Jahren („Nous avons vu…“) und rühmt das Erreichte an der Küste Afrikas.",
+   "Angesichts der Bedrohung durch den nubischen König Iarbas schwört ihr das Volk Treue bis in den Tod."
+  ],
+  "src": {
+   "title": "Les Troyens",
+   "url": "https://de.wikipedia.org/wiki/Les_Troyens",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "valentin",
+  "opera": "Faust",
+  "composer": "Charles Gounod",
+  "premiere": 1859,
+  "article": "Faust (Gounod)",
+  "figure": "Valentin",
+  "aliases": [
+   "Valentin"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Faust im Duell erstochen",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Valentin fordert von ihm Rechenschaft, es kommt zum Handgemenge.",
+   "Im Wahnsinn darüber hat sie ihr Kind getötet."
+  ],
+  "src": {
+   "title": "Faust (Gounod)",
+   "url": "https://de.wikipedia.org/wiki/Faust_(Gounod)",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "romeo",
+  "opera": "Roméo et Juliette",
+  "composer": "Charles Gounod",
+  "premiere": 1867,
+  "article": "Roméo et Juliette (Gounod)",
+  "figure": "Roméo",
+  "aliases": [
+   "Roméo",
+   "Romeo"
+  ],
+  "sex": "m",
+  "cause": "suizid",
+  "detail": "Trinkt das Gift am Grab Julias",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Sie trinkt und fällt wie tot nieder. === Fünfter Akt === Roméo glaubt, dass Juliette gestorben ist, und betritt Juliettes Grabstätte („Salut, tombeau / O ma femme, ô ma bien-aimée“).",
+   "In den darauffolgenden Kämpfen tötet zuerst Tybalt Roméos Freund Mercutio, wird darauf jedoch aus Rache von Roméo getötet."
+  ],
+  "src": {
+   "title": "Roméo et Juliette (Gounod)",
+   "url": "https://de.wikipedia.org/wiki/Rom%C3%A9o_et_Juliette_(Gounod)",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "juliette",
+  "opera": "Roméo et Juliette",
+  "composer": "Charles Gounod",
+  "premiere": 1867,
+  "article": "Roméo et Juliette (Gounod)",
+  "figure": "Juliette",
+  "aliases": [
+   "Juliette",
+   "Julia"
+  ],
+  "sex": "w",
+  "cause": "suizid",
+  "detail": "Ersticht sich an Romeos Dolch",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Er vergiftet sich, und während seines Todeskampfes erwacht Juliette.",
+   "Sie trinkt und fällt wie tot nieder. === Fünfter Akt === Roméo glaubt, dass Juliette gestorben ist, und betritt Juliettes Grabstätte („Salut, tombeau / O ma femme, ô ma bien-aimée“)."
+  ],
+  "src": {
+   "title": "Roméo et Juliette (Gounod)",
+   "url": "https://de.wikipedia.org/wiki/Rom%C3%A9o_et_Juliette_(Gounod)",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "ophelie",
+  "opera": "Hamlet",
+  "composer": "Ambroise Thomas",
+  "premiere": 1868,
+  "article": "Hamlet (Thomas)",
+  "figure": "Ophélie",
+  "aliases": [
+   "Ophélie",
+   "Ophelia"
+  ],
+  "sex": "w",
+  "cause": "suizid",
+  "detail": "Ertrinkt im Wahnsinn",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Hamlet wird verwundet, doch der Leichenzug Ophélies unterbricht das Duell.",
+   "Seine Verlobte Ophélie begeht Selbstmord, nachdem sie an Hamlets Wahnsinn verzweifelt ist und Hamlet sie nicht mehr heiraten möchte, als er erfährt, dass ihr Vater Polonius ein Komplize des Mörders ist."
+  ],
+  "src": {
+   "title": "Hamlet (Thomas)",
+   "url": "https://de.wikipedia.org/wiki/Hamlet_(Thomas)",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "hamlet",
+  "opera": "Hamlet",
+  "composer": "Ambroise Thomas",
+  "premiere": 1868,
+  "article": "Hamlet (Thomas)",
+  "figure": "Hamlet",
+  "aliases": [
+   "Hamlet"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Wird im Finale tödlich verwundet",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Hamlet wird verwundet, doch der Leichenzug Ophélies unterbricht das Duell.",
+   "Seine Verlobte Ophélie begeht Selbstmord, nachdem sie an Hamlets Wahnsinn verzweifelt ist und Hamlet sie nicht mehr heiraten möchte, als er erfährt, dass ihr Vater Polonius ein Komplize des Mörders ist."
+  ],
+  "src": {
+   "title": "Hamlet (Thomas)",
+   "url": "https://de.wikipedia.org/wiki/Hamlet_(Thomas)",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "gertrude",
+  "opera": "Hamlet",
+  "composer": "Ambroise Thomas",
+  "premiere": 1868,
+  "article": "Hamlet (Thomas)",
+  "figure": "Gertrude",
+  "aliases": [
+   "Gertrude"
+  ],
+  "sex": "w",
+  "cause": "mord",
+  "detail": "Trinkt den vergifteten Becher",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Gertrude und Ophélie kommen herein, und Gertrude will ihren Sohn überzeugen, Ophélie zu heiraten, doch dieser lehnt ab.",
+   "Hamlet will ihn erstechen, zieht sich aber zurück, weil er glaubt, Claudius Seele würde Vergebung erfahren, wenn er beim Beten ermordet werden würde."
+  ],
+  "src": {
+   "title": "Hamlet (Thomas)",
+   "url": "https://de.wikipedia.org/wiki/Hamlet_(Thomas)",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "claudius",
+  "opera": "Hamlet",
+  "composer": "Ambroise Thomas",
+  "premiere": 1868,
+  "article": "Hamlet (Thomas)",
+  "figure": "Claudius",
+  "aliases": [
+   "Claudius"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Hamlet erstochen",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Der Geist erklärt, Claudius habe ihn mit Gift ermordet.",
+   "Er befiehlt Hamlet abermals, Rache zu nehmen, und Hamlet ersticht Claudius."
+  ],
+  "src": {
+   "title": "Hamlet (Thomas)",
+   "url": "https://de.wikipedia.org/wiki/Hamlet_(Thomas)",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "polonius",
+  "opera": "Hamlet",
+  "composer": "Ambroise Thomas",
+  "premiere": 1868,
+  "article": "Hamlet (Thomas)",
+  "figure": "Polonius",
+  "aliases": [
+   "Polonius"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Hamlet hinter dem Vorhang erstochen",
+  "age": "60+",
+  "certainty": "belegt",
+  "evidence": [
+   "Seine Verlobte Ophélie begeht Selbstmord, nachdem sie an Hamlets Wahnsinn verzweifelt ist und Hamlet sie nicht mehr heiraten möchte, als er erfährt, dass ihr Vater Polonius ein Komplize des Mörders ist."
+  ],
+  "src": {
+   "title": "Hamlet (Thomas)",
+   "url": "https://de.wikipedia.org/wiki/Hamlet_(Thomas)",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "mignon",
+  "opera": "Mignon",
+  "composer": "Ambroise Thomas",
+  "premiere": 1866,
+  "article": "Mignon (Oper)",
+  "figure": "Mignon",
+  "aliases": [
+   "Mignon"
+  ],
+  "sex": "w",
+  "cause": "natur",
+  "detail": "Stirbt nach der Wiedererkennung",
+  "age": "?",
+  "certainty": "strittig",
+  "evidence": [
+   "In der Urfassung endete die Oper mit dem Tod Mignons.",
+   "In einigen Fassungen fehlt das Happy End: Mignon erleidet einen Herzinfarkt und stirbt in Wilhelm Meisters Armen. == Musik == === Instrumentierung === Die Orchesterbesetzung der Oper umfasst die folgenden Instrumente: Holzbläser: zwei Flöten (2. auch Piccolo), zwei Oboen, zwei Klarinetten, zwei Fagotte Blechbläser: vier Hörner, zwei Cornets à pistons, drei Posaunen Pauken, Schlagzeug: Triangel, Tambour de basque, Becken, große Trommel Harfe Streicher: Violinen, Bratschen, Violoncelli, Kontrabässe Bühnenmusik hinter der Szene: Harfe === Arien === Zwei musikalische Nummern beherrschen die Oper als absolute Höhepunkte und klingen bereits in der Ouvertüre an: Mignons schwermütige Romanze „Connais-tu le pays“ im ersten Akt, deutscher Text nach Goethe: und Philines Polonaisenarie „Je suis Titania“ im zweiten Akt, in der die Sängerin mit ihren Koloraturen glänzen kann, deutsch: Beide Arien klingen im dritten Akt nochmals an. == Werkgeschichte == Von Mignon gibt es mehrere Fassungen."
+  ],
+  "src": {
+   "title": "Mignon (Oper)",
+   "url": "https://de.wikipedia.org/wiki/Mignon_(Oper)",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "samson",
+  "opera": "Samson et Dalila",
+  "composer": "Camille Saint-Saëns",
+  "premiere": 1877,
+  "article": "Samson et Dalila",
+  "figure": "Samson",
+  "aliases": [
+   "Samson"
+  ],
+  "sex": "m",
+  "cause": "unfall",
+  "detail": "Reißt den Tempel über sich und den Feinden zusammen",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Der Oberpriester Dagons findet die Leiche und lässt sich von zwei Philistern und einem Boten berichten, dass die hebräischen Sklaven unter ihrem Anführer Samson rebellieren und die Felder abbrennen."
+  ],
+  "src": {
+   "title": "Samson et Dalila",
+   "url": "https://de.wikipedia.org/wiki/Samson_et_Dalila",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "dalila",
+  "opera": "Samson et Dalila",
+  "composer": "Camille Saint-Saëns",
+  "premiere": 1877,
+  "article": "Samson et Dalila",
+  "figure": "Dalila",
+  "aliases": [
+   "Dalila"
+  ],
+  "sex": "w",
+  "cause": "unfall",
+  "detail": "Stirbt beim Einsturz des Tempels",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Da öffnen sich die Tore des Tempels, und Dalila tritt mit einigen Priesterinnen des Dagon heraus, angeblich, um die siegreichen Helden zu feiern, tatsächlich aber, um sie erotisch zu umgarnen, wobei sie auch einen Tanz aufführen.",
+   "Nachdem die Philister die Leiche mitgenommen haben, treten wieder die Hebräer auf."
+  ],
+  "src": {
+   "title": "Samson et Dalila",
+   "url": "https://de.wikipedia.org/wiki/Samson_et_Dalila",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "turiddu",
+  "opera": "Cavalleria rusticana",
+  "composer": "Pietro Mascagni",
+  "premiere": 1890,
+  "article": "Cavalleria rusticana",
+  "figure": "Turiddu",
+  "aliases": [
+   "Turiddu"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Alfio im Duell getötet",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Turiddu lädt sie zu einem Umtrunk ein.",
+   "Alle Bauern wissen sofort, was das nach altem Brauch bedeutet: Kampf auf Leben und Tod, ein Duell."
+  ],
+  "src": {
+   "title": "Cavalleria rusticana",
+   "url": "https://de.wikipedia.org/wiki/Cavalleria_rusticana",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "nedda",
+  "opera": "Pagliacci",
+  "composer": "Ruggero Leoncavallo",
+  "premiere": 1892,
+  "article": "Pagliacci",
+  "figure": "Nedda",
+  "aliases": [
+   "Nedda"
+  ],
+  "sex": "w",
+  "cause": "mord",
+  "detail": "Von Canio auf offener Bühne erstochen",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Als jedoch Nedda/Columbina dem fliehenden Arlecchino (Peppe) die gleichen liebevollen Abschiedsworte nachruft wie am Nachmittag ihrem Silvio, verliert Canio/Pagliaccio die Contenance: Indem er Spiel und Ernst zu vermischen beginnt, fragt er Nedda erneut nach dem Namen seines Nebenbuhlers (Canio: „No!",
+   "Noch während dieser Aufführung stellt Canio seine Frau zur Rede, wobei Realität und Bühnenspiel tragisch ineinander übergehen; am Ende tötet Canio im Affekt sowohl Nedda als auch ihren Geliebten Silvio vor den Augen des entsetzten Publikums. === Prolog === Tonio tritt im Kostüm seiner Komödienfigur Taddeo vor den geschlossenen Vorhang und heißt das Publikum mit einer Rede über die Unterschiede und Gemeinsamkeiten zwischen Schauspiel und Realität willkommen („Si può?“)."
+  ],
+  "src": {
+   "title": "Pagliacci",
+   "url": "https://de.wikipedia.org/wiki/Pagliacci",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "silvio",
+  "opera": "Pagliacci",
+  "composer": "Ruggero Leoncavallo",
+  "premiere": 1892,
+  "article": "Pagliacci",
+  "figure": "Silvio",
+  "aliases": [
+   "Silvio"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Canio erstochen",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Als jedoch Nedda/Columbina dem fliehenden Arlecchino (Peppe) die gleichen liebevollen Abschiedsworte nachruft wie am Nachmittag ihrem Silvio, verliert Canio/Pagliaccio die Contenance: Indem er Spiel und Ernst zu vermischen beginnt, fragt er Nedda erneut nach dem Namen seines Nebenbuhlers (Canio: „No!",
+   "Noch während dieser Aufführung stellt Canio seine Frau zur Rede, wobei Realität und Bühnenspiel tragisch ineinander übergehen; am Ende tötet Canio im Affekt sowohl Nedda als auch ihren Geliebten Silvio vor den Augen des entsetzten Publikums. === Prolog === Tonio tritt im Kostüm seiner Komödienfigur Taddeo vor den geschlossenen Vorhang und heißt das Publikum mit einer Rede über die Unterschiede und Gemeinsamkeiten zwischen Schauspiel und Realität willkommen („Si può?“)."
+  ],
+  "src": {
+   "title": "Pagliacci",
+   "url": "https://de.wikipedia.org/wiki/Pagliacci",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "manon",
+  "opera": "Manon Lescaut",
+  "composer": "Giacomo Puccini",
+  "premiere": 1893,
+  "article": "Manon Lescaut (Puccini)",
+  "figure": "Manon",
+  "aliases": [
+   "Manon"
+  ],
+  "sex": "w",
+  "cause": "natur",
+  "detail": "Stirbt erschöpft in der Wüste Louisianas",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Als Des Grieux ohne Wasser zurückkehrt, beteuert Manon – schon vollständig entkräftet – ihre ewige Liebe zu ihm und stirbt in seinen Armen. == Gestaltung == === Orchester === Die Orchesterbesetzung der Oper enthält die folgenden Instrumente: Holzbläser: drei Flöten (3. auch Piccolo), zwei Oboen, Englischhorn, zwei Klarinetten, Bassklarinette, zwei Fagotte Blechbläser: vier Hörner, drei Trompeten, drei Posaunen, Basstuba Pauken, Schlagzeug: große Trommel, Becken, Glockenspiel, Tamtam, Triangel, Trommel Celesta Harfe Streicher Bühnenmusik: Flöte, Kornett, Schellen, Glocke in g, Trommel === Musiknummern === Die Oper ist durchkomponiert.",
+   "Manon, mi tradisce“ („Manon! schändlich!“) Des Grieux’ Vorahnung einer dunklen Zukunft Dritter Akt Intermezzo sinfonico Des Grieux: „No! pazzo son! – Guardate, pazzo son“ („Weh’ mir … Ich bin toll wohl …!“) Ausdruck von Des Grieux’ Verzweiflung als „musikalische Momentaufnahme einer psychischen Ausnahmesituation“ Vierter Akt Manon: „Sola… perduta, abbandonata“ („Allein! – von Allen aufgegeben“) Manons eigene Schilderung ihres Seelenzustands unmittelbar vor ihrem Tod, schwankend zwischen „Resignation und Euphorie“ === Musik === Obwohl keine Einteilung in Szenen mehr erkennbar ist, gibt es traditionelle und meist in sich abgeschlossene musikalische Formen, in denen Gefühle ausgedrückt werden und sich die Melodien entwickeln können."
+  ],
+  "src": {
+   "title": "Manon Lescaut (Puccini)",
+   "url": "https://de.wikipedia.org/wiki/Manon_Lescaut_(Puccini)",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "mimi",
+  "opera": "La bohème",
+  "composer": "Giacomo Puccini",
+  "premiere": 1896,
+  "article": "La bohème",
+  "figure": "Mimì",
+  "aliases": [
+   "Mimì"
+  ],
+  "sex": "w",
+  "cause": "natur",
+  "detail": "Stirbt an der Schwindsucht",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Bild: die Situation der vier Künstler/Abschied und Tod von Mimì).",
+   "Schließlich kehren die Freunde zurück, und die durch Tuberkulose geschwächte Mimì kann sich noch kurz über den mitgebrachten Muff freuen, ehe es mit ihrem Leben zu Ende geht und sie stirbt."
+  ],
+  "src": {
+   "title": "La Bohème",
+   "url": "https://de.wikipedia.org/wiki/La_Boh%C3%A8me",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "chenier",
+  "opera": "Andrea Chénier",
+  "composer": "Umberto Giordano",
+  "premiere": 1896,
+  "article": "Andrea Chénier",
+  "figure": "Andrea Chénier",
+  "aliases": [
+   "Chénier",
+   "Chenier"
+  ],
+  "sex": "m",
+  "cause": "hinrichtung",
+  "detail": "Wird guillotiniert",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "In Alain Claude Sulzers Roman Zur falschen Zeit (2010) lief 1954 eine Schallplattenaufnahme mit Beniamino Gigli und Maria Caniglia zum Doppelselbstmord der Protagonisten. == Arien der Oper == Un dì all'azzurro spazio (Chénier, 1.",
+   "Gérard tritt für Chénier ein und spricht sich gegen das Todesurteil aus."
+  ],
+  "src": {
+   "title": "Andrea Chénier",
+   "url": "https://de.wikipedia.org/wiki/Andrea_Ch%C3%A9nier",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "maddalena",
+  "opera": "Andrea Chénier",
+  "composer": "Umberto Giordano",
+  "premiere": 1896,
+  "article": "Andrea Chénier",
+  "figure": "Maddalena",
+  "aliases": [
+   "Maddalena",
+   "Madeleine"
+  ],
+  "sex": "w",
+  "cause": "hinrichtung",
+  "detail": "Folgt Chénier zur Guillotine",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Im Sitzungssaal des Revolutionstribunals taucht Madeleine auf, um ihn zu retten.",
+   "Gérard tritt für Chénier ein und spricht sich gegen das Todesurteil aus."
+  ],
+  "src": {
+   "title": "Andrea Chénier",
+   "url": "https://de.wikipedia.org/wiki/Andrea_Ch%C3%A9nier",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "fedora",
+  "opera": "Fedora",
+  "composer": "Umberto Giordano",
+  "premiere": 1898,
+  "article": "Fedora (Oper)",
+  "figure": "Fedora",
+  "aliases": [
+   "Fedora"
+  ],
+  "sex": "w",
+  "cause": "suizid",
+  "detail": "Nimmt Gift",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Fedora schwört, dass Graf Andrejevich's Tod gerächt werden wird. === Zweiter Akt === Fedora ist Loris Ipanov bis nach Paris gefolgt, um den Mord an ihrem Verlobten zu rächen.",
+   "Er gesteht Fedora, dass er es war, der ihren Verlobten getötet hat."
+  ],
+  "src": {
+   "title": "Fedora (Oper)",
+   "url": "https://de.wikipedia.org/wiki/Fedora_(Oper)",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "werther",
+  "opera": "Werther",
+  "composer": "Jules Massenet",
+  "premiere": 1892,
+  "article": "Werther (Massenet)",
+  "figure": "Werther",
+  "aliases": [
+   "Werther"
+  ],
+  "sex": "m",
+  "cause": "suizid",
+  "detail": "Erschießt sich",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Werthers Arbeitszimmer Werther liegt in seinem Arbeitszimmer, tödlich verwundet, aber noch am Leben.",
+   "Werther stirbt in ihren Armen („Non … Charlotte … je meurs“)."
+  ],
+  "src": {
+   "title": "Werther (Massenet)",
+   "url": "https://de.wikipedia.org/wiki/Werther_(Massenet)",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "scarpia",
+  "opera": "Tosca",
+  "composer": "Giacomo Puccini",
+  "premiere": 1900,
+  "article": "Tosca",
+  "figure": "Scarpia",
+  "aliases": [
+   "Scarpia"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Tosca erstochen",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Inzwischen ist auch der Tod Scarpias entdeckt worden.",
+   "Tosca nimmt den Geleitbrief, den Scarpia im Tod festhält, an sich."
+  ],
+  "src": {
+   "title": "Tosca",
+   "url": "https://de.wikipedia.org/wiki/Tosca",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "cavaradossi",
+  "opera": "Tosca",
+  "composer": "Giacomo Puccini",
+  "premiere": 1900,
+  "article": "Tosca",
+  "figure": "Cavaradossi",
+  "aliases": [
+   "Cavaradossi"
+  ],
+  "sex": "m",
+  "cause": "hinrichtung",
+  "detail": "Wird standrechtlich erschossen",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Tosca bittet Scarpia, das Leben Cavaradossis zu retten, und fragt nach dem Preis dafür („Quanto? ...",
+   "Scarpia gibt daraufhin Spoletta den Befehl, Cavaradossi wie den Grafen Palmieri („Come facemo del conte Palmieri“) nur zum Schein hinrichten zu lassen."
+  ],
+  "src": {
+   "title": "Tosca",
+   "url": "https://de.wikipedia.org/wiki/Tosca",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "tosca",
+  "opera": "Tosca",
+  "composer": "Giacomo Puccini",
+  "premiere": 1900,
+  "article": "Tosca",
+  "figure": "Tosca",
+  "aliases": [
+   "Tosca"
+  ],
+  "sex": "w",
+  "cause": "suizid",
+  "detail": "Stürzt sich von der Engelsburg",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Tosca nimmt den Geleitbrief, den Scarpia im Tod festhält, an sich.",
+   "Tosca bittet Scarpia, das Leben Cavaradossis zu retten, und fragt nach dem Preis dafür („Quanto? ..."
+  ],
+  "src": {
+   "title": "Tosca",
+   "url": "https://de.wikipedia.org/wiki/Tosca",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "butterfly",
+  "opera": "Madama Butterfly",
+  "composer": "Giacomo Puccini",
+  "premiere": 1904,
+  "article": "Madama Butterfly",
+  "figure": "Cio-Cio-San",
+  "aliases": [
+   "Cio-Cio-San",
+   "Butterfly"
+  ],
+  "sex": "w",
+  "cause": "suizid",
+  "detail": "Erdolcht sich mit dem Ehrendolch",
+  "age": "<25",
+  "certainty": "belegt",
+  "evidence": [
+   "Das Kind verlässt die Szene und Butterfly tötet sich.",
+   "Das Orchester hat das letzte Wort und scheint zunächst traditionell in der Tonika (und zwar hier h-Moll) zu schließen, ehe es überraschend den Sextakkord der Submediante (G-Dur) anfügt (vom Individualpsychologen und Suizidforscher Erwin Ringel im Hinblick auf den offenen Charakter dieses Opernschlusses mit der Phantasie Butterflys über den eigenen Tod hinaus gedeutet). == Werkgeschichte == === Entstehung === Das Libretto zu Madama Butterfly stammt wie die Texte zu Puccinis vorausgegangenen Opern La Bohème und Tosca von Giuseppe Giacosa und Luigi Illica."
+  ],
+  "src": {
+   "title": "Madama Butterfly",
+   "url": "https://de.wikipedia.org/wiki/Madama_Butterfly",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "pelleas",
+  "opera": "Pelléas et Mélisande",
+  "composer": "Claude Debussy",
+  "premiere": 1902,
+  "article": "Pelléas et Mélisande (Oper)",
+  "figure": "Pelléas",
+  "aliases": [
+   "Pelléas"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Golaud erschlagen",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Golaud der sich hinter einem Baum versteckt hat, tötet Pelléas, und Mélisande flieht. === Fünfter Akt === Mélisande liegt nach der Geburt einer Tochter und anschließendem Fieber im Sterben.",
+   "Hollitzer Verlag, Wien 2020, ISBN 978-3-99012-902-9, S. 353–356. == Weblinks == Pelléas et Mélisande: Noten und Audiodateien im International Music Score Library Project Hörtest Claude Debussys „Pelléas et Mélisande“: Tödliches Schweigen CD-Kritik, Verzeichnis der Aufnahmen auf DVD; Rondo Peter Gutman: Claude Debussy, Pelléas et Mélisande Classical notes == Einzelnachweise =="
+  ],
+  "src": {
+   "title": "Pelléas et Mélisande (Oper)",
+   "url": "https://de.wikipedia.org/wiki/Pell%C3%A9as_et_M%C3%A9lisande_(Oper)",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "melisande",
+  "opera": "Pelléas et Mélisande",
+  "composer": "Claude Debussy",
+  "premiere": 1902,
+  "article": "Pelléas et Mélisande (Oper)",
+  "figure": "Mélisande",
+  "aliases": [
+   "Mélisande"
+  ],
+  "sex": "w",
+  "cause": "natur",
+  "detail": "Stirbt wenige Tage nach der Geburt",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Golaud der sich hinter einem Baum versteckt hat, tötet Pelléas, und Mélisande flieht. === Fünfter Akt === Mélisande liegt nach der Geburt einer Tochter und anschließendem Fieber im Sterben.",
+   "Hollitzer Verlag, Wien 2020, ISBN 978-3-99012-902-9, S. 353–356. == Weblinks == Pelléas et Mélisande: Noten und Audiodateien im International Music Score Library Project Hörtest Claude Debussys „Pelléas et Mélisande“: Tödliches Schweigen CD-Kritik, Verzeichnis der Aufnahmen auf DVD; Rondo Peter Gutman: Claude Debussy, Pelléas et Mélisande Classical notes == Einzelnachweise =="
+  ],
+  "src": {
+   "title": "Pelléas et Mélisande (Oper)",
+   "url": "https://de.wikipedia.org/wiki/Pell%C3%A9as_et_M%C3%A9lisande_(Oper)",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "jochanaan",
+  "opera": "Salome",
+  "composer": "Richard Strauss",
+  "premiere": 1905,
+  "article": "Salome (Oper)",
+  "figure": "Jochanaan",
+  "aliases": [
+   "Jochanaan"
+  ],
+  "sex": "m",
+  "cause": "hinrichtung",
+  "detail": "Wird enthauptet",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Als Salome darin ihre eigene Mutter erkennt und sich Jochanaan gegenüber als deren Tochter offenbart, will dieser nichts mehr von ihr wissen und bittet sie zu gehen.",
+   "Als Narraboth Salomes exzessive Schwärmereien mitbekommt und vergeblich versucht, sie zur Vernunft und den Propheten zurück in den Kerker zu bringen, ersticht er sich vor ihren Augen und fällt ihr dabei zu Füßen."
+  ],
+  "src": {
+   "title": "Salome (Oper)",
+   "url": "https://de.wikipedia.org/wiki/Salome_(Oper)",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "salome",
+  "opera": "Salome",
+  "composer": "Richard Strauss",
+  "premiere": 1905,
+  "article": "Salome (Oper)",
+  "figure": "Salome",
+  "aliases": [
+   "Salome"
+  ],
+  "sex": "w",
+  "cause": "hinrichtung",
+  "detail": "Von des Tetrarchen Soldaten zerschmettert",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Im Laufe des 95-minütigen Einakters sterben drei – Narraboth durch Suizid auf offener Bühne, Jochanaan und Salome durch illegitime Todesurteile.",
+   "Als Narraboth Salomes exzessive Schwärmereien mitbekommt und vergeblich versucht, sie zur Vernunft und den Propheten zurück in den Kerker zu bringen, ersticht er sich vor ihren Augen und fällt ihr dabei zu Füßen."
+  ],
+  "src": {
+   "title": "Salome (Oper)",
+   "url": "https://de.wikipedia.org/wiki/Salome_(Oper)",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "narraboth",
+  "opera": "Salome",
+  "composer": "Richard Strauss",
+  "premiere": 1905,
+  "article": "Salome (Oper)",
+  "figure": "Narraboth",
+  "aliases": [
+   "Narraboth"
+  ],
+  "sex": "m",
+  "cause": "suizid",
+  "detail": "Ersticht sich aus Eifersucht",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Im Laufe des 95-minütigen Einakters sterben drei – Narraboth durch Suizid auf offener Bühne, Jochanaan und Salome durch illegitime Todesurteile.",
+   "Als Narraboth Salomes exzessive Schwärmereien mitbekommt und vergeblich versucht, sie zur Vernunft und den Propheten zurück in den Kerker zu bringen, ersticht er sich vor ihren Augen und fällt ihr dabei zu Füßen."
+  ],
+  "src": {
+   "title": "Salome (Oper)",
+   "url": "https://de.wikipedia.org/wiki/Salome_(Oper)",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "klytaemnestra",
+  "opera": "Elektra",
+  "composer": "Richard Strauss",
+  "premiere": 1909,
+  "article": "Elektra (Oper)",
+  "figure": "Klytämnestra",
+  "aliases": [
+   "Klytämnestra"
+  ],
+  "sex": "w",
+  "cause": "mord",
+  "detail": "Von Orest erschlagen",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Die Anhänger des ermordeten Agamemnon, die Orest zujubeln, metzeln die Parteigänger Klytämnestras und Aegisths nieder.",
+   "Elektra gehört heute zu den meistgespielten Strauss-Opern. == Handlung == === Vorgeschichte === Nach der Rückkehr aus dem Trojanischen Krieg wurde Agamemnon von seiner Frau Klytämnestra und ihrem Geliebten Aegisth ermordet."
+  ],
+  "src": {
+   "title": "Elektra (Strauss)",
+   "url": "https://de.wikipedia.org/wiki/Elektra_(Strauss)",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "aegisth",
+  "opera": "Elektra",
+  "composer": "Richard Strauss",
+  "premiere": 1909,
+  "article": "Elektra (Oper)",
+  "figure": "Aegisth",
+  "aliases": [
+   "Aegisth"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Orest erschlagen",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Die Anhänger des ermordeten Agamemnon, die Orest zujubeln, metzeln die Parteigänger Klytämnestras und Aegisths nieder.",
+   "Elektra gehört heute zu den meistgespielten Strauss-Opern. == Handlung == === Vorgeschichte === Nach der Rückkehr aus dem Trojanischen Krieg wurde Agamemnon von seiner Frau Klytämnestra und ihrem Geliebten Aegisth ermordet."
+  ],
+  "src": {
+   "title": "Elektra (Strauss)",
+   "url": "https://de.wikipedia.org/wiki/Elektra_(Strauss)",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "elektra",
+  "opera": "Elektra",
+  "composer": "Richard Strauss",
+  "premiere": 1909,
+  "article": "Elektra (Oper)",
+  "figure": "Elektra",
+  "aliases": [
+   "Elektra"
+  ],
+  "sex": "w",
+  "cause": "natur",
+  "detail": "Bricht nach dem Todestanz tot zusammen",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Nur Elektra bleibt, begrüßt ihn mit heuchlerischer Freundlichkeit und leuchtet ihm den Weg in den Palast, wo er von Orest erschlagen wird.",
+   "Elektra gehört heute zu den meistgespielten Strauss-Opern. == Handlung == === Vorgeschichte === Nach der Rückkehr aus dem Trojanischen Krieg wurde Agamemnon von seiner Frau Klytämnestra und ihrem Geliebten Aegisth ermordet."
+  ],
+  "src": {
+   "title": "Elektra (Strauss)",
+   "url": "https://de.wikipedia.org/wiki/Elektra_(Strauss)",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "mariewozzeck",
+  "opera": "Wozzeck",
+  "composer": "Alban Berg",
+  "premiere": 1925,
+  "article": "Wozzeck (Berg)",
+  "figure": "Marie",
+  "aliases": [
+   "Marie"
+  ],
+  "sex": "w",
+  "cause": "mord",
+  "detail": "Von Wozzeck erstochen",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Szene – Invention über einen Ton (H): Wozzeck und Marie – Waldweg am Teich, Es dunkelt Wozzeck tötet Marie. 3."
+  ],
+  "src": {
+   "title": "Wozzeck (Berg)",
+   "url": "https://de.wikipedia.org/wiki/Wozzeck_(Berg)",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "wozzeck",
+  "opera": "Wozzeck",
+  "composer": "Alban Berg",
+  "premiere": 1925,
+  "article": "Wozzeck (Berg)",
+  "figure": "Wozzeck",
+  "aliases": [
+   "Wozzeck"
+  ],
+  "sex": "m",
+  "cause": "suizid",
+  "detail": "Ertränkt sich im Teich",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Zunächst hatte er nur Texte zur Verfügung, die auf die „Wozzeck“ betitelte Ausgabe von Karl Emil Franzos 1879 zurückgehen.",
+   "Dessen eigene, streng quellenorientierte, jedoch auch mit Lesefehlern behaftete Ausgabe lag Berg wohl im Sommer 1921 vor, außerdem eine nochmals verbesserte Ausgabe des Insel-Verlags."
+  ],
+  "src": {
+   "title": "Wozzeck (Berg)",
+   "url": "https://de.wikipedia.org/wiki/Wozzeck_(Berg)",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "lulu",
+  "opera": "Lulu",
+  "composer": "Alban Berg",
+  "premiere": 1937,
+  "article": "Lulu (Oper)",
+  "figure": "Lulu",
+  "aliases": [
+   "Lulu"
+  ],
+  "sex": "w",
+  "cause": "mord",
+  "detail": "Von Jack the Ripper ermordet",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Werner König: Lulu und der Todeston ihrer Opfer.",
+   "Als er eines Tages nach Hause kommt und sie im Kreise ihrer Bewunderer findet, ist er rasend vor Eifersucht und fordert sie auf, mit einem Revolver Selbstmord zu begehen (Lied der Lulu: „Wenn sich die Menschen um meinetwillen umgebracht haben, so setzt das meinen Wert nicht herab“)."
+  ],
+  "src": {
+   "title": "Lulu (Oper)",
+   "url": "https://de.wikipedia.org/wiki/Lulu_(Oper)",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "schoen",
+  "opera": "Lulu",
+  "composer": "Alban Berg",
+  "premiere": 1937,
+  "article": "Lulu (Oper)",
+  "figure": "Dr. Schön",
+  "aliases": [
+   "Schön"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Lulu erschossen",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Schön – folgen drei Kunden – der Professor (≈ Arzt), der Neger (≈ Maler) sowie als letzter Kunde Jack the Ripper (≈ Dr.",
+   "Im Umfeld von Lulu leiden und sterben die Männer sowie auch eine lesbische Gräfin, welche ihrem Charme erliegt und sich sogar für sie ins Krankenhaus legt und ihre Krankheit holt und am Schluss von Lulus Mörder ebenfalls ermordet wird."
+  ],
+  "src": {
+   "title": "Lulu (Oper)",
+   "url": "https://de.wikipedia.org/wiki/Lulu_(Oper)",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "geschwitz",
+  "opera": "Lulu",
+  "composer": "Alban Berg",
+  "premiere": 1937,
+  "article": "Lulu (Oper)",
+  "figure": "Gräfin Geschwitz",
+  "aliases": [
+   "Geschwitz"
+  ],
+  "sex": "w",
+  "cause": "mord",
+  "detail": "Von Jack the Ripper ermordet",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Ein anderer ist Jack the Ripper, der zunächst Lulu und dann die Gräfin Geschwitz, ihre lesbische Freundin, umbringt."
+  ],
+  "src": {
+   "title": "Lulu (Oper)",
+   "url": "https://de.wikipedia.org/wiki/Lulu_(Oper)",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "jenufa-kind",
+  "opera": "Jenůfa",
+  "composer": "Leoš Janáček",
+  "premiere": 1904,
+  "article": "Jenůfa",
+  "figure": "Das Kind",
+  "aliases": [
+   "Kind",
+   "Kindes"
+  ],
+  "sex": "x",
+  "cause": "mord",
+  "detail": "Von der Kostelnička im Eis ertränkt",
+  "age": "<25",
+  "certainty": "belegt",
+  "evidence": [
+   "Jenůfa erwartet ein Kind von ihrem Ziehbruder Števa, und nur die Heirat mit ihm könnte sie vor der Schande der ledigen Schwangerschaft in dem kleinen Dorf retten – und damit vor dem Selbstmord. Števa, blond, hübsch und Liebling der Frauen, ist gerade bei der Musterung, und sollte er genommen werden, sieht Jenůfa keinen Ausweg aus ihrer Situation.",
+   "Jenůfa erkennt in der Kindesleiche ihren Sohn."
+  ],
+  "src": {
+   "title": "Jenůfa",
+   "url": "https://de.wikipedia.org/wiki/Jen%C5%AFfa",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "kata",
+  "opera": "Káťa Kabanová",
+  "composer": "Leoš Janáček",
+  "premiere": 1921,
+  "article": "Káťa Kabanová",
+  "figure": "Káťa",
+  "aliases": [
+   "Káťa",
+   "Katja"
+  ],
+  "sex": "w",
+  "cause": "suizid",
+  "detail": "Stürzt sich in die Wolga",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Káťa – am Ufer des Flusses herumirrend – ruft hilfesuchend nach Boris, bis er sie findet.",
+   "Der von Kuligin herbeigerufene Dikój kann nur noch ihre Leiche bergen."
+  ],
+  "src": {
+   "title": "Káťa Kabanová",
+   "url": "https://de.wikipedia.org/wiki/K%C3%A1%C5%A5a_Kabanov%C3%A1",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "zwerg",
+  "opera": "Der Zwerg",
+  "composer": "Alexander von Zemlinsky",
+  "premiere": 1922,
+  "article": "Der Zwerg (Oper)",
+  "figure": "Der Zwerg",
+  "aliases": [
+   "Zwerg"
+  ],
+  "sex": "m",
+  "cause": "natur",
+  "detail": "Stirbt am gebrochenen Herzen",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Ghita findet den zusammengebrochenen Zwerg, der sie um die weiße Rose bittet, bevor er stirbt. == Hintergrund == In Oscar Wildes tragischem Märchen spiegelt sich nicht nur Zemlinskys Identitätssuche, sondern auch seine eigene Leidensgeschichte.",
+   "Die Oper endet damit, dass der Zwerg an gebrochenem Herzen stirbt, begleitet von dem bösen und zynischen Satz der Infantin: „Geschenkt und schon verdorben, das Spielzeug zum achtzehnten Geburtstag.“ Dann tanzt sie hüpfend von dannen. == Wiederentdeckung, Musik == Bald nach Zemlinskys Tod waren seine Werke weitgehend vergessen."
+  ],
+  "src": {
+   "title": "Der Zwerg (Oper)",
+   "url": "https://de.wikipedia.org/wiki/Der_Zwerg_(Oper)",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "guido",
+  "opera": "Eine florentinische Tragödie",
+  "composer": "Alexander von Zemlinsky",
+  "premiere": 1916,
+  "article": "Eine florentinische Tragödie",
+  "figure": "Guido",
+  "aliases": [
+   "Guido"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Simone im Zweikampf getötet",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Bianca, admiring her husband's strength, rushes to embrace him and the two are reconciled as the curtain falls. == Recordings == [Conductor/Bianca/Guido/Simone] Friedrich Pleyer/Sigune Von Osten/Werner Götz/Heinz Jürgen Demitz, Fonit Cetra (1980, live at La Fenice) Gerd Albrecht/Doris Soffel/Kenneth Riegel/Guillermo Sarabia, Schwann (1984) Riccardo Chailly/Iris Vermillion/Heinz Kruse/Albert Dohmen, Decca (1996) James Conlon/Deborah Voigt/David Kuebler/Donnie Ray Albert, EMI (1997, live in Cologne) Armin Jordan/Iris Vermillion/Victor Lutsiuk/Albert Dohmen, Naive (2004) Vladimir Jurowski/Heike Wessels/Sergey Skorokhodov/Albert Dohmen, LPO (2014) Bertrand de Billy/Heidi Brunner/Charles Reid/Wolfgang Koch, Capriccio (2018) Patrick Hahn/Rachael Wilson/Benjamin Bruns/Christopher Maltman, Munich Radio Orchestra, BR-Klassik (2024) == References == Notes Sources Batta, András (2000), Opera – Komponisten, Werke, Interpreten (Könemann Verlagsgesellschaft mbH, Dutch translation) Clayton, Alfred (1992), \"Florentinische Tragödie, Eine\" in The New Grove Dictionary of Opera, ed."
+  ],
+  "src": {
+   "title": "Eine florentinische Tragödie",
+   "url": "https://en.wikipedia.org/wiki/Eine_florentinische_Trag%C3%B6die",
+   "lang": "en",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "jimmy",
+  "opera": "Aufstieg und Fall der Stadt Mahagonny",
+  "composer": "Kurt Weill",
+  "premiere": 1930,
+  "article": "Aufstieg und Fall der Stadt Mahagonny",
+  "figure": "Jimmy Mahoney",
+  "aliases": [
+   "Jimmy",
+   "Mahoney"
+  ],
+  "sex": "m",
+  "cause": "hinrichtung",
+  "detail": "Wird auf dem elektrischen Stuhl hingerichtet",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Scene 20: Hinrichtung und Tod des Jimmy Mahoney (\"The Execution and Death of Jimmy Mahoney\")"
+  ],
+  "src": {
+   "title": "Rise and Fall of the City of Mahagonny",
+   "url": "https://en.wikipedia.org/wiki/Rise_and_Fall_of_the_City_of_Mahagonny",
+   "lang": "en",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "katerina",
+  "opera": "Lady Macbeth von Mzensk",
+  "composer": "Dmitri Schostakowitsch",
+  "premiere": 1934,
+  "article": "Lady Macbeth von Mzensk",
+  "figure": "Katerina Ismailowa",
+  "aliases": [
+   "Katerina",
+   "Katja"
+  ],
+  "sex": "w",
+  "cause": "suizid",
+  "detail": "Stürzt sich mit Sonjetka in den Fluss",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Sie verscharren den Leichnam im Keller. === Dritter Akt === Katerina kann nun Sergei heiraten, doch während das Aufgebot bestellt ist, entdeckt ein Betrunkener die Leiche Sinowis und informiert die Polizei.",
+   "Doch bereits kurze Zeit später unterlagen Liebe und Sexualität wieder dem staatlichen Machtsystem. == Die musikalische Gestaltung der Katerina == Seine Titelfigur hat Schostakowitsch mit drei großen musikalischen Momenten ausgestattet."
+  ],
+  "src": {
+   "title": "Lady Macbeth von Mzensk",
+   "url": "https://de.wikipedia.org/wiki/Lady_Macbeth_von_Mzensk",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "boris-is",
+  "opera": "Lady Macbeth von Mzensk",
+  "composer": "Dmitri Schostakowitsch",
+  "premiere": 1934,
+  "article": "Lady Macbeth von Mzensk",
+  "figure": "Boris Ismailow",
+  "aliases": [
+   "Boris"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Katerina mit Pilzgift vergiftet",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Boris prügelt Sergei fast zu Tode.",
+   "Er stirbt."
+  ],
+  "src": {
+   "title": "Lady Macbeth von Mzensk",
+   "url": "https://de.wikipedia.org/wiki/Lady_Macbeth_von_Mzensk",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "cardillac",
+  "opera": "Cardillac",
+  "composer": "Paul Hindemith",
+  "premiere": 1926,
+  "article": "Cardillac",
+  "figure": "Cardillac",
+  "aliases": [
+   "Cardillac"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von der Menge erschlagen",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Cardillac schafft es, im Dunkel der Nacht bei ihr einzusteigen.",
+   "Bevor der Kavalier seinen Lohn empfangen kann, wird er von dem Goldschmied hinterrücks ermordet."
+  ],
+  "src": {
+   "title": "Cardillac",
+   "url": "https://de.wikipedia.org/wiki/Cardillac",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "fuechsin",
+  "opera": "Das schlaue Füchslein",
+  "composer": "Leoš Janáček",
+  "premiere": 1924,
+  "article": "Das schlaue Füchslein",
+  "figure": "Die Füchsin",
+  "aliases": [
+   "Füchsin"
+  ],
+  "sex": "w",
+  "cause": "mord",
+  "detail": "Vom Förster erschossen",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Die Füchsin wird im Wald gefangen und kämpft auf dem Hof des Försters um ihre Freiheit: gegen die Kinder, die sie ärgern, den lüsternen Dackel (der für den Förster steht), den Hahn, der wie der Lehrer Disziplin fordert und den sie schließlich erwürgt."
+  ],
+  "src": {
+   "title": "Das schlaue Füchslein",
+   "url": "https://de.wikipedia.org/wiki/Das_schlaue_F%C3%BCchslein",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "marty",
+  "opera": "Die Sache Makropulos",
+  "composer": "Leoš Janáček",
+  "premiere": 1926,
+  "article": "Die Sache Makropulos",
+  "figure": "Emilia Marty",
+  "aliases": [
+   "Marty",
+   "Emilia"
+  ],
+  "sex": "w",
+  "cause": "natur",
+  "detail": "Stirbt, als sie das Elixier aufgibt",
+  "age": "60+",
+  "certainty": "belegt",
+  "evidence": [
+   "Hauk-Schendorf kommt, um Emilia Marty als seine frühere Geliebte nach Spanien mitzunehmen.",
+   "Die Nachricht trifft ein, dass sein Sohn Janek sich selbst getötet hat."
+  ],
+  "src": {
+   "title": "Die Sache Makropulos",
+   "url": "https://de.wikipedia.org/wiki/Die_Sache_Makropulos",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "grimes",
+  "opera": "Peter Grimes",
+  "composer": "Benjamin Britten",
+  "premiere": 1945,
+  "article": "Peter Grimes",
+  "figure": "Peter Grimes",
+  "aliases": [
+   "Grimes"
+  ],
+  "sex": "m",
+  "cause": "suizid",
+  "detail": "Versenkt sein Boot auf See",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Nur Balstrode erfährt vom Tod des Jungen. === Dritter Akt === Gerüchte besagen, Grimes habe seinen Lehrling umgebracht.",
+   "Ohne Gerichtsverfahren erklärt der Untersuchungsrichter den Tod für einen Unfall, legt Grimes jedoch nahe, keinen neuen Lehrling anzunehmen."
+  ],
+  "src": {
+   "title": "Peter Grimes",
+   "url": "https://de.wikipedia.org/wiki/Peter_Grimes",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "billy",
+  "opera": "Billy Budd",
+  "composer": "Benjamin Britten",
+  "premiere": 1951,
+  "article": "Billy Budd (Oper)",
+  "figure": "Billy Budd",
+  "aliases": [
+   "Billy"
+  ],
+  "sex": "m",
+  "cause": "hinrichtung",
+  "detail": "Wird am Mast gehenkt",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Billy Budd wird beim Kapitän von Claggart der Meuterei bezichtigt.",
+   "Claggart wiederholt seine Anschuldigung, Billy verfällt in fassungsloses Stottern und holt zum Schlag aus, wobei er Claggart tödlich trifft."
+  ],
+  "src": {
+   "title": "Billy Budd (Oper)",
+   "url": "https://de.wikipedia.org/wiki/Billy_Budd_(Oper)",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "claggart",
+  "opera": "Billy Budd",
+  "composer": "Benjamin Britten",
+  "premiere": 1951,
+  "article": "Billy Budd (Oper)",
+  "figure": "Claggart",
+  "aliases": [
+   "Claggart"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Billy mit einem Schlag getötet",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Billy Budd wird beim Kapitän von Claggart der Meuterei bezichtigt.",
+   "Claggart wiederholt seine Anschuldigung, Billy verfällt in fassungsloses Stottern und holt zum Schlag aus, wobei er Claggart tödlich trifft."
+  ],
+  "src": {
+   "title": "Billy Budd (Oper)",
+   "url": "https://de.wikipedia.org/wiki/Billy_Budd_(Oper)",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "lucretia",
+  "opera": "The Rape of Lucretia",
+  "composer": "Benjamin Britten",
+  "premiere": 1946,
+  "article": "The Rape of Lucretia",
+  "figure": "Lucretia",
+  "aliases": [
+   "Lucretia"
+  ],
+  "sex": "w",
+  "cause": "suizid",
+  "detail": "Ersticht sich nach der Vergewaltigung",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Tarquinius bietet all seine Verführungskünste auf, um Lucretia zu beeindrucken, erzielt aber keine Fortschritte.",
+   "Lucretia begeht Selbstmord."
+  ],
+  "src": {
+   "title": "The Rape of Lucretia",
+   "url": "https://de.wikipedia.org/wiki/The_Rape_of_Lucretia",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "miles",
+  "opera": "The Turn of the Screw",
+  "composer": "Benjamin Britten",
+  "premiere": 1954,
+  "article": "The Turn of the Screw (Oper)",
+  "figure": "Miles",
+  "aliases": [
+   "Miles"
+  ],
+  "sex": "m",
+  "cause": "unklar",
+  "detail": "Stirbt in Quints Griff, Todesursache bleibt offen",
+  "age": "<25",
+  "certainty": "strittig",
+  "evidence": [
+   "Miles aber lässt mutmaßlich auf Anweisung des ehemaligen Dieners Quint den Brief verschwinden.",
+   "Als der Junge schließlich Quints Namen herausschreit, bricht er tot zusammen."
+  ],
+  "src": {
+   "title": "The Turn of the Screw (Oper)",
+   "url": "https://de.wikipedia.org/wiki/The_Turn_of_the_Screw_(Oper)",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "blanche",
+  "opera": "Dialogues des Carmélites",
+  "composer": "Francis Poulenc",
+  "premiere": 1957,
+  "article": "Dialogues des Carmélites",
+  "figure": "Blanche",
+  "aliases": [
+   "Blanche"
+  ],
+  "sex": "w",
+  "cause": "hinrichtung",
+  "detail": "Steigt als Letzte zur Guillotine",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Mutter Marie besucht Blanche, die Zuflucht in ihrem leerstehenden Elternhaus gesucht hat – ihr Vater ist als Adliger bereits hingerichtet worden – und berichtet ihr von der tödlichen Gefahr, in der sich die anderen Schwestern befinden.",
+   "Sie hat die Vision, dass das Kloster zerstört und die Schwestern den Tod erleiden werden. === Zweiter Akt === Der zweite Akt der Oper beginnt damit, wie Blanche und die ebenfalls neu in das Kloster eingetretene Novizin Constance vom heiligen Dionysius die Totenwache für die bisherige Priorin halten."
+  ],
+  "src": {
+   "title": "Dialogues des Carmélites",
+   "url": "https://de.wikipedia.org/wiki/Dialogues_des_Carm%C3%A9lites",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "croissy",
+  "opera": "Dialogues des Carmélites",
+  "composer": "Francis Poulenc",
+  "premiere": 1957,
+  "article": "Dialogues des Carmélites",
+  "figure": "Madame de Croissy",
+  "aliases": [
+   "Croissy"
+  ],
+  "sex": "w",
+  "cause": "natur",
+  "detail": "Stirbt in Todesangst",
+  "age": "60+",
+  "certainty": "belegt",
+  "evidence": [
+   "Dort wird sie von der sterbenskranken Priorin de Croissy auf das harte Leben im Kloster hingewiesen.",
+   "Blanche ist trotzdem entschlossen und will im Kloster den Namen „Blanche von der Todesangst Christi“ annehmen."
+  ],
+  "src": {
+   "title": "Dialogues des Carmélites",
+   "url": "https://de.wikipedia.org/wiki/Dialogues_des_Carm%C3%A9lites",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "pentheus",
+  "opera": "Die Bassariden",
+  "composer": "Hans Werner Henze",
+  "premiere": 1966,
+  "article": "Die Bassariden",
+  "figure": "Pentheus",
+  "aliases": [
+   "Pentheus"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von den Mänaden zerrissen",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Die beiden bekamen den Sohn Pentheus.",
+   "Semele konnte jedoch seinen Glanz nicht ertragen und verbrannte."
+  ],
+  "src": {
+   "title": "Die Bassariden",
+   "url": "https://de.wikipedia.org/wiki/Die_Bassariden",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "lear",
+  "opera": "Lear",
+  "composer": "Aribert Reimann",
+  "premiere": 1978,
+  "article": "Lear (Oper)",
+  "figure": "Lear",
+  "aliases": [
+   "Lear"
+  ],
+  "sex": "m",
+  "cause": "natur",
+  "detail": "Stirbt über Cordelias Leiche",
+  "age": "60+",
+  "certainty": "belegt",
+  "evidence": [
+   "Weil Gloster nach wie vor zu Lear steht, reißen ihm Regan und ihr Gatte Cornwall die Augen aus.",
+   "Im französischen Heerlager klagt Cordelia um den Vater, von dessen Wahnsinn sie erfahren hat."
+  ],
+  "src": {
+   "title": "Lear (Oper)",
+   "url": "https://de.wikipedia.org/wiki/Lear_(Oper)",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "cordelia",
+  "opera": "Lear",
+  "composer": "Aribert Reimann",
+  "premiere": 1978,
+  "article": "Lear (Oper)",
+  "figure": "Cordelia",
+  "aliases": [
+   "Cordelia"
+  ],
+  "sex": "w",
+  "cause": "mord",
+  "detail": "Wird gehenkt",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Lear erscheint mit der Leiche Cordelias.",
+   "Im französischen Heerlager klagt Cordelia um den Vater, von dessen Wahnsinn sie erfahren hat."
+  ],
+  "src": {
+   "title": "Lear (Oper)",
+   "url": "https://de.wikipedia.org/wiki/Lear_(Oper)",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "klinghoffer",
+  "opera": "The Death of Klinghoffer",
+  "composer": "John Adams",
+  "premiere": 1991,
+  "article": "The Death of Klinghoffer",
+  "figure": "Leon Klinghoffer",
+  "aliases": [
+   "Klinghoffer"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Terroristen erschossen",
+  "age": "60+",
+  "certainty": "belegt",
+  "evidence": [
+   "Marilyn Klinghoffer singt von Behinderung, Krankheit und Tod.",
+   "Molqui tritt auf und verkündet den Tod von Klinghoffer, der (auf der Bühne nicht sichtbar) erschossen wurde."
+  ],
+  "src": {
+   "title": "The Death of Klinghoffer",
+   "url": "https://de.wikipedia.org/wiki/The_Death_of_Klinghoffer",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "derocher",
+  "opera": "Dead Man Walking",
+  "composer": "Jake Heggie",
+  "premiere": 2000,
+  "article": "Dead Man Walking (Oper)",
+  "figure": "Joseph De Rocher",
+  "aliases": [
+   "De Rocher",
+   "Joseph"
+  ],
+  "sex": "m",
+  "cause": "hinrichtung",
+  "detail": "Wird durch Giftinjektion hingerichtet",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Joseph bittet die Eltern der Opfer um Vergebung – er hoffe, sein Tod werde ihnen Erleichterung bringen.",
+   "Als das Mädchen zu schreien anfängt, greift Joseph nach einem Messer und erdolcht sie. === Erster Akt === Szene 1."
+  ],
+  "src": {
+   "title": "Dead Man Walking (Oper)",
+   "url": "https://de.wikipedia.org/wiki/Dead_Man_Walking_(Oper)",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "jaufre",
+  "opera": "L'Amour de loin",
+  "composer": "Kaija Saariaho",
+  "premiere": 2000,
+  "article": "L’amour de loin",
+  "figure": "Jaufré Rudel",
+  "aliases": [
+   "Jaufré"
+  ],
+  "sex": "m",
+  "cause": "natur",
+  "detail": "Stirbt in Clémences Armen",
+  "age": "?",
+  "certainty": "belegt",
+  "evidence": [
+   "Jaufré verzweifelt angesichts seines bevorstehenden Todes.",
+   "Zweites Bild: „Si la mort pouvait attendre“ – Wenn der Tod warten könnte Jaufré erkennt Clémence sofort."
+  ],
+  "src": {
+   "title": "L’amour de loin",
+   "url": "https://de.wikipedia.org/wiki/L%E2%80%99amour_de_loin",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "id": "maedchen",
+  "opera": "Das Mädchen mit den Schwefelhölzern",
+  "composer": "Helmut Lachenmann",
+  "premiere": 1997,
+  "article": "Das Mädchen mit den Schwefelhölzern (Lachenmann)",
+  "figure": "Das Mädchen",
+  "aliases": [
+   "Mädchen"
+  ],
+  "sex": "w",
+  "cause": "natur",
+  "detail": "Erfriert in der Silvesternacht",
+  "age": "<25",
+  "certainty": "belegt",
+  "evidence": [
+   "Musik: Schrille Klänge verweisen auf die Kälte und die Todesangst des Mädchens."
+  ],
+  "src": {
+   "title": "Das Mädchen mit den Schwefelhölzern (Lachenmann)",
+   "url": "https://de.wikipedia.org/wiki/Das_M%C3%A4dchen_mit_den_Schwefelh%C3%B6lzern_(Lachenmann)",
+   "lang": "de",
+   "date": "2026-12-03"
+  }
+ }
+]

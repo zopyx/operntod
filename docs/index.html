@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Operntod – interaktiver Explorer</title>
+<meta name="description" content="Interaktiver Explorer zu Todesfällen in Opern: Filter und Vergleiche nach Epoche, Todesart, Geschlecht und Altersgruppe – mit Quellenbeleg für jeden Fall.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="color-scheme" content="dark">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%2314100f'/><path d='M16 6c3 4 3 9 0 13-3-4-3-9 0-13z' fill='%23d3a94f'/><rect x='14' y='19' width='4' height='8' fill='%23d3a94f'/></svg>">
+</head>
+<body>
+<a class="skip" href="#tabelle">Zum Datenbestand springen</a>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="kicker">Sterblichkeit auf der Bühne · Datenexplorer</div>
+    <h1>Opern<em>tod</em></h1>
+    <p class="lede">
+      Wer stirbt in der Oper, woran – und wie hat sich das über vier Jahrhunderte verändert?
+      Dieser Explorer zählt namentliche Todesfälle aus <strong>epochenübergreifend kuratierten Opern</strong>
+      und belegt jeden einzelnen Fall mit einer Quelle. Filtere, vergleiche, prüfe nach.
+    </p>
+    <div class="kpis">
+      <div class="kpi"><b id="kpi-cases">–</b><span>Todesfälle in der Auswahl</span></div>
+      <div class="kpi"><b id="kpi-operas">–</b><span>Opern</span></div>
+      <div class="kpi"><b id="kpi-composers">–</b><span>Komponisten</span></div>
+      <div class="kpi"><b id="kpi-span">–</b><span>Uraufführungen</span></div>
+    </div>
+  </div>
+</header>
+
+<div class="controls">
+  <div class="wrap">
+    <div class="frow">
+      <div class="fgroup wide">
+        <div class="flabel">Epoche</div>
+        <div class="chips" id="f-epoch"></div>
+      </div>
+      <div class="fgroup wide grow">
+        <div class="flabel">Todesart</div>
+        <div class="chips" id="f-cause"></div>
+      </div>
+    </div>
+    <div class="frow" style="margin-top:12px">
+      <div class="fgroup">
+        <div class="flabel">Geschlecht der Figur</div>
+        <div class="chips" id="f-sex"></div>
+      </div>
+      <div class="fgroup">
+        <div class="flabel">Altersgruppe</div>
+        <div class="chips" id="f-age"></div>
+      </div>
+      <div class="fgroup search-g">
+        <div class="flabel">Suche</div>
+        <input class="search" id="q" type="search" placeholder="Figur, Oper, Komponist …" autocomplete="off" style="width:100%">
+      </div>
+      <div class="factions">
+        <label class="switch"><input type="checkbox" id="only-verified"> nur unstrittige Zuordnungen</label>
+        <button class="btn" id="reset">Zurücksetzen</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <section id="ueberblick">
+    <div class="sec-head">
+      <div>
+        <h2>Woran sie sterben</h2>
+        <p>Absolute Zahl der Fälle und Anteil an der aktuellen Auswahl. Klick auf einen Balken filtert danach.</p>
+      </div>
+      <div class="mode" id="cause-mode" role="group" aria-label="Darstellung">
+        <button data-m="abs" aria-pressed="true">absolut</button>
+        <button data-m="pct" aria-pressed="false">Anteil</button>
+      </div>
+    </div>
+    <div class="grid-2">
+      <div class="card">
+        <h3>Todesarten</h3>
+        <p class="sub" id="cause-sub">–</p>
+        <p class="sub" style="margin-top:-10px;font-size:11.5px">Prozente gerundet, Summe kann 100 % über- oder unterschreiten.</p>
+        <div id="cause-bars"></div>
+      </div>
+      <div class="card">
+        <h3>Geschlecht der Figuren</h3>
+        <p class="sub">Wer wird auf der Bühne getötet?</p>
+        <div class="share" id="sex-share"></div>
+        <div class="share-legend" id="sex-legend"></div>
+        <h3 style="margin-top:26px">Altersgruppe</h3>
+        <p class="sub">Nur wo das Libretto das Alter hergibt. Eine 0 heißt: im Korpus nicht belegt.</p>
+        <div id="age-bars"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="epochen">
+    <div class="sec-head">
+      <div>
+        <h2>Epochen im Vergleich</h2>
+        <p>Wie verschiebt sich das Sterben von der Tragödie des 18. Jahrhunderts zur Gewalt des 20.?
+           Zusammensetzung je Epoche, wahlweise absolut oder als Anteil.</p>
+      </div>
+      <div class="mode" id="stack-mode" role="group" aria-label="Darstellung">
+        <button data-m="abs" aria-pressed="true">absolut</button>
+        <button data-m="pct" aria-pressed="false">Anteil (100 %)</button>
+      </div>
+    </div>
+    <div class="card">
+      <div class="stack-wrap">
+        <div class="stack" id="stack"></div>
+      </div>
+      <div class="legend" id="stack-legend"></div>
+      <p class="sub" style="margin:14px 0 0">Kleine Fallzahlen (Barock, Klassik) sind statistisch nicht belastbar – sie zeigen,
+        was in diesem Korpus vorkommt, nicht was „typisch“ war.</p>
+    </div>
+  </section>
+
+  <section id="vergleich">
+    <div class="sec-head">
+      <div>
+        <h2>Gegenüberstellung</h2>
+        <p>Zwei Auswahlen direkt nebeneinander – etwa Romantik gegen Moderne, oder Suizid gegen Mord.</p>
+      </div>
+    </div>
+    <div class="card">
+      <div class="cmp-controls">
+        <label class="fgroup"><span class="flabel">Merkmal</span>
+          <select id="cmp-dim" class="search">
+            <option value="epoch">Epoche</option>
+            <option value="cause">Todesart</option>
+            <option value="sex">Geschlecht</option>
+            <option value="age">Altersgruppe</option>
+          </select>
+        </label>
+        <label class="fgroup"><span class="flabel">Auswahl A</span><select id="cmp-a" class="search"></select></label>
+        <label class="fgroup"><span class="flabel">Auswahl B</span><select id="cmp-b" class="search"></select></label>
+      </div>
+      <div class="cmp" id="cmp-body"></div>
+      <p class="sub" style="margin:14px 0 0">Anteile beziehen sich auf die Fälle der jeweiligen Auswahl.
+        Der Filter „nur unstrittige“ oben gilt auch hier.</p>
+    </div>
+  </section>
+
+  <section id="tabelle">
+    <div class="sec-head">
+      <div>
+        <h2>Der Datenbestand</h2>
+        <p id="table-sub">–</p>
+      </div>
+    </div>
+    <div class="tbl-wrap" id="tbl-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th data-sort="figure" scope="col">Figur</th>
+            <th data-sort="opera" scope="col">Oper</th>
+            <th data-sort="year" scope="col">UA</th>
+            <th data-sort="cause" scope="col">Todesart</th>
+            <th data-sort="sex" scope="col">Geschlecht</th>
+            <th data-sort="age" scope="col">Alter</th>
+            <th scope="col">Beleg</th>
+          </tr>
+        </thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+    <div class="cards" id="cards"></div>
+    <div class="empty" id="empty" hidden>Keine Fälle für diese Filterkombination.</div>
+  </section>
+
+  <section id="methode">
+    <div class="sec-head">
+      <div>
+        <h2>Methode, Grenzen, Transparenz</h2>
+        <p>Was gezählt wird, was nicht – und wo die Zuordnung unsicher ist.</p>
+      </div>
+    </div>
+    <div class="method">
+      <div class="card">
+        <h3>Was ein „Fall“ ist</h3>
+        <ul>
+          <li>Gezählt wird je <strong>namentlicher Figur</strong>, die im Verlauf der Handlung stirbt – einmal pro Oper.</li>
+          <li>Nicht gezählt: Tode, die <em>vor</em> Handlungsbeginn liegen und nur berichtet werden (z. B. Pompeius im <em>Giulio Cesare</em>).</li>
+          <li>Nicht gezählt: namenlose Massenopfer, Schlachten ohne Einzelfigur, bloß angedrohte Tode.</li>
+          <li>Der Tod muss im Stück selbst eintreten und im Libretto oder in der Handlungsbeschreibung der Quelle nachvollziehbar sein.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Die Kategorien</h3>
+        <ul>
+          <li><strong>Mord / Tötung:</strong> gewaltsamer Tod durch eine andere Figur – auch im Duell oder Kampf.</li>
+          <li><strong>Suizid:</strong> die Figur tötet sich selbst.</li>
+          <li><strong>Hinrichtung:</strong> staatlich oder richterlich verhängter Tod (Guillotine, Galgen, Enthauptung).</li>
+          <li><strong>Natürlicher Tod:</strong> Krankheit, Alter, „gebrochenes Herz“, Liebestod.</li>
+          <li><strong>Unfall / Katastrophe:</strong> Feuer, Einsturz, Ertrinken, lebendig Begraben.</li>
+          <li><strong>Übernatürlich:</strong> Dämonen, Fluch, höhere Macht.</li>
+          <li><strong>Unklar / strittig:</strong> die Quelle lässt die Todesursache offen oder deutet sie nur an.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Altersgruppen</h3>
+        <p>Libretti nennen Figurenalter selten. Eine Altersgruppe wird deshalb <strong>nur</strong> gesetzt, wenn der
+           Text sie hergibt – etwa „fünfzehn Jahre“ bei Cio-Cio-San, die „alte Gräfin“ in <em>Pique Dame</em>
+           oder der „greise“ Titurel. Alle übrigen Fälle stehen auf <strong>„nicht bestimmbar“</strong>.
+           Diese Zurückhaltung ist Absicht: Eine geschätzte Zahl wäre hier eine Erfindung.</p>
+        <p style="margin-top:10px">Die Altersverteilung ist daher <em>kein</em> Abbild der Opernwirklichkeit,
+           sondern nur der schmalen, explizit belegten Teilmenge.</p>
+      </div>
+      <div class="card note" id="korpus-box">
+        <h3>Der Korpus in Zahlen</h3>
+        <p id="corpus-facts">–</p>
+        <p style="margin-top:10px">Die Epochen sind <strong>nicht gleichmäßig besetzt</strong>. Das ist kein Befund über die Operngeschichte,
+           sondern ein Artefakt der Quellenlage: Zu Repertoireopern des 19. Jahrhunderts existieren ausführliche
+           Handlungsangaben, zu Barock und Gegenwart oft nur Werkdaten. Epochenvergleiche zeigen daher Tendenzen
+           <em>innerhalb dieses Korpus</em>, keine Populationsschätzungen.</p>
+      </div>
+      <div class="card note">
+        <h3>Belastbarkeit</h3>
+        <p><strong>Jeder Fall trägt einen wörtlichen Belegsatz</strong> aus dem verlinkten Quellartikel
+           (Wikipedia, deutsch oder englisch), der automatisch extrahiert und auf Plausibilität geprüft wurde.
+           Fälle ohne Belegsatz sind nicht im Datensatz.</p>
+        <p style="margin-top:10px">Als <span class="warn">strittig</span> markiert sind Fälle, in denen schon die
+           Quelle zwischen Deutungen schwankt (etwa ob eine Figur stirbt oder nur verschwindet).
+           Mit dem Schalter oben lassen sie sich ausblenden.</p>
+        <p style="margin-top:10px">Grenzen: Der Korpus ist <em>kuratiert, nicht Zufallsstichprobe</em> – er zeigt
+           bekannte Repertoireopern, keine repräsentative Grundgesamtheit. Wikipedia ist Sekundärquelle;
+           für Einzelfallprüfungen ist das Libretto maßgeblich.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>Operntod · privater Datenexplorer · Stand <span id="gen">–</span></div>
+    <div><span id="src-count">–</span> Quellen verlinkt · nicht öffentlich, nicht indexiert</div>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

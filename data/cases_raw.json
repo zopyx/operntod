@@ -1,0 +1,2126 @@
+[
+ {
+  "id": "dido",
+  "opera": "Dido and Aeneas",
+  "composer": "Henry Purcell",
+  "premiere": 1689,
+  "article": "Dido and Aeneas",
+  "figure": "Dido",
+  "aliases": [
+   "Dido"
+  ],
+  "sex": "w",
+  "cause": "suizid",
+  "detail": "Stürzt sich in die Flammen des Scheiterhaufens",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "seneca",
+  "opera": "L'incoronazione di Poppea",
+  "composer": "Claudio Monteverdi",
+  "premiere": 1643,
+  "article": "L’incoronazione di Poppea",
+  "figure": "Seneca",
+  "aliases": [
+   "Seneca"
+  ],
+  "sex": "m",
+  "cause": "suizid",
+  "detail": "Öffnet sich auf Neros Befehl die Adern",
+  "age": "60+",
+  "certainty": "belegt"
+ },
+ {
+  "id": "mitridate",
+  "opera": "Mitridate, re di Ponto",
+  "composer": "Wolfgang Amadeus Mozart",
+  "premiere": 1770,
+  "article": "Mitridate, re di Ponto",
+  "figure": "Mitridate",
+  "aliases": [
+   "Mitridate"
+  ],
+  "sex": "m",
+  "cause": "suizid",
+  "detail": "Stürzt sich in sein Schwert, nachdem er sich verraten glaubt",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "komtur",
+  "opera": "Don Giovanni",
+  "composer": "Wolfgang Amadeus Mozart",
+  "premiere": 1787,
+  "article": "Don Giovanni",
+  "figure": "Der Komtur",
+  "aliases": [
+   "Komtur",
+   "Commendatore"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Don Giovanni im Duell erstochen, kehrt als Statue zurück",
+  "age": "60+",
+  "certainty": "belegt"
+ },
+ {
+  "id": "dongiovanni",
+  "opera": "Don Giovanni",
+  "composer": "Wolfgang Amadeus Mozart",
+  "premiere": 1787,
+  "article": "Don Giovanni",
+  "figure": "Don Giovanni",
+  "aliases": [
+   "Don Giovanni"
+  ],
+  "sex": "m",
+  "cause": "uebernatuerlich",
+  "detail": "Von höllischen Mächten verschlungen",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "euridice",
+  "opera": "Orfeo ed Euridice",
+  "composer": "Christoph Willibald Gluck",
+  "premiere": 1762,
+  "article": "Orfeo ed Euridice",
+  "figure": "Euridice",
+  "aliases": [
+   "Euridice",
+   "Eurydike"
+  ],
+  "sex": "w",
+  "cause": "uebernatuerlich",
+  "detail": "Zweiter Tod, weil Orpheus sich nach ihr umwendet",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "kaspar",
+  "opera": "Der Freischütz",
+  "composer": "Carl Maria von Weber",
+  "premiere": 1821,
+  "article": "Der Freischütz",
+  "figure": "Kaspar",
+  "aliases": [
+   "Kaspar"
+  ],
+  "sex": "m",
+  "cause": "uebernatuerlich",
+  "detail": "Von der letzten, dem Teufel geweihten Kugel getroffen",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "norma",
+  "opera": "Norma",
+  "composer": "Vincenzo Bellini",
+  "premiere": 1831,
+  "article": "Norma (Oper)",
+  "figure": "Norma",
+  "aliases": [
+   "Norma"
+  ],
+  "sex": "w",
+  "cause": "suizid",
+  "detail": "Besteigt mit Pollione den Scheiterhaufen",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "pollione",
+  "opera": "Norma",
+  "composer": "Vincenzo Bellini",
+  "premiere": 1831,
+  "article": "Norma (Oper)",
+  "figure": "Pollione",
+  "aliases": [
+   "Pollione"
+  ],
+  "sex": "m",
+  "cause": "suizid",
+  "detail": "Besteigt mit Norma den Scheiterhaufen",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "arturo",
+  "opera": "Lucia di Lammermoor",
+  "composer": "Gaetano Donizetti",
+  "premiere": 1835,
+  "article": "Lucia di Lammermoor",
+  "figure": "Arturo",
+  "aliases": [
+   "Arturo"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Lucia in der Hochzeitsnacht erstochen",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "lucia",
+  "opera": "Lucia di Lammermoor",
+  "composer": "Gaetano Donizetti",
+  "premiere": 1835,
+  "article": "Lucia di Lammermoor",
+  "figure": "Lucia",
+  "aliases": [
+   "Lucia"
+  ],
+  "sex": "w",
+  "cause": "natur",
+  "detail": "Stirbt nach dem Wahnsinnsanfall",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "annabolena",
+  "opera": "Anna Bolena",
+  "composer": "Gaetano Donizetti",
+  "premiere": 1830,
+  "article": "Anna Bolena",
+  "figure": "Anna Bolena",
+  "aliases": [
+   "Anna Bolena",
+   "Bolena"
+  ],
+  "sex": "w",
+  "cause": "hinrichtung",
+  "detail": "Wird im Tower hingerichtet",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "mariastuarda",
+  "opera": "Maria Stuarda",
+  "composer": "Gaetano Donizetti",
+  "premiere": 1835,
+  "article": "Maria Stuarda",
+  "figure": "Maria Stuarda",
+  "aliases": [
+   "Maria Stuarda"
+  ],
+  "sex": "w",
+  "cause": "hinrichtung",
+  "detail": "Wird enthauptet",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "devereux",
+  "opera": "Roberto Devereux",
+  "composer": "Gaetano Donizetti",
+  "premiere": 1837,
+  "article": "Roberto Devereux",
+  "figure": "Roberto Devereux",
+  "aliases": [
+   "Roberto",
+   "Devereux"
+  ],
+  "sex": "m",
+  "cause": "hinrichtung",
+  "detail": "Wird hingerichtet",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "gennaro",
+  "opera": "Lucrezia Borgia",
+  "composer": "Gaetano Donizetti",
+  "premiere": 1833,
+  "article": "Lucrezia Borgia (Oper)",
+  "figure": "Gennaro",
+  "aliases": [
+   "Gennaro"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von der eigenen Mutter unwissentlich vergiftet",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "lucrezia",
+  "opera": "Lucrezia Borgia",
+  "composer": "Gaetano Donizetti",
+  "premiere": 1833,
+  "article": "Lucrezia Borgia (Oper)",
+  "figure": "Lucrezia Borgia",
+  "aliases": [
+   "Lucrezia"
+  ],
+  "sex": "w",
+  "cause": "suizid",
+  "detail": "Trinkt das Gift, das sie selbst bereitete",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "riccardo",
+  "opera": "I puritani",
+  "composer": "Vincenzo Bellini",
+  "premiere": 1835,
+  "article": "I puritani",
+  "figure": "Riccardo",
+  "aliases": [
+   "Riccardo"
+  ],
+  "sex": "m",
+  "cause": "suizid",
+  "detail": "Tötet sich, als er Elvira verloren glaubt",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "raoul",
+  "opera": "Les Huguenots",
+  "composer": "Giacomo Meyerbeer",
+  "premiere": 1836,
+  "article": "Les Huguenots",
+  "figure": "Raoul",
+  "aliases": [
+   "Raoul"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Wird im Bartholomäus-Massaker getötet",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "valentine",
+  "opera": "Les Huguenots",
+  "composer": "Giacomo Meyerbeer",
+  "premiere": 1836,
+  "article": "Les Huguenots",
+  "figure": "Valentine",
+  "aliases": [
+   "Valentine",
+   "Valentina"
+  ],
+  "sex": "w",
+  "cause": "mord",
+  "detail": "Stirbt im Massaker an Raouls Seite",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "marcel",
+  "opera": "Les Huguenots",
+  "composer": "Giacomo Meyerbeer",
+  "premiere": 1836,
+  "article": "Les Huguenots",
+  "figure": "Marcel",
+  "aliases": [
+   "Marcel"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Fällt im Massaker",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "jean",
+  "opera": "Le prophète",
+  "composer": "Giacomo Meyerbeer",
+  "premiere": 1849,
+  "article": "Le prophète",
+  "figure": "Jean",
+  "aliases": [
+   "Jean",
+   "Johann"
+  ],
+  "sex": "m",
+  "cause": "unfall",
+  "detail": "Stirbt beim Einsturz des Palastes",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "fides",
+  "opera": "Le prophète",
+  "composer": "Giacomo Meyerbeer",
+  "premiere": 1849,
+  "article": "Le prophète",
+  "figure": "Fidès",
+  "aliases": [
+   "Fidès",
+   "Fides"
+  ],
+  "sex": "w",
+  "cause": "unfall",
+  "detail": "Stirbt mit Jean in den Flammen",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "senta",
+  "opera": "Der fliegende Holländer",
+  "composer": "Richard Wagner",
+  "premiere": 1843,
+  "article": "Der fliegende Holländer",
+  "figure": "Senta",
+  "aliases": [
+   "Senta"
+  ],
+  "sex": "w",
+  "cause": "suizid",
+  "detail": "Stürzt sich von der Klippe ins Meer",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "elisabeth",
+  "opera": "Tannhäuser",
+  "composer": "Richard Wagner",
+  "premiere": 1845,
+  "article": "Tannhäuser und der Sängerkrieg auf Wartburg",
+  "figure": "Elisabeth",
+  "aliases": [
+   "Elisabeth"
+  ],
+  "sex": "w",
+  "cause": "natur",
+  "detail": "Stirbt aus Kummer und Entsagung",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "tannhaeuser",
+  "opera": "Tannhäuser",
+  "composer": "Richard Wagner",
+  "premiere": 1845,
+  "article": "Tannhäuser und der Sängerkrieg auf Wartburg",
+  "figure": "Tannhäuser",
+  "aliases": [
+   "Tannhäuser"
+  ],
+  "sex": "m",
+  "cause": "natur",
+  "detail": "Bricht über Elisabeths Bahre tot zusammen",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "telramund",
+  "opera": "Lohengrin",
+  "composer": "Richard Wagner",
+  "premiere": 1850,
+  "article": "Lohengrin",
+  "figure": "Friedrich von Telramund",
+  "aliases": [
+   "Telramund"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Lohengrin im Gottesgericht erschlagen",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "tristan",
+  "opera": "Tristan und Isolde",
+  "composer": "Richard Wagner",
+  "premiere": 1865,
+  "article": "Tristan und Isolde (Oper)",
+  "figure": "Tristan",
+  "aliases": [
+   "Tristan"
+  ],
+  "sex": "m",
+  "cause": "natur",
+  "detail": "Stirbt an der unheilbaren Wunde",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "isolde",
+  "opera": "Tristan und Isolde",
+  "composer": "Richard Wagner",
+  "premiere": 1865,
+  "article": "Tristan und Isolde (Oper)",
+  "figure": "Isolde",
+  "aliases": [
+   "Isolde"
+  ],
+  "sex": "w",
+  "cause": "natur",
+  "detail": "Liebestod über Tristans Leiche",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "melot",
+  "opera": "Tristan und Isolde",
+  "composer": "Richard Wagner",
+  "premiere": 1865,
+  "article": "Tristan und Isolde (Oper)",
+  "figure": "Melot",
+  "aliases": [
+   "Melot"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Kurwenal im Kampf getötet",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "kurwenal",
+  "opera": "Tristan und Isolde",
+  "composer": "Richard Wagner",
+  "premiere": 1865,
+  "article": "Tristan und Isolde (Oper)",
+  "figure": "Kurwenal",
+  "aliases": [
+   "Kurwenal"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Fällt im Kampf um Tristan",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "rienzi",
+  "opera": "Rienzi",
+  "composer": "Richard Wagner",
+  "premiere": 1842,
+  "article": "Rienzi",
+  "figure": "Cola Rienzi",
+  "aliases": [
+   "Rienzi"
+  ],
+  "sex": "m",
+  "cause": "unfall",
+  "detail": "Stirbt im brennenden Kapitol",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "siegmund",
+  "opera": "Die Walküre",
+  "composer": "Richard Wagner",
+  "premiere": 1870,
+  "article": "Die Walküre",
+  "figure": "Siegmund",
+  "aliases": [
+   "Siegmund"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Hunding im Kampf getötet",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "hunding",
+  "opera": "Die Walküre",
+  "composer": "Richard Wagner",
+  "premiere": 1870,
+  "article": "Die Walküre",
+  "figure": "Hunding",
+  "aliases": [
+   "Hunding"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Wotan mit einem Blick getötet",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "sieglinde",
+  "opera": "Die Walküre",
+  "composer": "Richard Wagner",
+  "premiere": 1870,
+  "article": "Die Walküre",
+  "figure": "Sieglinde",
+  "aliases": [
+   "Sieglinde"
+  ],
+  "sex": "w",
+  "cause": "natur",
+  "detail": "Stirbt bei der Geburt Siegfrieds",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "fafner",
+  "opera": "Siegfried",
+  "composer": "Richard Wagner",
+  "premiere": 1876,
+  "article": "Siegfried (Oper)",
+  "figure": "Fafner",
+  "aliases": [
+   "Fafner"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Siegfried erstochen",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "mime",
+  "opera": "Siegfried",
+  "composer": "Richard Wagner",
+  "premiere": 1876,
+  "article": "Siegfried (Oper)",
+  "figure": "Mime",
+  "aliases": [
+   "Mime"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Siegfried erschlagen",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "siegfried",
+  "opera": "Götterdämmerung",
+  "composer": "Richard Wagner",
+  "premiere": 1876,
+  "article": "Götterdämmerung",
+  "figure": "Siegfried",
+  "aliases": [
+   "Siegfried"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Hagen hinterrücks erstochen",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "bruennhilde",
+  "opera": "Götterdämmerung",
+  "composer": "Richard Wagner",
+  "premiere": 1876,
+  "article": "Götterdämmerung",
+  "figure": "Brünnhilde",
+  "aliases": [
+   "Brünnhilde",
+   "Brunnhilde"
+  ],
+  "sex": "w",
+  "cause": "suizid",
+  "detail": "Stürzt sich in Siegfrieds Scheiterhaufen",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "hagen",
+  "opera": "Götterdämmerung",
+  "composer": "Richard Wagner",
+  "premiere": 1876,
+  "article": "Götterdämmerung",
+  "figure": "Hagen",
+  "aliases": [
+   "Hagen"
+  ],
+  "sex": "m",
+  "cause": "uebernatuerlich",
+  "detail": "Von den Rheintöchtern in die Tiefe gezogen",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "titurel",
+  "opera": "Parsifal",
+  "composer": "Richard Wagner",
+  "premiere": 1882,
+  "article": "Parsifal",
+  "figure": "Titurel",
+  "aliases": [
+   "Titurel"
+  ],
+  "sex": "m",
+  "cause": "natur",
+  "detail": "Stirbt, als Amfortas den Gral enthüllt",
+  "age": "60+",
+  "certainty": "belegt"
+ },
+ {
+  "id": "kundry",
+  "opera": "Parsifal",
+  "composer": "Richard Wagner",
+  "premiere": 1882,
+  "article": "Parsifal",
+  "figure": "Kundry",
+  "aliases": [
+   "Kundry"
+  ],
+  "sex": "w",
+  "cause": "natur",
+  "detail": "Sinkt entseelt nieder",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "banco",
+  "opera": "Macbeth",
+  "composer": "Giuseppe Verdi",
+  "premiere": 1847,
+  "article": "Macbeth (Verdi)",
+  "figure": "Banco",
+  "aliases": [
+   "Banco",
+   "Banquo"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Macbeths Schergen ermordet",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "ladymacbeth",
+  "opera": "Macbeth",
+  "composer": "Giuseppe Verdi",
+  "premiere": 1847,
+  "article": "Macbeth (Verdi)",
+  "figure": "Lady Macbeth",
+  "aliases": [
+   "Lady Macbeth"
+  ],
+  "sex": "w",
+  "cause": "suizid",
+  "detail": "Nimmt sich im Wahnsinn das Leben",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "macbeth",
+  "opera": "Macbeth",
+  "composer": "Giuseppe Verdi",
+  "premiere": 1847,
+  "article": "Macbeth (Verdi)",
+  "figure": "Macbeth",
+  "aliases": [
+   "Macbeth"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Macduff getötet",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "gilda",
+  "opera": "Rigoletto",
+  "composer": "Giuseppe Verdi",
+  "premiere": 1851,
+  "article": "Rigoletto",
+  "figure": "Gilda",
+  "aliases": [
+   "Gilda"
+  ],
+  "sex": "w",
+  "cause": "mord",
+  "detail": "Von Sparafucile erstochen",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "leonora",
+  "opera": "Il trovatore",
+  "composer": "Giuseppe Verdi",
+  "premiere": 1853,
+  "article": "Il trovatore",
+  "figure": "Leonora",
+  "aliases": [
+   "Leonora"
+  ],
+  "sex": "w",
+  "cause": "suizid",
+  "detail": "Trinkt Gift, um Manrico zu retten",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "manrico",
+  "opera": "Il trovatore",
+  "composer": "Giuseppe Verdi",
+  "premiere": 1853,
+  "article": "Il trovatore",
+  "figure": "Manrico",
+  "aliases": [
+   "Manrico"
+  ],
+  "sex": "m",
+  "cause": "hinrichtung",
+  "detail": "Wird enthauptet",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "azucena",
+  "opera": "Il trovatore",
+  "composer": "Giuseppe Verdi",
+  "premiere": 1853,
+  "article": "Il trovatore",
+  "figure": "Azucena",
+  "aliases": [
+   "Azucena"
+  ],
+  "sex": "w",
+  "cause": "hinrichtung",
+  "detail": "Wird zum Scheiterhaufen geführt",
+  "age": "?",
+  "certainty": "strittig"
+ },
+ {
+  "id": "violetta",
+  "opera": "La traviata",
+  "composer": "Giuseppe Verdi",
+  "premiere": 1853,
+  "article": "La traviata",
+  "figure": "Violetta Valéry",
+  "aliases": [
+   "Violetta"
+  ],
+  "sex": "w",
+  "cause": "natur",
+  "detail": "Stirbt an der Schwindsucht",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "boccanegra",
+  "opera": "Simon Boccanegra",
+  "composer": "Giuseppe Verdi",
+  "premiere": 1857,
+  "article": "Simon Boccanegra",
+  "figure": "Simon Boccanegra",
+  "aliases": [
+   "Boccanegra"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Paolo vergiftet",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "paolo",
+  "opera": "Simon Boccanegra",
+  "composer": "Giuseppe Verdi",
+  "premiere": 1857,
+  "article": "Simon Boccanegra",
+  "figure": "Paolo Albiani",
+  "aliases": [
+   "Paolo"
+  ],
+  "sex": "m",
+  "cause": "hinrichtung",
+  "detail": "Wird hingerichtet",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "gustavo",
+  "opera": "Un ballo in maschera",
+  "composer": "Giuseppe Verdi",
+  "premiere": 1859,
+  "article": "Un ballo in maschera",
+  "figure": "Gustavo",
+  "aliases": [
+   "Gustavo",
+   "Riccardo"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Anckarström erschossen",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "carlo",
+  "opera": "La forza del destino",
+  "composer": "Giuseppe Verdi",
+  "premiere": 1862,
+  "article": "La forza del destino",
+  "figure": "Don Carlo",
+  "aliases": [
+   "Don Carlo",
+   "Carlo"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Alvaro im Duell getötet",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "leonora2",
+  "opera": "La forza del destino",
+  "composer": "Giuseppe Verdi",
+  "premiere": 1862,
+  "article": "La forza del destino",
+  "figure": "Leonora",
+  "aliases": [
+   "Leonora"
+  ],
+  "sex": "w",
+  "cause": "natur",
+  "detail": "Stirbt an den Folgen der Verletzung",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "posa",
+  "opera": "Don Carlos",
+  "composer": "Giuseppe Verdi",
+  "premiere": 1867,
+  "article": "Don Carlos (Verdi)",
+  "figure": "Marquis von Posa",
+  "aliases": [
+   "Posa"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Carlos' Gefolge erschossen",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "radames",
+  "opera": "Aida",
+  "composer": "Giuseppe Verdi",
+  "premiere": 1871,
+  "article": "Aida (Oper)",
+  "figure": "Radames",
+  "aliases": [
+   "Radames",
+   "Radamès"
+  ],
+  "sex": "m",
+  "cause": "unfall",
+  "detail": "Lebendig in der Gruft eingeschlossen",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "aida",
+  "opera": "Aida",
+  "composer": "Giuseppe Verdi",
+  "premiere": 1871,
+  "article": "Aida (Oper)",
+  "figure": "Aida",
+  "aliases": [
+   "Aida"
+  ],
+  "sex": "w",
+  "cause": "unfall",
+  "detail": "Teilt Radames' Tod in der Gruft",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "amonasro",
+  "opera": "Aida",
+  "composer": "Giuseppe Verdi",
+  "premiere": 1871,
+  "article": "Aida (Oper)",
+  "figure": "Amonasro",
+  "aliases": [
+   "Amonasro"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Fällt im Kampf",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "desdemona",
+  "opera": "Otello",
+  "composer": "Giuseppe Verdi",
+  "premiere": 1887,
+  "article": "Otello (Verdi)",
+  "figure": "Desdemona",
+  "aliases": [
+   "Desdemona"
+  ],
+  "sex": "w",
+  "cause": "mord",
+  "detail": "Von Otello erdrosselt",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "otello",
+  "opera": "Otello",
+  "composer": "Giuseppe Verdi",
+  "premiere": 1887,
+  "article": "Otello (Verdi)",
+  "figure": "Otello",
+  "aliases": [
+   "Otello"
+  ],
+  "sex": "m",
+  "cause": "suizid",
+  "detail": "Ersticht sich selbst",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "emilia",
+  "opera": "Otello",
+  "composer": "Giuseppe Verdi",
+  "premiere": 1887,
+  "article": "Otello (Verdi)",
+  "figure": "Emilia",
+  "aliases": [
+   "Emilia"
+  ],
+  "sex": "w",
+  "cause": "mord",
+  "detail": "Von Otello erstochen",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "roderigo",
+  "opera": "Otello",
+  "composer": "Giuseppe Verdi",
+  "premiere": 1887,
+  "article": "Otello (Verdi)",
+  "figure": "Roderigo",
+  "aliases": [
+   "Roderigo",
+   "Rodrigo"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Jago erstochen",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "boris",
+  "opera": "Boris Godunow",
+  "composer": "Modest Mussorgski",
+  "premiere": 1874,
+  "article": "Boris Godunow",
+  "figure": "Boris Godunow",
+  "aliases": [
+   "Boris"
+  ],
+  "sex": "m",
+  "cause": "natur",
+  "detail": "Stirbt nach Wahnvisionen und Zusammenbruch",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "lenski",
+  "opera": "Eugen Onegin",
+  "composer": "Pjotr Tschaikowski",
+  "premiere": 1879,
+  "article": "Eugen Onegin (Oper)",
+  "figure": "Lenski",
+  "aliases": [
+   "Lenski",
+   "Lenski"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Onegin im Duell erschossen",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "graefin",
+  "opera": "Pique Dame",
+  "composer": "Pjotr Tschaikowski",
+  "premiere": 1890,
+  "article": "Pique Dame (Oper)",
+  "figure": "Die alte Gräfin",
+  "aliases": [
+   "Gräfin"
+  ],
+  "sex": "w",
+  "cause": "natur",
+  "detail": "Stirbt vor Schreck über Hermanns Pistole",
+  "age": "60+",
+  "certainty": "belegt"
+ },
+ {
+  "id": "lisa",
+  "opera": "Pique Dame",
+  "composer": "Pjotr Tschaikowski",
+  "premiere": 1890,
+  "article": "Pique Dame (Oper)",
+  "figure": "Lisa",
+  "aliases": [
+   "Lisa"
+  ],
+  "sex": "w",
+  "cause": "suizid",
+  "detail": "Ertränkt sich im Winterkanal",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "hermann",
+  "opera": "Pique Dame",
+  "composer": "Pjotr Tschaikowski",
+  "premiere": 1890,
+  "article": "Pique Dame (Oper)",
+  "figure": "Hermann",
+  "aliases": [
+   "Hermann"
+  ],
+  "sex": "m",
+  "cause": "suizid",
+  "detail": "Ersticht sich",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "carmen",
+  "opera": "Carmen",
+  "composer": "Georges Bizet",
+  "premiere": 1875,
+  "article": "Carmen (Oper)",
+  "figure": "Carmen",
+  "aliases": [
+   "Carmen"
+  ],
+  "sex": "w",
+  "cause": "mord",
+  "detail": "Von Don José erstochen",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "cassandre",
+  "opera": "Les Troyens",
+  "composer": "Hector Berlioz",
+  "premiere": 1863,
+  "article": "Les Troyens",
+  "figure": "Cassandre",
+  "aliases": [
+   "Cassandre",
+   "Cassandra"
+  ],
+  "sex": "w",
+  "cause": "suizid",
+  "detail": "Sucht den Tod im brennenden Troja",
+  "age": "?",
+  "certainty": "strittig"
+ },
+ {
+  "id": "didon",
+  "opera": "Les Troyens",
+  "composer": "Hector Berlioz",
+  "premiere": 1863,
+  "article": "Les Troyens",
+  "figure": "Didon",
+  "aliases": [
+   "Didon",
+   "Dido"
+  ],
+  "sex": "w",
+  "cause": "suizid",
+  "detail": "Stürzt sich in das Schwert",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "valentin",
+  "opera": "Faust",
+  "composer": "Charles Gounod",
+  "premiere": 1859,
+  "article": "Faust (Gounod)",
+  "figure": "Valentin",
+  "aliases": [
+   "Valentin"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Faust im Duell erstochen",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "romeo",
+  "opera": "Roméo et Juliette",
+  "composer": "Charles Gounod",
+  "premiere": 1867,
+  "article": "Roméo et Juliette (Gounod)",
+  "figure": "Roméo",
+  "aliases": [
+   "Roméo",
+   "Romeo"
+  ],
+  "sex": "m",
+  "cause": "suizid",
+  "detail": "Trinkt das Gift am Grab Julias",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "juliette",
+  "opera": "Roméo et Juliette",
+  "composer": "Charles Gounod",
+  "premiere": 1867,
+  "article": "Roméo et Juliette (Gounod)",
+  "figure": "Juliette",
+  "aliases": [
+   "Juliette",
+   "Julia"
+  ],
+  "sex": "w",
+  "cause": "suizid",
+  "detail": "Ersticht sich an Romeos Dolch",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "ophelie",
+  "opera": "Hamlet",
+  "composer": "Ambroise Thomas",
+  "premiere": 1868,
+  "article": "Hamlet (Thomas)",
+  "figure": "Ophélie",
+  "aliases": [
+   "Ophélie",
+   "Ophelia"
+  ],
+  "sex": "w",
+  "cause": "suizid",
+  "detail": "Ertrinkt im Wahnsinn",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "hamlet",
+  "opera": "Hamlet",
+  "composer": "Ambroise Thomas",
+  "premiere": 1868,
+  "article": "Hamlet (Thomas)",
+  "figure": "Hamlet",
+  "aliases": [
+   "Hamlet"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Wird im Finale tödlich verwundet",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "gertrude",
+  "opera": "Hamlet",
+  "composer": "Ambroise Thomas",
+  "premiere": 1868,
+  "article": "Hamlet (Thomas)",
+  "figure": "Gertrude",
+  "aliases": [
+   "Gertrude"
+  ],
+  "sex": "w",
+  "cause": "mord",
+  "detail": "Trinkt den vergifteten Becher",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "claudius",
+  "opera": "Hamlet",
+  "composer": "Ambroise Thomas",
+  "premiere": 1868,
+  "article": "Hamlet (Thomas)",
+  "figure": "Claudius",
+  "aliases": [
+   "Claudius"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Hamlet erstochen",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "polonius",
+  "opera": "Hamlet",
+  "composer": "Ambroise Thomas",
+  "premiere": 1868,
+  "article": "Hamlet (Thomas)",
+  "figure": "Polonius",
+  "aliases": [
+   "Polonius"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Hamlet hinter dem Vorhang erstochen",
+  "age": "60+",
+  "certainty": "belegt"
+ },
+ {
+  "id": "mignon",
+  "opera": "Mignon",
+  "composer": "Ambroise Thomas",
+  "premiere": 1866,
+  "article": "Mignon (Oper)",
+  "figure": "Mignon",
+  "aliases": [
+   "Mignon"
+  ],
+  "sex": "w",
+  "cause": "natur",
+  "detail": "Stirbt nach der Wiedererkennung",
+  "age": "?",
+  "certainty": "strittig"
+ },
+ {
+  "id": "samson",
+  "opera": "Samson et Dalila",
+  "composer": "Camille Saint-Saëns",
+  "premiere": 1877,
+  "article": "Samson et Dalila",
+  "figure": "Samson",
+  "aliases": [
+   "Samson"
+  ],
+  "sex": "m",
+  "cause": "unfall",
+  "detail": "Reißt den Tempel über sich und den Feinden zusammen",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "dalila",
+  "opera": "Samson et Dalila",
+  "composer": "Camille Saint-Saëns",
+  "premiere": 1877,
+  "article": "Samson et Dalila",
+  "figure": "Dalila",
+  "aliases": [
+   "Dalila"
+  ],
+  "sex": "w",
+  "cause": "unfall",
+  "detail": "Stirbt beim Einsturz des Tempels",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "turiddu",
+  "opera": "Cavalleria rusticana",
+  "composer": "Pietro Mascagni",
+  "premiere": 1890,
+  "article": "Cavalleria rusticana",
+  "figure": "Turiddu",
+  "aliases": [
+   "Turiddu"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Alfio im Duell getötet",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "nedda",
+  "opera": "Pagliacci",
+  "composer": "Ruggero Leoncavallo",
+  "premiere": 1892,
+  "article": "Pagliacci",
+  "figure": "Nedda",
+  "aliases": [
+   "Nedda"
+  ],
+  "sex": "w",
+  "cause": "mord",
+  "detail": "Von Canio auf offener Bühne erstochen",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "silvio",
+  "opera": "Pagliacci",
+  "composer": "Ruggero Leoncavallo",
+  "premiere": 1892,
+  "article": "Pagliacci",
+  "figure": "Silvio",
+  "aliases": [
+   "Silvio"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Canio erstochen",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "manon",
+  "opera": "Manon Lescaut",
+  "composer": "Giacomo Puccini",
+  "premiere": 1893,
+  "article": "Manon Lescaut (Puccini)",
+  "figure": "Manon",
+  "aliases": [
+   "Manon"
+  ],
+  "sex": "w",
+  "cause": "natur",
+  "detail": "Stirbt erschöpft in der Wüste Louisianas",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "mimi",
+  "opera": "La bohème",
+  "composer": "Giacomo Puccini",
+  "premiere": 1896,
+  "article": "La bohème",
+  "figure": "Mimì",
+  "aliases": [
+   "Mimì"
+  ],
+  "sex": "w",
+  "cause": "natur",
+  "detail": "Stirbt an der Schwindsucht",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "chenier",
+  "opera": "Andrea Chénier",
+  "composer": "Umberto Giordano",
+  "premiere": 1896,
+  "article": "Andrea Chénier",
+  "figure": "Andrea Chénier",
+  "aliases": [
+   "Chénier",
+   "Chenier"
+  ],
+  "sex": "m",
+  "cause": "hinrichtung",
+  "detail": "Wird guillotiniert",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "maddalena",
+  "opera": "Andrea Chénier",
+  "composer": "Umberto Giordano",
+  "premiere": 1896,
+  "article": "Andrea Chénier",
+  "figure": "Maddalena",
+  "aliases": [
+   "Maddalena",
+   "Madeleine"
+  ],
+  "sex": "w",
+  "cause": "hinrichtung",
+  "detail": "Folgt Chénier zur Guillotine",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "fedora",
+  "opera": "Fedora",
+  "composer": "Umberto Giordano",
+  "premiere": 1898,
+  "article": "Fedora (Oper)",
+  "figure": "Fedora",
+  "aliases": [
+   "Fedora"
+  ],
+  "sex": "w",
+  "cause": "suizid",
+  "detail": "Nimmt Gift",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "werther",
+  "opera": "Werther",
+  "composer": "Jules Massenet",
+  "premiere": 1892,
+  "article": "Werther (Massenet)",
+  "figure": "Werther",
+  "aliases": [
+   "Werther"
+  ],
+  "sex": "m",
+  "cause": "suizid",
+  "detail": "Erschießt sich",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "scarpia",
+  "opera": "Tosca",
+  "composer": "Giacomo Puccini",
+  "premiere": 1900,
+  "article": "Tosca",
+  "figure": "Scarpia",
+  "aliases": [
+   "Scarpia"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Tosca erstochen",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "cavaradossi",
+  "opera": "Tosca",
+  "composer": "Giacomo Puccini",
+  "premiere": 1900,
+  "article": "Tosca",
+  "figure": "Cavaradossi",
+  "aliases": [
+   "Cavaradossi"
+  ],
+  "sex": "m",
+  "cause": "hinrichtung",
+  "detail": "Wird standrechtlich erschossen",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "tosca",
+  "opera": "Tosca",
+  "composer": "Giacomo Puccini",
+  "premiere": 1900,
+  "article": "Tosca",
+  "figure": "Tosca",
+  "aliases": [
+   "Tosca"
+  ],
+  "sex": "w",
+  "cause": "suizid",
+  "detail": "Stürzt sich von der Engelsburg",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "butterfly",
+  "opera": "Madama Butterfly",
+  "composer": "Giacomo Puccini",
+  "premiere": 1904,
+  "article": "Madama Butterfly",
+  "figure": "Cio-Cio-San",
+  "aliases": [
+   "Cio-Cio-San",
+   "Butterfly"
+  ],
+  "sex": "w",
+  "cause": "suizid",
+  "detail": "Erdolcht sich mit dem Ehrendolch",
+  "age": "<25",
+  "certainty": "belegt"
+ },
+ {
+  "id": "pelleas",
+  "opera": "Pelléas et Mélisande",
+  "composer": "Claude Debussy",
+  "premiere": 1902,
+  "article": "Pelléas et Mélisande (Oper)",
+  "figure": "Pelléas",
+  "aliases": [
+   "Pelléas"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Golaud erschlagen",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "melisande",
+  "opera": "Pelléas et Mélisande",
+  "composer": "Claude Debussy",
+  "premiere": 1902,
+  "article": "Pelléas et Mélisande (Oper)",
+  "figure": "Mélisande",
+  "aliases": [
+   "Mélisande"
+  ],
+  "sex": "w",
+  "cause": "natur",
+  "detail": "Stirbt wenige Tage nach der Geburt",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "jochanaan",
+  "opera": "Salome",
+  "composer": "Richard Strauss",
+  "premiere": 1905,
+  "article": "Salome (Oper)",
+  "figure": "Jochanaan",
+  "aliases": [
+   "Jochanaan"
+  ],
+  "sex": "m",
+  "cause": "hinrichtung",
+  "detail": "Wird enthauptet",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "salome",
+  "opera": "Salome",
+  "composer": "Richard Strauss",
+  "premiere": 1905,
+  "article": "Salome (Oper)",
+  "figure": "Salome",
+  "aliases": [
+   "Salome"
+  ],
+  "sex": "w",
+  "cause": "hinrichtung",
+  "detail": "Von des Tetrarchen Soldaten zerschmettert",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "narraboth",
+  "opera": "Salome",
+  "composer": "Richard Strauss",
+  "premiere": 1905,
+  "article": "Salome (Oper)",
+  "figure": "Narraboth",
+  "aliases": [
+   "Narraboth"
+  ],
+  "sex": "m",
+  "cause": "suizid",
+  "detail": "Ersticht sich aus Eifersucht",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "klytaemnestra",
+  "opera": "Elektra",
+  "composer": "Richard Strauss",
+  "premiere": 1909,
+  "article": "Elektra (Oper)",
+  "figure": "Klytämnestra",
+  "aliases": [
+   "Klytämnestra"
+  ],
+  "sex": "w",
+  "cause": "mord",
+  "detail": "Von Orest erschlagen",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "aegisth",
+  "opera": "Elektra",
+  "composer": "Richard Strauss",
+  "premiere": 1909,
+  "article": "Elektra (Oper)",
+  "figure": "Aegisth",
+  "aliases": [
+   "Aegisth"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Orest erschlagen",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "elektra",
+  "opera": "Elektra",
+  "composer": "Richard Strauss",
+  "premiere": 1909,
+  "article": "Elektra (Oper)",
+  "figure": "Elektra",
+  "aliases": [
+   "Elektra"
+  ],
+  "sex": "w",
+  "cause": "natur",
+  "detail": "Bricht nach dem Todestanz tot zusammen",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "mariewozzeck",
+  "opera": "Wozzeck",
+  "composer": "Alban Berg",
+  "premiere": 1925,
+  "article": "Wozzeck (Berg)",
+  "figure": "Marie",
+  "aliases": [
+   "Marie"
+  ],
+  "sex": "w",
+  "cause": "mord",
+  "detail": "Von Wozzeck erstochen",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "wozzeck",
+  "opera": "Wozzeck",
+  "composer": "Alban Berg",
+  "premiere": 1925,
+  "article": "Wozzeck (Berg)",
+  "figure": "Wozzeck",
+  "aliases": [
+   "Wozzeck"
+  ],
+  "sex": "m",
+  "cause": "suizid",
+  "detail": "Ertränkt sich im Teich",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "lulu",
+  "opera": "Lulu",
+  "composer": "Alban Berg",
+  "premiere": 1937,
+  "article": "Lulu (Oper)",
+  "figure": "Lulu",
+  "aliases": [
+   "Lulu"
+  ],
+  "sex": "w",
+  "cause": "mord",
+  "detail": "Von Jack the Ripper ermordet",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "schoen",
+  "opera": "Lulu",
+  "composer": "Alban Berg",
+  "premiere": 1937,
+  "article": "Lulu (Oper)",
+  "figure": "Dr. Schön",
+  "aliases": [
+   "Schön"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Lulu erschossen",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "geschwitz",
+  "opera": "Lulu",
+  "composer": "Alban Berg",
+  "premiere": 1937,
+  "article": "Lulu (Oper)",
+  "figure": "Gräfin Geschwitz",
+  "aliases": [
+   "Geschwitz"
+  ],
+  "sex": "w",
+  "cause": "mord",
+  "detail": "Von Jack the Ripper ermordet",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "jenufa-kind",
+  "opera": "Jenůfa",
+  "composer": "Leoš Janáček",
+  "premiere": 1904,
+  "article": "Jenůfa",
+  "figure": "Das Kind",
+  "aliases": [
+   "Kind",
+   "Kindes"
+  ],
+  "sex": "x",
+  "cause": "mord",
+  "detail": "Von der Kostelnička im Eis ertränkt",
+  "age": "<25",
+  "certainty": "belegt"
+ },
+ {
+  "id": "kata",
+  "opera": "Káťa Kabanová",
+  "composer": "Leoš Janáček",
+  "premiere": 1921,
+  "article": "Káťa Kabanová",
+  "figure": "Káťa",
+  "aliases": [
+   "Káťa",
+   "Katja"
+  ],
+  "sex": "w",
+  "cause": "suizid",
+  "detail": "Stürzt sich in die Wolga",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "zwerg",
+  "opera": "Der Zwerg",
+  "composer": "Alexander von Zemlinsky",
+  "premiere": 1922,
+  "article": "Der Zwerg (Oper)",
+  "figure": "Der Zwerg",
+  "aliases": [
+   "Zwerg"
+  ],
+  "sex": "m",
+  "cause": "natur",
+  "detail": "Stirbt am gebrochenen Herzen",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "guido",
+  "opera": "Eine florentinische Tragödie",
+  "composer": "Alexander von Zemlinsky",
+  "premiere": 1916,
+  "article": "Eine florentinische Tragödie",
+  "figure": "Guido",
+  "aliases": [
+   "Guido"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Simone im Zweikampf getötet",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "jimmy",
+  "opera": "Aufstieg und Fall der Stadt Mahagonny",
+  "composer": "Kurt Weill",
+  "premiere": 1930,
+  "article": "Aufstieg und Fall der Stadt Mahagonny",
+  "figure": "Jimmy Mahoney",
+  "aliases": [
+   "Jimmy",
+   "Mahoney"
+  ],
+  "sex": "m",
+  "cause": "hinrichtung",
+  "detail": "Wird auf dem elektrischen Stuhl hingerichtet",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "katerina",
+  "opera": "Lady Macbeth von Mzensk",
+  "composer": "Dmitri Schostakowitsch",
+  "premiere": 1934,
+  "article": "Lady Macbeth von Mzensk",
+  "figure": "Katerina Ismailowa",
+  "aliases": [
+   "Katerina",
+   "Katja"
+  ],
+  "sex": "w",
+  "cause": "suizid",
+  "detail": "Stürzt sich mit Sonjetka in den Fluss",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "boris-is",
+  "opera": "Lady Macbeth von Mzensk",
+  "composer": "Dmitri Schostakowitsch",
+  "premiere": 1934,
+  "article": "Lady Macbeth von Mzensk",
+  "figure": "Boris Ismailow",
+  "aliases": [
+   "Boris"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Katerina mit Pilzgift vergiftet",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "cardillac",
+  "opera": "Cardillac",
+  "composer": "Paul Hindemith",
+  "premiere": 1926,
+  "article": "Cardillac",
+  "figure": "Cardillac",
+  "aliases": [
+   "Cardillac"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von der Menge erschlagen",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "fuechsin",
+  "opera": "Das schlaue Füchslein",
+  "composer": "Leoš Janáček",
+  "premiere": 1924,
+  "article": "Das schlaue Füchslein",
+  "figure": "Die Füchsin",
+  "aliases": [
+   "Füchsin"
+  ],
+  "sex": "w",
+  "cause": "mord",
+  "detail": "Vom Förster erschossen",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "marty",
+  "opera": "Die Sache Makropulos",
+  "composer": "Leoš Janáček",
+  "premiere": 1926,
+  "article": "Die Sache Makropulos",
+  "figure": "Emilia Marty",
+  "aliases": [
+   "Marty",
+   "Emilia"
+  ],
+  "sex": "w",
+  "cause": "natur",
+  "detail": "Stirbt, als sie das Elixier aufgibt",
+  "age": "60+",
+  "certainty": "belegt"
+ },
+ {
+  "id": "grimes",
+  "opera": "Peter Grimes",
+  "composer": "Benjamin Britten",
+  "premiere": 1945,
+  "article": "Peter Grimes",
+  "figure": "Peter Grimes",
+  "aliases": [
+   "Grimes"
+  ],
+  "sex": "m",
+  "cause": "suizid",
+  "detail": "Versenkt sein Boot auf See",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "billy",
+  "opera": "Billy Budd",
+  "composer": "Benjamin Britten",
+  "premiere": 1951,
+  "article": "Billy Budd (Oper)",
+  "figure": "Billy Budd",
+  "aliases": [
+   "Billy"
+  ],
+  "sex": "m",
+  "cause": "hinrichtung",
+  "detail": "Wird am Mast gehenkt",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "claggart",
+  "opera": "Billy Budd",
+  "composer": "Benjamin Britten",
+  "premiere": 1951,
+  "article": "Billy Budd (Oper)",
+  "figure": "Claggart",
+  "aliases": [
+   "Claggart"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Billy mit einem Schlag getötet",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "lucretia",
+  "opera": "The Rape of Lucretia",
+  "composer": "Benjamin Britten",
+  "premiere": 1946,
+  "article": "The Rape of Lucretia",
+  "figure": "Lucretia",
+  "aliases": [
+   "Lucretia"
+  ],
+  "sex": "w",
+  "cause": "suizid",
+  "detail": "Ersticht sich nach der Vergewaltigung",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "miles",
+  "opera": "The Turn of the Screw",
+  "composer": "Benjamin Britten",
+  "premiere": 1954,
+  "article": "The Turn of the Screw (Oper)",
+  "figure": "Miles",
+  "aliases": [
+   "Miles"
+  ],
+  "sex": "m",
+  "cause": "unklar",
+  "detail": "Stirbt in Quints Griff, Todesursache bleibt offen",
+  "age": "<25",
+  "certainty": "strittig"
+ },
+ {
+  "id": "blanche",
+  "opera": "Dialogues des Carmélites",
+  "composer": "Francis Poulenc",
+  "premiere": 1957,
+  "article": "Dialogues des Carmélites",
+  "figure": "Blanche",
+  "aliases": [
+   "Blanche"
+  ],
+  "sex": "w",
+  "cause": "hinrichtung",
+  "detail": "Steigt als Letzte zur Guillotine",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "croissy",
+  "opera": "Dialogues des Carmélites",
+  "composer": "Francis Poulenc",
+  "premiere": 1957,
+  "article": "Dialogues des Carmélites",
+  "figure": "Madame de Croissy",
+  "aliases": [
+   "Croissy"
+  ],
+  "sex": "w",
+  "cause": "natur",
+  "detail": "Stirbt in Todesangst",
+  "age": "60+",
+  "certainty": "belegt"
+ },
+ {
+  "id": "pentheus",
+  "opera": "Die Bassariden",
+  "composer": "Hans Werner Henze",
+  "premiere": 1966,
+  "article": "Die Bassariden",
+  "figure": "Pentheus",
+  "aliases": [
+   "Pentheus"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von den Mänaden zerrissen",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "lear",
+  "opera": "Lear",
+  "composer": "Aribert Reimann",
+  "premiere": 1978,
+  "article": "Lear (Oper)",
+  "figure": "Lear",
+  "aliases": [
+   "Lear"
+  ],
+  "sex": "m",
+  "cause": "natur",
+  "detail": "Stirbt über Cordelias Leiche",
+  "age": "60+",
+  "certainty": "belegt"
+ },
+ {
+  "id": "cordelia",
+  "opera": "Lear",
+  "composer": "Aribert Reimann",
+  "premiere": 1978,
+  "article": "Lear (Oper)",
+  "figure": "Cordelia",
+  "aliases": [
+   "Cordelia"
+  ],
+  "sex": "w",
+  "cause": "mord",
+  "detail": "Wird gehenkt",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "klinghoffer",
+  "opera": "The Death of Klinghoffer",
+  "composer": "John Adams",
+  "premiere": 1991,
+  "article": "The Death of Klinghoffer",
+  "figure": "Leon Klinghoffer",
+  "aliases": [
+   "Klinghoffer"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Terroristen erschossen",
+  "age": "60+",
+  "certainty": "belegt"
+ },
+ {
+  "id": "derocher",
+  "opera": "Dead Man Walking",
+  "composer": "Jake Heggie",
+  "premiere": 2000,
+  "article": "Dead Man Walking (Oper)",
+  "figure": "Joseph De Rocher",
+  "aliases": [
+   "De Rocher",
+   "Joseph"
+  ],
+  "sex": "m",
+  "cause": "hinrichtung",
+  "detail": "Wird durch Giftinjektion hingerichtet",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "jaufre",
+  "opera": "L'Amour de loin",
+  "composer": "Kaija Saariaho",
+  "premiere": 2000,
+  "article": "L’amour de loin",
+  "figure": "Jaufré Rudel",
+  "aliases": [
+   "Jaufré"
+  ],
+  "sex": "m",
+  "cause": "natur",
+  "detail": "Stirbt in Clémences Armen",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "maedchen",
+  "opera": "Das Mädchen mit den Schwefelhölzern",
+  "composer": "Helmut Lachenmann",
+  "premiere": 1997,
+  "article": "Das Mädchen mit den Schwefelhölzern (Lachenmann)",
+  "figure": "Das Mädchen",
+  "aliases": [
+   "Mädchen"
+  ],
+  "sex": "w",
+  "cause": "natur",
+  "detail": "Erfriert in der Silvesternacht",
+  "age": "<25",
+  "certainty": "belegt"
+ }
+]

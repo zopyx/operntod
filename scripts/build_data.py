@@ -1,0 +1,86 @@
+"""cases_raw.json + manual_resolved.json -> site/data.js  (+ Qualitaetsreport)"""
+import json, os
+from collections import Counter
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+CAUSES = {
+    "mord": {"label": "Mord / Tötung", "short": "Mord", "color": "#c2503f"},
+    "suizid": {"label": "Suizid", "short": "Suizid", "color": "#9a6fb0"},
+    "hinrichtung": {"label": "Hinrichtung", "short": "Hinrichtung", "color": "#b8863b"},
+    "natur": {"label": "Natürlicher Tod", "short": "Natürlich", "color": "#4e8c74"},
+    "unfall": {"label": "Unfall / Katastrophe", "short": "Unfall", "color": "#3f7fa8"},
+    "uebernatuerlich": {"label": "Übernatürlich", "short": "Übernatürlich", "color": "#8a7f6a"},
+    "unklar": {"label": "Unklar / strittig", "short": "Unklar", "color": "#6b6b6b"},
+}
+EPOCHS = [
+    ("barock", "Barock", "bis 1750", 0, 1750),
+    ("klassik", "Klassik", "1750–1800", 1750, 1800),
+    ("romantik", "Romantik", "1800–1900", 1800, 1900),
+    ("moderne", "Moderne", "1900–1950", 1900, 1950),
+    ("gegenwart", "Gegenwart", "ab 1950", 1950, 9999),
+]
+AGES = [("<25", "jugendlich (< 25)"), ("25-59", "erwachsen (25–59)"),
+        ("60+", "alt (60+)"), ("?", "nicht bestimmbar")]
+
+
+def epoch_of(y):
+    for k, _, _, lo, hi in EPOCHS:
+        if lo <= y < hi:
+            return k
+    return "gegenwart"
+
+
+raw = {c["id"]: c for c in json.load(open(os.path.join(ROOT, "data", "cases_raw.json"), encoding="utf-8"))}
+man = json.load(open(os.path.join(ROOT, "data", "manual_resolved.json"), encoding="utf-8"))
+
+out = []
+for cid, ev in man.items():
+    c = raw[cid]
+    sents = [s for s in ev["sentences"] if s]
+    if not sents:
+        continue
+    y = int(c["premiere"])
+    out.append({
+        "id": cid, "opera": c["opera"], "composer": c["composer"], "year": y,
+        "epoch": epoch_of(y), "figure": c["figure"], "sex": c["sex"],
+        "cause": c["cause"] if c["cause"] in CAUSES else "unklar",
+        "detail": c["detail"], "age": c["age"] if dict(AGES).get(c["age"]) else "?",
+        "certainty": c.get("certainty", "belegt"),
+        "source": ev["src"]["url"], "sourceTitle": ev["src"]["title"],
+        "evidence": sents[0], "evidence2": sents[1] if len(sents) > 1 else None,
+    })
+
+out.sort(key=lambda c: (c["year"], c["opera"]))
+payload = {
+    "generated": "2026-12-03", "cases": out, "causes": CAUSES,
+    "epochs": [{"key": k, "label": l, "span": s} for k, l, s, _, _ in EPOCHS],
+    "ages": [{"key": k, "label": l} for k, l in AGES],
+    "stats": {"cases": len(out), "operas": len({c["opera"] for c in out}),
+              "composers": len({c["composer"] for c in out}),
+              "first": min(c["year"] for c in out), "last": max(c["year"] for c in out),
+              "screened": len(raw), "dropped": len(raw) - len(out),
+              "ageUnknown": sum(1 for c in out if c["age"] == "?"),
+              "certainty_flagged": sum(1 for c in out if c["certainty"] != "belegt"),
+              "epochCounts": dict(Counter(c["epoch"] for c in out))},
+}
+with open(os.path.join(ROOT, "site", "data.js"), "w", encoding="utf-8") as f:
+    f.write("// automatisch erzeugt aus data/manual_resolved.json\nwindow.OPERNTOD = ")
+    json.dump(payload, f, ensure_ascii=False, indent=0)
+    f.write(";\n")
+
+# docs/ als Veroeffentlichungsordner spiegeln
+import shutil
+docs = os.path.join(ROOT, "docs")
+os.makedirs(docs, exist_ok=True)
+for f in ("index.html", "style.css", "app.js", "data.js"):
+    shutil.copy2(os.path.join(ROOT, "site", f), os.path.join(docs, f))
+print("docs/ aktualisiert")
+
+print(f"Fälle: {len(out)} | Opern: {payload['stats']['operas']} | Komponisten: {payload['stats']['composers']}")
+print("Todesarten:", dict(Counter(c["cause"] for c in out)))
+print("Epochen:", dict(Counter(c["epoch"] for c in out)))
+print("Geschlecht:", dict(Counter(c["sex"] for c in out)))
+print("Alter:", dict(Counter(c["age"] for c in out)))
+print("Strittig:", sum(1 for c in out if c["certainty"] != "belegt"))
+print("Ohne Beleg (verworfen):", len(raw) - len(out))
