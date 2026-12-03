@@ -1,0 +1,630 @@
+[
+ {
+  "id": "ulisse-antinoo",
+  "fail": true,
+  "tried": [
+   "de:ok",
+   "en:ok",
+   "it:-",
+   "fr:ok"
+  ]
+ },
+ {
+  "id": "tamerlano-bajazet",
+  "fail": true,
+  "tried": [
+   "de:ok",
+   "en:ok",
+   "it:ok",
+   "fr:ok"
+  ]
+ },
+ {
+  "id": "giulio-tolomeo",
+  "opera": "Giulio Cesare in Egitto",
+  "composer": "Georg Friedrich Händel",
+  "premiere": 1724,
+  "article": "Giulio Cesare in Egitto",
+  "figure": "Tolomeo",
+  "aliases": [
+   "Tolomeo"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Wird im Kampf getötet",
+  "lang": "de",
+  "title": "Giulio Cesare",
+  "url": "https://de.wikipedia.org/wiki/Giulio_Cesare",
+  "sentences": [
+   "In dem Moment erscheint Sesto; es kommt zum Kampf und Tolomeo stirbt durch Sestos Schwert.",
+   "Dass der Pharao Tolomeo gegen Ende der Oper von Sesto Pompeo aus Vergeltung für die Ermordung seines Vaters getötet wird, ist nicht historisch überliefert; der reale Tolomeo kam auf dem Schlachtfeld, sozusagen „anonym“, ums Leben."
+  ],
+  "tried": [
+   "de:ok"
+  ]
+ },
+ {
+  "id": "atys",
+  "opera": "Atys",
+  "composer": "Jean-Baptiste Lully",
+  "premiere": 1676,
+  "article": "Atys (Lully)",
+  "figure": "Atys",
+  "aliases": [
+   "Atys"
+  ],
+  "sex": "m",
+  "cause": "suizid",
+  "detail": "Ersticht sich",
+  "lang": "de",
+  "title": "Atys (Lully)",
+  "url": "https://de.wikipedia.org/wiki/Atys_(Lully)",
+  "sentences": [
+   "Nachdem er wieder zur Vernunft gekommen ist, ersticht Atys sich selbst.",
+   "Um zumindest im Tode mit Sangaride vereint zu sein, hat Atys sich selbst erstochen."
+  ],
+  "tried": [
+   "de:ok"
+  ]
+ },
+ {
+  "id": "medee-creuse",
+  "opera": "Médée",
+  "composer": "Marc-Antoine Charpentier",
+  "premiere": 1693,
+  "article": "Médée (Charpentier)",
+  "figure": "Créuse",
+  "aliases": [
+   "Créuse",
+   "Creuse"
+  ],
+  "sex": "w",
+  "cause": "mord",
+  "detail": "Stirbt im vergifteten Gewand",
+  "lang": "de",
+  "title": "Médée (Charpentier)",
+  "url": "https://de.wikipedia.org/wiki/M%C3%A9d%C3%A9e_(Charpentier)",
+  "sentences": [
+   "Créuse stirbt in Jasons Armen, und er schwört Rache."
+  ],
+  "tried": [
+   "de:ok"
+  ]
+ },
+ {
+  "id": "venus-adonis",
+  "opera": "Venus and Adonis",
+  "composer": "John Blow",
+  "premiere": 1683,
+  "article": "Venus and Adonis (Blow)",
+  "figure": "Adonis",
+  "aliases": [
+   "Adonis"
+  ],
+  "sex": "m",
+  "cause": "unfall",
+  "detail": "Stirbt an der Wunde des Ebers",
+  "lang": "de",
+  "title": "Venus and Adonis (Blow)",
+  "url": "https://de.wikipedia.org/wiki/Venus_and_Adonis_(Blow)",
+  "sentences": [
+   "Der von einem wilden Eber tödlich verwundete Adonis wird hereingetragen.",
+   "Adonis stirbt in Venus Armen, und die Masque endet mit einem Trauerchor. == Weblinks == Libretto auf opera.stanford.edu == Einzelnachweise =="
+  ],
+  "tried": [
+   "de:ok"
+  ]
+ },
+ {
+  "id": "alceste",
+  "opera": "Alceste",
+  "composer": "Christoph Willibald Gluck",
+  "premiere": 1767,
+  "article": "Alceste (Gluck)",
+  "figure": "Alceste",
+  "aliases": [
+   "Alceste"
+  ],
+  "sex": "w",
+  "cause": "suizid",
+  "detail": "Stirbt für Admet, wird erlöst",
+  "lang": "de",
+  "title": "Alceste (Gluck)",
+  "url": "https://de.wikipedia.org/wiki/Alceste_(Gluck)",
+  "sentences": [
+   "Heinrichshofens-Verlag, Wilhelmshaven 1979, ISBN 3-7959-0271-1, S. 22. == Weblinks == Alceste: Noten und Audiodateien im International Music Score Library Project Alceste, Wien 1767 (Christoph Willibald Gluck) im Corago-Informationssystem der Universität Bologna."
+  ],
+  "tried": [
+   "de:ok"
+  ]
+ },
+ {
+  "id": "iphigenie-aulide",
+  "fail": true,
+  "tried": [
+   "de:ok",
+   "en:ok",
+   "it:ok",
+   "fr:ok"
+  ]
+ },
+ {
+  "id": "pirata-gualtiero",
+  "opera": "Il pirata",
+  "composer": "Vincenzo Bellini",
+  "premiere": 1827,
+  "article": "Il pirata",
+  "figure": "Gualtiero",
+  "aliases": [
+   "Gualtiero"
+  ],
+  "sex": "m",
+  "cause": "suizid",
+  "detail": "Steigt zum Schafott, Suizidabsicht",
+  "lang": "de",
+  "title": "Il pirata",
+  "url": "https://de.wikipedia.org/wiki/Il_pirata",
+  "sentences": [
+   "Dabei gibt Gualtiero seine wahre Identität preis und erfährt, dass Imogene den Fürsten Ernesto heiraten musste, um ihren gefangenen Vater vor dem Tod zu retten.",
+   "Als sich dann Gualtiero und Imogene treffen, gibt es für Gualtiero nur zwei Alternativen: Entweder Imogene flüchtet mit ihm oder er bringt Ernesto um und übergibt sich selbst der Todesstrafe."
+  ],
+  "tried": [
+   "de:ok"
+  ]
+ },
+ {
+  "id": "capuleti-giulietta",
+  "fail": true,
+  "tried": [
+   "de:ok",
+   "en:ok",
+   "it:ok",
+   "fr:ok"
+  ]
+ },
+ {
+  "id": "capuleti-romeo",
+  "opera": "I Capuleti e i Montecchi",
+  "composer": "Vincenzo Bellini",
+  "premiere": 1830,
+  "article": "I Capuleti e i Montecchi",
+  "figure": "Romeo",
+  "aliases": [
+   "Romeo"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Stirbt im Kampf",
+  "lang": "de",
+  "title": "I Capuleti e i Montecchi",
+  "url": "https://de.wikipedia.org/wiki/I_Capuleti_e_i_Montecchi",
+  "sentences": [
+   "Das Libretto wurde von Felice Romani auf Grundlage diverser italienischer Quellen verfasst, darunter Matteo Bandellos Novelle La sfortunata morte di due infelicissimi amanti (Der tragische Tod zweier unglücklicher Liebender), die auch William Shakespeare für sein Drama Romeo und Julia als Vorlage diente."
+  ],
+  "tried": [
+   "de:ok"
+  ]
+ },
+ {
+  "id": "beatrice-tenda",
+  "opera": "Beatrice di Tenda",
+  "composer": "Vincenzo Bellini",
+  "premiere": 1833,
+  "article": "Beatrice di Tenda",
+  "figure": "Beatrice",
+  "aliases": [
+   "Beatrice"
+  ],
+  "sex": "w",
+  "cause": "hinrichtung",
+  "detail": "Wird hingerichtet",
+  "lang": "de",
+  "title": "Beatrice di Tenda",
+  "url": "https://de.wikipedia.org/wiki/Beatrice_di_Tenda",
+  "sentences": [
+   "Als Beweis führt er aus Beatrices Geheimschatulle entwendete Briefe Orombellos und Unterlagen über aufständische Untertanen an.",
+   "Als er wieder allein ist, kommen ihm jedoch Zweifel, das Todesurteil zu unterzeichnen, zumal Beatrice auch unter Folter nicht gestanden hat."
+  ],
+  "tried": [
+   "de:ok"
+  ]
+ },
+ {
+  "id": "favorite-leonor",
+  "fail": true,
+  "tried": [
+   "de:ok",
+   "en:ok",
+   "it:-",
+   "fr:ok"
+  ]
+ },
+ {
+  "id": "poliuto",
+  "opera": "Poliuto",
+  "composer": "Gaetano Donizetti",
+  "premiere": 1838,
+  "article": "Poliuto",
+  "figure": "Poliuto",
+  "aliases": [
+   "Poliuto"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Stirbt als Märtyrer im Amphitheater",
+  "lang": "de",
+  "title": "Poliuto",
+  "url": "https://de.wikipedia.org/wiki/Poliuto",
+  "sentences": [
+   "Als Severo erfährt, dass Paolina als Christin mit Poliuto den Märtyrertod sterben will, fleht er sie verzweifelt an zu widerrufen, doch umsonst.",
+   "Als Poliuto und Nearco aus den Höhlen wieder hinaufsteigen, fragt Paolina ihren Mann, ob er keine Angst vor den schrecklichen Strafen habe, die über Christen verhängt sind, und bittet ihn, seinen neuen Glauben geheim zu halten."
+  ],
+  "tried": [
+   "de:ok"
+  ]
+ },
+ {
+  "id": "domsebastien",
+  "opera": "Dom Sébastien",
+  "composer": "Gaetano Donizetti",
+  "premiere": 1843,
+  "article": "Dom Sébastien",
+  "figure": "Sébastien",
+  "aliases": [
+   "Sébastien",
+   "Sebastien"
+  ],
+  "sex": "m",
+  "cause": "natur",
+  "detail": "Stirbt am Gift",
+  "lang": "de",
+  "title": "Dom Sébastien",
+  "url": "https://de.wikipedia.org/wiki/Dom_S%C3%A9bastien",
+  "sentences": [
+   "In der Folgezeit bildeten sich etliche Legenden, die besagten, dass König Sébastien, dessen Leiche nicht gefunden wurde, die Schlacht überlebt habe (Sebastianismus)."
+  ],
+  "tried": [
+   "de:ok"
+  ]
+ },
+ {
+  "id": "parisina",
+  "fail": true,
+  "tried": [
+   "de:-",
+   "en:-",
+   "it:-",
+   "fr:-"
+  ]
+ },
+ {
+  "id": "maria-rohan",
+  "fail": true,
+  "tried": [
+   "de:ok",
+   "en:ok",
+   "it:ok",
+   "fr:ok"
+  ]
+ },
+ {
+  "id": "juive-rachel",
+  "opera": "La Juive",
+  "composer": "Fromental Halévy",
+  "premiere": 1835,
+  "article": "La Juive",
+  "figure": "Rachel",
+  "aliases": [
+   "Rachel"
+  ],
+  "sex": "w",
+  "cause": "hinrichtung",
+  "detail": "Springt in den Kessel",
+  "lang": "de",
+  "title": "La Juive",
+  "url": "https://de.wikipedia.org/wiki/La_Juive",
+  "sentences": [
+   "Ruggiero verliest das Todesurteil für Éléazar und Rachel („Le concile prononce un arrêt rigoureux“).",
+   "Die Soldaten schleppen Éléazar und Rachel herbei, und Ruggiero verurteilt beide zum Tod auf dem Scheiterhaufen."
+  ],
+  "tried": [
+   "de:ok"
+  ]
+ },
+ {
+  "id": "juive-eleazar",
+  "fail": true,
+  "tried": [
+   "de:ok",
+   "en:ok",
+   "it:ok",
+   "fr:ok"
+  ]
+ },
+ {
+  "id": "africaine-selika",
+  "fail": true,
+  "tried": [
+   "de:ok",
+   "en:ok",
+   "it:-",
+   "fr:-"
+  ]
+ },
+ {
+  "id": "lakme",
+  "opera": "Lakmé",
+  "composer": "Léo Delibes",
+  "premiere": 1883,
+  "article": "Lakmé",
+  "figure": "Lakmé",
+  "aliases": [
+   "Lakmé"
+  ],
+  "sex": "w",
+  "cause": "suizid",
+  "detail": "Isst die giftige Blume",
+  "lang": "de",
+  "title": "Lakmé",
+  "url": "https://de.wikipedia.org/wiki/Lakm%C3%A9",
+  "sentences": [
+   "Nach ihrem Tod preist Nilakantha das Geschick, das seine Tochter ins Paradies eingehen ließ. == Gestaltung == Lakmé ist eine typische romantische Nummernoper mit eingefügtem Ballett."
+  ],
+  "tried": [
+   "de:ok"
+  ]
+ },
+ {
+  "id": "hoffmann-antonia",
+  "opera": "Les Contes d’Hoffmann",
+  "composer": "Jacques Offenbach",
+  "premiere": 1881,
+  "article": "Les Contes d’Hoffmann",
+  "figure": "Antonia",
+  "aliases": [
+   "Antonia"
+  ],
+  "sex": "w",
+  "cause": "natur",
+  "detail": "Stirbt beim Singen",
+  "lang": "de",
+  "title": "Hoffmanns Erzählungen",
+  "url": "https://de.wikipedia.org/wiki/Hoffmanns_Erz%C3%A4hlungen",
+  "sentences": [
+   "Schließlich kann Antonia nicht widerstehen und folgt der Aufforderung, was ihren Tod bedeutet.",
+   "Dieser sucht nach dem Tod seiner Geliebten Olympia und Antonia Vergessen im Alkohol und widmet Giulietta die letzte Strophe des Liedes von Kleinzack."
+  ],
+  "tried": [
+   "de:ok"
+  ]
+ },
+ {
+  "id": "mireille",
+  "fail": true,
+  "tried": [
+   "de:-",
+   "en:-",
+   "it:-",
+   "fr:-"
+  ]
+ },
+ {
+  "id": "thais",
+  "opera": "Thaïs",
+  "composer": "Jules Massenet",
+  "premiere": 1894,
+  "article": "Thaïs (Oper)",
+  "figure": "Thaïs",
+  "aliases": [
+   "Thaïs"
+  ],
+  "sex": "w",
+  "cause": "natur",
+  "detail": "Stirbt",
+  "lang": "de",
+  "title": "Thaïs (Oper)",
+  "url": "https://de.wikipedia.org/wiki/Tha%C3%AFs_(Oper)",
+  "sentences": [
+   "Bild – Thaïs’ Tod Athanaël findet Thaïs in Albines Kloster im Sterben liegen."
+  ],
+  "tried": [
+   "de:ok"
+  ]
+ },
+ {
+  "id": "ernani-silva",
+  "opera": "Ernani",
+  "composer": "Giuseppe Verdi",
+  "premiere": 1844,
+  "article": "Ernani",
+  "figure": "Silva",
+  "aliases": [
+   "Silva"
+  ],
+  "sex": "m",
+  "cause": "suizid",
+  "detail": "Ersticht sich",
+  "lang": "de",
+  "title": "Ernani",
+  "url": "https://de.wikipedia.org/wiki/Ernani",
+  "sentences": [
+   "Um die Situation zu retten, behauptet er, in Silvas Haus eingedrungen zu sein, um mit diesem über den Tod des Kaisers und die Suche nach einem Nachfolger zu sprechen.",
+   "Da er Elvira treulos glaubt, erscheint ihm das Leben nun sinnlos, und er fordert Silva auf, ihn dem König auszuliefern."
+  ],
+  "tried": [
+   "de:ok"
+  ]
+ },
+ {
+  "id": "foscari-jacopo",
+  "opera": "I due Foscari",
+  "composer": "Giuseppe Verdi",
+  "premiere": 1844,
+  "article": "I due Foscari",
+  "figure": "Jacopo Foscari",
+  "aliases": [
+   "Jacopo"
+  ],
+  "sex": "m",
+  "cause": "natur",
+  "detail": "Stirbt im Kerker",
+  "lang": "de",
+  "title": "I due Foscari",
+  "url": "https://de.wikipedia.org/wiki/I_due_Foscari",
+  "sentences": [
+   "Staatsgefängnis Jacopo Foscari, von der Folter entkräftet, ahnt seinen baldigen Tod und wird von quälenden Träumen heimgesucht."
+  ],
+  "tried": [
+   "de:ok"
+  ]
+ },
+ {
+  "id": "giovanna-arco",
+  "opera": "Giovanna d’Arco",
+  "composer": "Giuseppe Verdi",
+  "premiere": 1845,
+  "article": "Giovanna d’Arco",
+  "figure": "Giovanna",
+  "aliases": [
+   "Giovanna"
+  ],
+  "sex": "w",
+  "cause": "mord",
+  "detail": "Stirbt in der Schlacht",
+  "lang": "de",
+  "title": "Giovanna d’Arco",
+  "url": "https://de.wikipedia.org/wiki/Giovanna_d%E2%80%99Arco",
+  "sentences": [
+   "Man bringt Giovanna auf einer Trage und beklagt ihren Tod.",
+   "Die Engländer werden besiegt, doch Giovanna wird tödlich verletzt."
+  ],
+  "tried": [
+   "de:ok"
+  ]
+ },
+ {
+  "id": "masnadieri-amalia",
+  "opera": "I masnadieri",
+  "composer": "Giuseppe Verdi",
+  "premiere": 1847,
+  "article": "I masnadieri",
+  "figure": "Amalia",
+  "aliases": [
+   "Amalia"
+  ],
+  "sex": "w",
+  "cause": "mord",
+  "detail": "Wird getötet",
+  "lang": "de",
+  "title": "I masnadieri",
+  "url": "https://de.wikipedia.org/wiki/I_masnadieri",
+  "sentences": [
+   "Amalia bittet Carlo um ihren Tod.",
+   "Francesco, der wie Amalia an seinen Tod glaubt, triumphiert, dass er nun der Herr ist. === Zweiter Akt === Erstes Bild."
+  ],
+  "tried": [
+   "de:ok"
+  ]
+ },
+ {
+  "id": "luisamiller-luisa",
+  "fail": true,
+  "tried": [
+   "de:ok",
+   "en:ok",
+   "it:ok",
+   "fr:ok"
+  ]
+ },
+ {
+  "id": "luisamiller-rodolfo",
+  "opera": "Luisa Miller",
+  "composer": "Giuseppe Verdi",
+  "premiere": 1849,
+  "article": "Luisa Miller",
+  "figure": "Rodolfo",
+  "aliases": [
+   "Rodolfo"
+  ],
+  "sex": "m",
+  "cause": "suizid",
+  "detail": "Vergiftet sich",
+  "lang": "de",
+  "title": "Luisa Miller",
+  "url": "https://de.wikipedia.org/wiki/Luisa_Miller",
+  "sentences": [
+   "Im Angesicht des Todes enthüllt sie Rodolfo die Wahrheit.",
+   "Im Sterben ersticht Rodolfo Wurm und verwünscht seinen Vater. == Entstehung == Nach Alzira sollte Verdi zwei neue Opern für Neapel schreiben, für die der Hausdichter des Teatro San Carlo, Salvadore Cammarano (1801–1852), die Libretti liefern sollte."
+  ],
+  "tried": [
+   "de:ok"
+  ]
+ },
+ {
+  "id": "vespri-helene",
+  "opera": "Les Vêpres siciliennes",
+  "composer": "Giuseppe Verdi",
+  "premiere": 1855,
+  "article": "Les Vêpres siciliennes",
+  "figure": "Hélène",
+  "aliases": [
+   "Hélène",
+   "Helene"
+  ],
+  "sex": "w",
+  "cause": "mord",
+  "detail": "Stirbt im Aufstand",
+  "lang": "de",
+  "title": "Les vêpres siciliennes",
+  "url": "https://de.wikipedia.org/wiki/Les_v%C3%AApres_siciliennes",
+  "sentences": [
+   "Hélène (Elena), die Schwester des ermordeten Statthalters Friedrich, ist eine Anführerin des Widerstandes gegen die Franzosen."
+  ],
+  "tried": [
+   "de:ok"
+  ]
+ },
+ {
+  "id": "vespri-henri",
+  "fail": true,
+  "tried": [
+   "de:ok",
+   "en:ok",
+   "it:ok",
+   "fr:ok"
+  ]
+ },
+ {
+  "id": "vespri-procida",
+  "fail": true,
+  "tried": [
+   "de:ok",
+   "en:ok",
+   "it:ok",
+   "fr:ok"
+  ]
+ },
+ {
+  "id": "stiffelio",
+  "opera": "Stiffelio",
+  "composer": "Giuseppe Verdi",
+  "premiere": 1850,
+  "article": "Stiffelio",
+  "figure": "Stiffelio",
+  "aliases": [
+   "Stiffelio"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Wird verwundet",
+  "lang": "de",
+  "title": "Stiffelio",
+  "url": "https://de.wikipedia.org/wiki/Stiffelio",
+  "sentences": [
+   "Stankar, der den Brief abgefangen hat, gerät erneut in Wut, fühlt sich entehrt und schreibt einen Abschiedsbrief an Stiffelio und will anschließend mit einer Pistole Selbstmord begehen."
+  ],
+  "tried": [
+   "de:ok"
+  ]
+ }
+]

@@ -20,6 +20,40 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
+"id": "atys",
+"opera": "Atys",
+"composer": "Jean-Baptiste Lully",
+"year": 1676,
+"epoch": "barock",
+"figure": "Atys",
+"sex": "m",
+"cause": "suizid",
+"detail": "Ersticht sich",
+"age": "?",
+"certainty": "belegt",
+"source": "https://de.wikipedia.org/wiki/Atys_(Lully)",
+"sourceTitle": "Atys (Lully)",
+"evidence": "Nachdem er wieder zur Vernunft gekommen ist, ersticht Atys sich selbst.",
+"evidence2": "Um zumindest im Tode mit Sangaride vereint zu sein, hat Atys sich selbst erstochen."
+},
+{
+"id": "venus-adonis",
+"opera": "Venus and Adonis",
+"composer": "John Blow",
+"year": 1683,
+"epoch": "barock",
+"figure": "Adonis",
+"sex": "m",
+"cause": "unfall",
+"detail": "Stirbt an der Wunde des Ebers",
+"age": "?",
+"certainty": "belegt",
+"source": "https://de.wikipedia.org/wiki/Venus_and_Adonis_(Blow)",
+"sourceTitle": "Venus and Adonis (Blow)",
+"evidence": "Der von einem wilden Eber tödlich verwundete Adonis wird hereingetragen.",
+"evidence2": "Adonis stirbt in Venus Armen, und die Masque endet mit einem Trauerchor. == Weblinks == Libretto auf opera.stanford.edu == Einzelnachweise =="
+},
+{
 "id": "dido",
 "opera": "Dido and Aeneas",
 "composer": "Henry Purcell",
@@ -35,6 +69,40 @@ window.OPERNTOD = {
 "sourceTitle": "Dido and Aeneas",
 "evidence": "Als Aeneas gegangen ist, spürt Dido, dass sie nicht mehr weiter leben kann, und begeht Selbstmord.",
 "evidence2": null
+},
+{
+"id": "medee-creuse",
+"opera": "Médée",
+"composer": "Marc-Antoine Charpentier",
+"year": 1693,
+"epoch": "barock",
+"figure": "Créuse",
+"sex": "w",
+"cause": "mord",
+"detail": "Stirbt im vergifteten Gewand",
+"age": "?",
+"certainty": "belegt",
+"source": "https://de.wikipedia.org/wiki/M%C3%A9d%C3%A9e_(Charpentier)",
+"sourceTitle": "Médée (Charpentier)",
+"evidence": "Créuse stirbt in Jasons Armen, und er schwört Rache.",
+"evidence2": null
+},
+{
+"id": "giulio-tolomeo",
+"opera": "Giulio Cesare in Egitto",
+"composer": "Georg Friedrich Händel",
+"year": 1724,
+"epoch": "barock",
+"figure": "Tolomeo",
+"sex": "m",
+"cause": "mord",
+"detail": "Wird im Kampf getötet",
+"age": "?",
+"certainty": "belegt",
+"source": "https://de.wikipedia.org/wiki/Giulio_Cesare",
+"sourceTitle": "Giulio Cesare",
+"evidence": "In dem Moment erscheint Sesto; es kommt zum Kampf und Tolomeo stirbt durch Sestos Schwert.",
+"evidence2": "Dass der Pharao Tolomeo gegen Ende der Oper von Sesto Pompeo aus Vergeltung für die Ermordung seines Vaters getötet wird, ist nicht historisch überliefert; der reale Tolomeo kam auf dem Schlachtfeld, sozusagen „anonym“, ums Leben."
 },
 {
 "id": "ariodante",
@@ -207,6 +275,23 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
+"id": "juive-rachel",
+"opera": "La Juive",
+"composer": "Fromental Halévy",
+"year": 1835,
+"epoch": "romantik",
+"figure": "Rachel",
+"sex": "w",
+"cause": "hinrichtung",
+"detail": "Springt in den Kessel",
+"age": "?",
+"certainty": "belegt",
+"source": "https://de.wikipedia.org/wiki/La_Juive",
+"sourceTitle": "La Juive",
+"evidence": "Ruggiero verliest das Todesurteil für Éléazar und Rachel („Le concile prononce un arrêt rigoureux“).",
+"evidence2": "Die Soldaten schleppen Éléazar und Rachel herbei, und Ruggiero verurteilt beide zum Tod auf dem Scheiterhaufen."
+},
+{
 "id": "arturo",
 "opera": "Lucia di Lammermoor",
 "composer": "Gaetano Donizetti",
@@ -375,6 +460,23 @@ window.OPERNTOD = {
 "sourceTitle": "I Lombardi alla prima crociata",
 "evidence": "Der Einsiedler spendet Oronte das Sakrament der Taufe, bevor dieser stirbt.",
 "evidence2": null
+},
+{
+"id": "giovanna-arco",
+"opera": "Giovanna d’Arco",
+"composer": "Giuseppe Verdi",
+"year": 1845,
+"epoch": "romantik",
+"figure": "Giovanna",
+"sex": "w",
+"cause": "mord",
+"detail": "Stirbt in der Schlacht",
+"age": "?",
+"certainty": "belegt",
+"source": "https://de.wikipedia.org/wiki/Giovanna_d%E2%80%99Arco",
+"sourceTitle": "Giovanna d’Arco",
+"evidence": "Man bringt Giovanna auf einer Trage und beklagt ihren Tod.",
+"evidence2": "Die Engländer werden besiegt, doch Giovanna wird tödlich verletzt."
 },
 {
 "id": "elisabeth",
@@ -904,6 +1006,23 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
+"id": "hoffmann-antonia",
+"opera": "Les Contes d’Hoffmann",
+"composer": "Jacques Offenbach",
+"year": 1881,
+"epoch": "romantik",
+"figure": "Antonia",
+"sex": "w",
+"cause": "natur",
+"detail": "Stirbt beim Singen",
+"age": "?",
+"certainty": "belegt",
+"source": "https://de.wikipedia.org/wiki/Hoffmanns_Erz%C3%A4hlungen",
+"sourceTitle": "Hoffmanns Erzählungen",
+"evidence": "Schließlich kann Antonia nicht widerstehen und folgt der Aufforderung, was ihren Tod bedeutet.",
+"evidence2": "Dieser sucht nach dem Tod seiner Geliebten Olympia und Antonia Vergessen im Alkohol und widmet Giulietta die letzte Strophe des Liedes von Kleinzack."
+},
+{
 "id": "titurel",
 "opera": "Parsifal",
 "composer": "Richard Wagner",
@@ -918,6 +1037,23 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Parsifal",
 "sourceTitle": "Parsifal",
 "evidence": "Die Gralsritter haben darüber ihre Kräfte verloren, und Titurel ist gestorben.",
+"evidence2": null
+},
+{
+"id": "lakme",
+"opera": "Lakmé",
+"composer": "Léo Delibes",
+"year": 1883,
+"epoch": "romantik",
+"figure": "Lakmé",
+"sex": "w",
+"cause": "suizid",
+"detail": "Isst die giftige Blume",
+"age": "?",
+"certainty": "belegt",
+"source": "https://de.wikipedia.org/wiki/Lakm%C3%A9",
+"sourceTitle": "Lakmé",
+"evidence": "Nach ihrem Tod preist Nilakantha das Geschick, das seine Tochter ins Paradies eingehen ließ. == Gestaltung == Lakmé ist eine typische romantische Nummernoper mit eingefügtem Ballett.",
 "evidence2": null
 },
 {
@@ -1057,6 +1193,23 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
+"id": "thais",
+"opera": "Thaïs",
+"composer": "Jules Massenet",
+"year": 1894,
+"epoch": "romantik",
+"figure": "Thaïs",
+"sex": "w",
+"cause": "natur",
+"detail": "Stirbt",
+"age": "?",
+"certainty": "belegt",
+"source": "https://de.wikipedia.org/wiki/Tha%C3%AFs_(Oper)",
+"sourceTitle": "Thaïs (Oper)",
+"evidence": "Bild – Thaïs’ Tod Athanaël findet Thaïs in Albines Kloster im Sterben liegen.",
+"evidence2": null
+},
+{
 "id": "maddalena",
 "opera": "Andrea Chénier",
 "composer": "Umberto Giordano",
@@ -1089,6 +1242,23 @@ window.OPERNTOD = {
 "sourceTitle": "La Bohème",
 "evidence": "Schließlich kehren die Freunde zurück, und die durch Tuberkulose geschwächte Mimì kann sich noch kurz über den mitgebrachten Muff freuen, ehe es mit ihrem Leben zu Ende geht und sie stirbt.",
 "evidence2": null
+},
+{
+"id": "zarenbraut-marfa",
+"opera": "Die Zarenbraut",
+"composer": "Nikolai Rimski-Korsakow",
+"year": 1899,
+"epoch": "romantik",
+"figure": "Marfa",
+"sex": "w",
+"cause": "mord",
+"detail": "Wird vergiftet",
+"age": "?",
+"certainty": "belegt",
+"source": "https://de.wikipedia.org/wiki/Die_Zarenbraut",
+"sourceTitle": "Die Zarenbraut",
+"evidence": "Der Zar lässt ihnen durch Grjasnoi mitteilen, dass Marfa vergiftet wurde.",
+"evidence2": "Er gibt zu, Lykow zu Unrecht beschuldigt und Marfa selbst vergiftet zu haben."
 },
 {
 "id": "scarpia",
@@ -1241,6 +1411,23 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Elektra_(Strauss)",
 "sourceTitle": "Elektra (Strauss)",
 "evidence": "Nur Elektra bleibt, begrüßt ihn mit heuchlerischer Freundlichkeit und leuchtet ihm den Weg in den Palast, wo er von Orest erschlagen wird.",
+"evidence2": null
+},
+{
+"id": "todestadt-marietta",
+"opera": "Die tote Stadt",
+"composer": "Erich Wolfgang Korngold",
+"year": 1920,
+"epoch": "moderne",
+"figure": "Marietta",
+"sex": "w",
+"cause": "unklar",
+"detail": "Stirbt im Traum",
+"age": "?",
+"certainty": "strittig",
+"source": "https://de.wikipedia.org/wiki/Die_tote_Stadt",
+"sourceTitle": "Die tote Stadt",
+"evidence": "Dies macht Paul derart wütend, dass er Marietta erwürgt.",
 "evidence2": null
 },
 {
@@ -1599,20 +1786,20 @@ window.OPERNTOD = {
 }
 ],
 "stats": {
-"cases": 89,
-"operas": 66,
-"composers": 35,
+"cases": 100,
+"operas": 77,
+"composers": 43,
 "first": 1643,
 "last": 2000,
-"screened": 140,
+"screened": 151,
 "dropped": 51,
-"ageUnknown": 80,
-"certainty_flagged": 3,
+"ageUnknown": 91,
+"certainty_flagged": 4,
 "epochCounts": {
-"barock": 3,
+"barock": 7,
 "klassik": 4,
-"romantik": 57,
-"moderne": 15,
+"romantik": 63,
+"moderne": 16,
 "gegenwart": 10
 }
 }

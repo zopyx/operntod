@@ -2266,5 +2266,182 @@
   "detail": "Wird gehenkt",
   "age": "?",
   "certainty": "belegt"
+ },
+ {
+  "id": "giulio-tolomeo",
+  "opera": "Giulio Cesare in Egitto",
+  "composer": "Georg Friedrich Händel",
+  "premiere": 1724,
+  "article": "Giulio Cesare in Egitto",
+  "figure": "Tolomeo",
+  "aliases": [
+   "Tolomeo"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Wird im Kampf getötet",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "atys",
+  "opera": "Atys",
+  "composer": "Jean-Baptiste Lully",
+  "premiere": 1676,
+  "article": "Atys (Lully)",
+  "figure": "Atys",
+  "aliases": [
+   "Atys"
+  ],
+  "sex": "m",
+  "cause": "suizid",
+  "detail": "Ersticht sich",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "medee-creuse",
+  "opera": "Médée",
+  "composer": "Marc-Antoine Charpentier",
+  "premiere": 1693,
+  "article": "Médée (Charpentier)",
+  "figure": "Créuse",
+  "aliases": [
+   "Créuse",
+   "Creuse"
+  ],
+  "sex": "w",
+  "cause": "mord",
+  "detail": "Stirbt im vergifteten Gewand",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "venus-adonis",
+  "opera": "Venus and Adonis",
+  "composer": "John Blow",
+  "premiere": 1683,
+  "article": "Venus and Adonis (Blow)",
+  "figure": "Adonis",
+  "aliases": [
+   "Adonis"
+  ],
+  "sex": "m",
+  "cause": "unfall",
+  "detail": "Stirbt an der Wunde des Ebers",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "juive-rachel",
+  "opera": "La Juive",
+  "composer": "Fromental Halévy",
+  "premiere": 1835,
+  "article": "La Juive",
+  "figure": "Rachel",
+  "aliases": [
+   "Rachel"
+  ],
+  "sex": "w",
+  "cause": "hinrichtung",
+  "detail": "Springt in den Kessel",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "lakme",
+  "opera": "Lakmé",
+  "composer": "Léo Delibes",
+  "premiere": 1883,
+  "article": "Lakmé",
+  "figure": "Lakmé",
+  "aliases": [
+   "Lakmé"
+  ],
+  "sex": "w",
+  "cause": "suizid",
+  "detail": "Isst die giftige Blume",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "hoffmann-antonia",
+  "opera": "Les Contes d’Hoffmann",
+  "composer": "Jacques Offenbach",
+  "premiere": 1881,
+  "article": "Les Contes d’Hoffmann",
+  "figure": "Antonia",
+  "aliases": [
+   "Antonia"
+  ],
+  "sex": "w",
+  "cause": "natur",
+  "detail": "Stirbt beim Singen",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "thais",
+  "opera": "Thaïs",
+  "composer": "Jules Massenet",
+  "premiere": 1894,
+  "article": "Thaïs (Oper)",
+  "figure": "Thaïs",
+  "aliases": [
+   "Thaïs"
+  ],
+  "sex": "w",
+  "cause": "natur",
+  "detail": "Stirbt",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "giovanna-arco",
+  "opera": "Giovanna d’Arco",
+  "composer": "Giuseppe Verdi",
+  "premiere": 1845,
+  "article": "Giovanna d’Arco",
+  "figure": "Giovanna",
+  "aliases": [
+   "Giovanna"
+  ],
+  "sex": "w",
+  "cause": "mord",
+  "detail": "Stirbt in der Schlacht",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "zarenbraut-marfa",
+  "opera": "Die Zarenbraut",
+  "composer": "Nikolai Rimski-Korsakow",
+  "premiere": 1899,
+  "article": "Die Zarenbraut",
+  "figure": "Marfa",
+  "aliases": [
+   "Marfa"
+  ],
+  "sex": "w",
+  "cause": "mord",
+  "detail": "Wird vergiftet",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "todestadt-marietta",
+  "opera": "Die tote Stadt",
+  "composer": "Erich Wolfgang Korngold",
+  "premiere": 1920,
+  "article": "Die tote Stadt",
+  "figure": "Marietta",
+  "aliases": [
+   "Marietta"
+  ],
+  "sex": "w",
+  "cause": "unklar",
+  "detail": "Stirbt im Traum",
+  "age": "?",
+  "certainty": "strittig"
  }
 ]

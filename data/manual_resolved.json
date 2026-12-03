@@ -890,5 +890,122 @@
    "url": "https://de.wikipedia.org/wiki/The_Crucible_(Oper)",
    "lang": "de"
   }
+ },
+ "giulio-tolomeo": {
+  "sentences": [
+   "In dem Moment erscheint Sesto; es kommt zum Kampf und Tolomeo stirbt durch Sestos Schwert.",
+   "Dass der Pharao Tolomeo gegen Ende der Oper von Sesto Pompeo aus Vergeltung für die Ermordung seines Vaters getötet wird, ist nicht historisch überliefert; der reale Tolomeo kam auf dem Schlachtfeld, sozusagen „anonym“, ums Leben."
+  ],
+  "src": {
+   "title": "Giulio Cesare",
+   "url": "https://de.wikipedia.org/wiki/Giulio_Cesare",
+   "lang": "de"
+  }
+ },
+ "atys": {
+  "sentences": [
+   "Nachdem er wieder zur Vernunft gekommen ist, ersticht Atys sich selbst.",
+   "Um zumindest im Tode mit Sangaride vereint zu sein, hat Atys sich selbst erstochen."
+  ],
+  "src": {
+   "title": "Atys (Lully)",
+   "url": "https://de.wikipedia.org/wiki/Atys_(Lully)",
+   "lang": "de"
+  }
+ },
+ "medee-creuse": {
+  "sentences": [
+   "Créuse stirbt in Jasons Armen, und er schwört Rache."
+  ],
+  "src": {
+   "title": "Médée (Charpentier)",
+   "url": "https://de.wikipedia.org/wiki/M%C3%A9d%C3%A9e_(Charpentier)",
+   "lang": "de"
+  }
+ },
+ "venus-adonis": {
+  "sentences": [
+   "Der von einem wilden Eber tödlich verwundete Adonis wird hereingetragen.",
+   "Adonis stirbt in Venus Armen, und die Masque endet mit einem Trauerchor. == Weblinks == Libretto auf opera.stanford.edu == Einzelnachweise =="
+  ],
+  "src": {
+   "title": "Venus and Adonis (Blow)",
+   "url": "https://de.wikipedia.org/wiki/Venus_and_Adonis_(Blow)",
+   "lang": "de"
+  }
+ },
+ "juive-rachel": {
+  "sentences": [
+   "Ruggiero verliest das Todesurteil für Éléazar und Rachel („Le concile prononce un arrêt rigoureux“).",
+   "Die Soldaten schleppen Éléazar und Rachel herbei, und Ruggiero verurteilt beide zum Tod auf dem Scheiterhaufen."
+  ],
+  "src": {
+   "title": "La Juive",
+   "url": "https://de.wikipedia.org/wiki/La_Juive",
+   "lang": "de"
+  }
+ },
+ "lakme": {
+  "sentences": [
+   "Nach ihrem Tod preist Nilakantha das Geschick, das seine Tochter ins Paradies eingehen ließ. == Gestaltung == Lakmé ist eine typische romantische Nummernoper mit eingefügtem Ballett."
+  ],
+  "src": {
+   "title": "Lakmé",
+   "url": "https://de.wikipedia.org/wiki/Lakm%C3%A9",
+   "lang": "de"
+  }
+ },
+ "hoffmann-antonia": {
+  "sentences": [
+   "Schließlich kann Antonia nicht widerstehen und folgt der Aufforderung, was ihren Tod bedeutet.",
+   "Dieser sucht nach dem Tod seiner Geliebten Olympia und Antonia Vergessen im Alkohol und widmet Giulietta die letzte Strophe des Liedes von Kleinzack."
+  ],
+  "src": {
+   "title": "Hoffmanns Erzählungen",
+   "url": "https://de.wikipedia.org/wiki/Hoffmanns_Erz%C3%A4hlungen",
+   "lang": "de"
+  }
+ },
+ "thais": {
+  "sentences": [
+   "Bild – Thaïs’ Tod Athanaël findet Thaïs in Albines Kloster im Sterben liegen."
+  ],
+  "src": {
+   "title": "Thaïs (Oper)",
+   "url": "https://de.wikipedia.org/wiki/Tha%C3%AFs_(Oper)",
+   "lang": "de"
+  }
+ },
+ "giovanna-arco": {
+  "sentences": [
+   "Man bringt Giovanna auf einer Trage und beklagt ihren Tod.",
+   "Die Engländer werden besiegt, doch Giovanna wird tödlich verletzt."
+  ],
+  "src": {
+   "title": "Giovanna d’Arco",
+   "url": "https://de.wikipedia.org/wiki/Giovanna_d%E2%80%99Arco",
+   "lang": "de"
+  }
+ },
+ "zarenbraut-marfa": {
+  "sentences": [
+   "Der Zar lässt ihnen durch Grjasnoi mitteilen, dass Marfa vergiftet wurde.",
+   "Er gibt zu, Lykow zu Unrecht beschuldigt und Marfa selbst vergiftet zu haben."
+  ],
+  "src": {
+   "title": "Die Zarenbraut",
+   "url": "https://de.wikipedia.org/wiki/Die_Zarenbraut",
+   "lang": "de"
+  }
+ },
+ "todestadt-marietta": {
+  "sentences": [
+   "Dies macht Paul derart wütend, dass er Marietta erwürgt."
+  ],
+  "src": {
+   "title": "Die tote Stadt",
+   "url": "https://de.wikipedia.org/wiki/Die_tote_Stadt",
+   "lang": "de"
+  }
  }
 }

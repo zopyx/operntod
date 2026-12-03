@@ -1,0 +1,577 @@
+[
+ {
+  "id": "battaglia-lida",
+  "opera": "La battaglia di Legnano",
+  "composer": "Giuseppe Verdi",
+  "premiere": 1849,
+  "article": "La battaglia di Legnano",
+  "figure": "Lida",
+  "aliases": [
+   "Lida"
+  ],
+  "sex": "w",
+  "cause": "suizid",
+  "detail": "Will sich töten",
+  "lang": "de",
+  "title": "La battaglia di Legnano",
+  "url": "https://de.wikipedia.org/wiki/La_battaglia_di_Legnano",
+  "sentences": [
+   "Zweites Bild: Gemächer in der Burg Rolandos Lida hat inzwischen erfahren, dass sich Arrigo den Todesrittern angeschlossen hat.",
+   "In einer letzten Aussprache, angesichts des Todes, versichert er Rolando, dass ihm Lida nicht untreu geworden ist."
+  ],
+  "tried": [
+   "de:ok"
+  ]
+ },
+ {
+  "id": "ortrud",
+  "fail": true,
+  "tried": [
+   "de:ok",
+   "en:ok",
+   "it:ok",
+   "fr:ok"
+  ]
+ },
+ {
+  "id": "kundry2",
+  "opera": "Parsifal",
+  "composer": "Richard Wagner",
+  "premiere": 1882,
+  "article": "Parsifal",
+  "figure": "Kundry",
+  "aliases": [
+   "Kundry"
+  ],
+  "sex": "w",
+  "cause": "natur",
+  "detail": "Sinkt entseelt nieder",
+  "lang": "de",
+  "title": "Parsifal",
+  "url": "https://de.wikipedia.org/wiki/Parsifal",
+  "sentences": [
+   "Kundry kennt seine Geschichte und erzählt vom Tod seiner Mutter."
+  ],
+  "tried": [
+   "de:ok"
+  ]
+ },
+ {
+  "id": "kitesch-fevronija",
+  "fail": true,
+  "tried": [
+   "de:ok",
+   "en:-",
+   "it:-",
+   "fr:-"
+  ]
+ },
+ {
+  "id": "goldhahn-dodon",
+  "opera": "Der goldene Hahn",
+  "composer": "Nikolai Rimski-Korsakow",
+  "premiere": 1909,
+  "article": "Der goldene Hahn",
+  "figure": "Dodon",
+  "aliases": [
+   "Dodon"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Wird vom goldenen Hahn getötet",
+  "lang": "de",
+  "title": "Der goldene Hahn",
+  "url": "https://de.wikipedia.org/wiki/Der_goldene_Hahn",
+  "sentences": [
+   "Wütend schlägt Dodon den Astrologen mit dem Zepter nieder und tötet ihn."
+  ],
+  "tried": [
+   "de:ok"
+  ]
+ },
+ {
+  "id": "zarenbraut-marfa",
+  "opera": "Die Zarenbraut",
+  "composer": "Nikolai Rimski-Korsakow",
+  "premiere": 1899,
+  "article": "Die Zarenbraut",
+  "figure": "Marfa",
+  "aliases": [
+   "Marfa"
+  ],
+  "sex": "w",
+  "cause": "mord",
+  "detail": "Wird vergiftet",
+  "lang": "de",
+  "title": "Die Zarenbraut",
+  "url": "https://de.wikipedia.org/wiki/Die_Zarenbraut",
+  "sentences": [
+   "Der Zar lässt ihnen durch Grjasnoi mitteilen, dass Marfa vergiftet wurde.",
+   "Er gibt zu, Lykow zu Unrecht beschuldigt und Marfa selbst vergiftet zu haben."
+  ],
+  "tried": [
+   "de:ok"
+  ]
+ },
+ {
+  "id": "sadko",
+  "fail": true,
+  "tried": [
+   "de:ok",
+   "en:-",
+   "it:-",
+   "fr:-"
+  ]
+ },
+ {
+  "id": "mazeppa-maria",
+  "fail": true,
+  "tried": [
+   "de:ok",
+   "en:-",
+   "it:-",
+   "fr:-"
+  ]
+ },
+ {
+  "id": "zauberin",
+  "fail": true,
+  "tried": [
+   "de:-",
+   "en:-",
+   "it:-",
+   "fr:-"
+  ]
+ },
+ {
+  "id": "rusalka-rusalka",
+  "opera": "Rusalka",
+  "composer": "Antonín Dvořák",
+  "premiere": 1901,
+  "article": "Rusalka (Oper)",
+  "figure": "Rusalka",
+  "aliases": [
+   "Rusalka"
+  ],
+  "sex": "w",
+  "cause": "uebernatuerlich",
+  "detail": "Wird zur Irrlichtgestalt",
+  "lang": "de",
+  "title": "Rusalka (Oper)",
+  "url": "https://de.wikipedia.org/wiki/Rusalka_(Oper)",
+  "sentences": [
+   "Auch die Struktur unterstützt diese Zustandsbeschreibung: Die Arie ist fünfteilig angelegt, wobei der B-Teil den Text des A-Teils nochmals mit anderer Melodie bringt (Identitätsverlust) und der D-Teil Rusalkas Todeswunsch artikuliert.",
+   "Während er im ersten aber in den beiden Arien monologisch mit sich beschäftigt ist und im dritten Akt im Duett mit Rusalka um den Todeskuss und damit um Erlösung bittet, gesteht er am Ende des zweiten Aktes textlich der Fürstin seine Liebe, nachdem er Rusalka verstoßen hat."
+  ],
+  "tried": [
+   "de:ok"
+  ]
+ },
+ {
+  "id": "jenufa-kostelnicka",
+  "opera": "Jenůfa",
+  "composer": "Leoš Janáček",
+  "premiere": 1904,
+  "article": "Jenůfa",
+  "figure": "Kostelnička",
+  "aliases": [
+   "Kostelnička",
+   "Küsterin"
+  ],
+  "sex": "w",
+  "cause": "hinrichtung",
+  "detail": "Wird verurteilt",
+  "lang": "de",
+  "title": "Jenůfa",
+  "url": "https://de.wikipedia.org/wiki/Jen%C5%AFfa",
+  "sentences": [
+   "Die Küsterin kehrt zurück und behauptet, das Kind sei gestorben, während Jenůfa im Fieber lag.",
+   "Um Jenůfas Zukunft zu retten, erzählt die Küsterin vom Kind und flüchtet sich in eine Lüge: das Neugeborene sei kurz nach der Geburt gestorben."
+  ],
+  "tried": [
+   "de:ok"
+  ]
+ },
+ {
+  "id": "kata2",
+  "fail": true,
+  "tried": [
+   "de:ok",
+   "en:ok",
+   "it:ok",
+   "fr:ok"
+  ]
+ },
+ {
+  "id": "elektra-klytaemnestra",
+  "opera": "Elektra",
+  "composer": "Richard Strauss",
+  "premiere": 1909,
+  "article": "Elektra (Oper)",
+  "figure": "Klytämnestra",
+  "aliases": [
+   "Klytämnestra"
+  ],
+  "sex": "w",
+  "cause": "mord",
+  "detail": "Von Orest erschlagen",
+  "lang": "de",
+  "title": "Elektra (Strauss)",
+  "url": "https://de.wikipedia.org/wiki/Elektra_(Strauss)",
+  "sentences": [
+   "Die Anhänger des ermordeten Agamemnon, die Orest zujubeln, metzeln die Parteigänger Klytämnestras und Aegisths nieder.",
+   "Elektra gehört heute zu den meistgespielten Strauss-Opern. == Handlung == === Vorgeschichte === Nach der Rückkehr aus dem Trojanischen Krieg wurde Agamemnon von seiner Frau Klytämnestra und ihrem Geliebten Aegisth ermordet."
+  ],
+  "tried": [
+   "de:ok"
+  ]
+ },
+ {
+  "id": "elektra-elektra",
+  "opera": "Elektra",
+  "composer": "Richard Strauss",
+  "premiere": 1909,
+  "article": "Elektra (Oper)",
+  "figure": "Elektra",
+  "aliases": [
+   "Elektra"
+  ],
+  "sex": "w",
+  "cause": "natur",
+  "detail": "Bricht tot zusammen",
+  "lang": "de",
+  "title": "Elektra (Strauss)",
+  "url": "https://de.wikipedia.org/wiki/Elektra_(Strauss)",
+  "sentences": [
+   "Nur Elektra bleibt, begrüßt ihn mit heuchlerischer Freundlichkeit und leuchtet ihm den Weg in den Palast, wo er von Orest erschlagen wird.",
+   "Elektra gehört heute zu den meistgespielten Strauss-Opern. == Handlung == === Vorgeschichte === Nach der Rückkehr aus dem Trojanischen Krieg wurde Agamemnon von seiner Frau Klytämnestra und ihrem Geliebten Aegisth ermordet."
+  ],
+  "tried": [
+   "de:ok"
+  ]
+ },
+ {
+  "id": "salome-jochanaan",
+  "opera": "Salome",
+  "composer": "Richard Strauss",
+  "premiere": 1905,
+  "article": "Salome (Oper)",
+  "figure": "Jochanaan",
+  "aliases": [
+   "Jochanaan"
+  ],
+  "sex": "m",
+  "cause": "hinrichtung",
+  "detail": "Wird enthauptet",
+  "lang": "de",
+  "title": "Salome (Oper)",
+  "url": "https://de.wikipedia.org/wiki/Salome_(Oper)",
+  "sentences": [
+   "Im Laufe des 95-minütigen Einakters sterben drei – Narraboth durch Suizid auf offener Bühne, Jochanaan und Salome durch illegitime Todesurteile."
+  ],
+  "tried": [
+   "de:ok"
+  ]
+ },
+ {
+  "id": "todestadt-marietta",
+  "opera": "Die tote Stadt",
+  "composer": "Erich Wolfgang Korngold",
+  "premiere": 1920,
+  "article": "Die tote Stadt",
+  "figure": "Marietta",
+  "aliases": [
+   "Marietta"
+  ],
+  "sex": "w",
+  "cause": "unklar",
+  "detail": "Stirbt im Traum",
+  "lang": "de",
+  "title": "Die tote Stadt",
+  "url": "https://de.wikipedia.org/wiki/Die_tote_Stadt",
+  "sentences": [
+   "Dies macht Paul derart wütend, dass er Marietta erwürgt."
+  ],
+  "tried": [
+   "de:ok"
+  ]
+ },
+ {
+  "id": "lulu-lulu",
+  "opera": "Lulu",
+  "composer": "Alban Berg",
+  "premiere": 1937,
+  "article": "Lulu (Oper)",
+  "figure": "Lulu",
+  "aliases": [
+   "Lulu"
+  ],
+  "sex": "w",
+  "cause": "mord",
+  "detail": "Von Jack the Ripper ermordet",
+  "lang": "de",
+  "title": "Lulu (Oper)",
+  "url": "https://de.wikipedia.org/wiki/Lulu_(Oper)",
+  "sentences": [
+   "Werner König: Lulu und der Todeston ihrer Opfer.",
+   "In diesem Moment trifft Lulus Mann ein und stirbt vor Aufregung an Herzschlag."
+  ],
+  "tried": [
+   "de:ok"
+  ]
+ },
+ {
+  "id": "lulu-geschwitz",
+  "fail": true,
+  "tried": [
+   "de:ok",
+   "en:-",
+   "it:-",
+   "fr:-"
+  ]
+ },
+ {
+  "id": "lulu-schoen",
+  "opera": "Lulu",
+  "composer": "Alban Berg",
+  "premiere": 1937,
+  "article": "Lulu (Oper)",
+  "figure": "Dr. Schön",
+  "aliases": [
+   "Schön"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Lulu erschossen",
+  "lang": "de",
+  "title": "Lulu (Oper)",
+  "url": "https://de.wikipedia.org/wiki/Lulu_(Oper)",
+  "sentences": [
+   "Schöns Geliebte ist, begeht er Selbstmord."
+  ],
+  "tried": [
+   "de:ok"
+  ]
+ },
+ {
+  "id": "mahagonny-jimmy",
+  "fail": true,
+  "tried": [
+   "de:ok",
+   "en:ok",
+   "it:-",
+   "fr:ok"
+  ]
+ },
+ {
+  "id": "marty",
+  "fail": true,
+  "tried": [
+   "de:ok",
+   "en:-",
+   "it:-",
+   "fr:-"
+  ]
+ },
+ {
+  "id": "soldaten-marie",
+  "fail": true,
+  "tried": [
+   "de:ok",
+   "en:ok",
+   "it:ok",
+   "fr:ok"
+  ]
+ },
+ {
+  "id": "soldaten-desportes",
+  "fail": true,
+  "tried": [
+   "de:ok",
+   "en:ok",
+   "it:ok",
+   "fr:ok"
+  ]
+ },
+ {
+  "id": "soldaten-stolzius",
+  "fail": true,
+  "tried": [
+   "de:ok",
+   "en:ok",
+   "it:ok",
+   "fr:ok"
+  ]
+ },
+ {
+  "id": "grimes",
+  "opera": "Peter Grimes",
+  "composer": "Benjamin Britten",
+  "premiere": 1945,
+  "article": "Peter Grimes",
+  "figure": "Peter Grimes",
+  "aliases": [
+   "Grimes"
+  ],
+  "sex": "m",
+  "cause": "suizid",
+  "detail": "Versenkt sein Boot",
+  "lang": "de",
+  "title": "Peter Grimes",
+  "url": "https://de.wikipedia.org/wiki/Peter_Grimes",
+  "sentences": [
+   "Nur Balstrode erfährt vom Tod des Jungen. === Dritter Akt === Gerüchte besagen, Grimes habe seinen Lehrling umgebracht.",
+   "Ohne Gerichtsverfahren erklärt der Untersuchungsrichter den Tod für einen Unfall, legt Grimes jedoch nahe, keinen neuen Lehrling anzunehmen."
+  ],
+  "tried": [
+   "de:ok"
+  ]
+ },
+ {
+  "id": "billy",
+  "opera": "Billy Budd",
+  "composer": "Benjamin Britten",
+  "premiere": 1951,
+  "article": "Billy Budd (Oper)",
+  "figure": "Billy Budd",
+  "aliases": [
+   "Billy"
+  ],
+  "sex": "m",
+  "cause": "hinrichtung",
+  "detail": "Wird gehenkt",
+  "lang": "de",
+  "title": "Billy Budd (Oper)",
+  "url": "https://de.wikipedia.org/wiki/Billy_Budd_(Oper)",
+  "sentences": [
+   "Claggart wiederholt seine Anschuldigung, Billy verfällt in fassungsloses Stottern und holt zum Schlag aus, wobei er Claggart tödlich trifft."
+  ],
+  "tried": [
+   "de:ok"
+  ]
+ },
+ {
+  "id": "claggart2",
+  "opera": "Billy Budd",
+  "composer": "Benjamin Britten",
+  "premiere": 1951,
+  "article": "Billy Budd (Oper)",
+  "figure": "Claggart",
+  "aliases": [
+   "Claggart"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Billy erschlagen",
+  "lang": "de",
+  "title": "Billy Budd (Oper)",
+  "url": "https://de.wikipedia.org/wiki/Billy_Budd_(Oper)",
+  "sentences": [
+   "Claggart wiederholt seine Anschuldigung, Billy verfällt in fassungsloses Stottern und holt zum Schlag aus, wobei er Claggart tödlich trifft."
+  ],
+  "tried": [
+   "de:ok"
+  ]
+ },
+ {
+  "id": "miles2",
+  "fail": true,
+  "tried": [
+   "de:ok",
+   "en:-",
+   "it:-",
+   "fr:-"
+  ]
+ },
+ {
+  "id": "venice-aschenbach",
+  "fail": true,
+  "tried": [
+   "de:-",
+   "en:-",
+   "it:-",
+   "fr:-"
+  ]
+ },
+ {
+  "id": "porgy-crown",
+  "opera": "Porgy and Bess",
+  "composer": "George Gershwin",
+  "premiere": 1935,
+  "article": "Porgy and Bess",
+  "figure": "Crown",
+  "aliases": [
+   "Crown"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Porgy getötet",
+  "lang": "de",
+  "title": "Porgy and Bess",
+  "url": "https://de.wikipedia.org/wiki/Porgy_and_Bess",
+  "sentences": [
+   "Ein Streit entsteht, Crown ersticht den Catfish-Row-Bewohner Robbins und flüchtet."
+  ],
+  "tried": [
+   "de:ok"
+  ]
+ },
+ {
+  "id": "porgy-bess",
+  "opera": "Porgy and Bess",
+  "composer": "George Gershwin",
+  "premiere": 1935,
+  "article": "Porgy and Bess",
+  "figure": "Bess",
+  "aliases": [
+   "Bess"
+  ],
+  "sex": "w",
+  "cause": "unklar",
+  "detail": "Verlässt Porgy",
+  "lang": "en",
+  "title": "Porgy and Bess",
+  "url": "https://en.wikipedia.org/wiki/Porgy_and_Bess",
+  "sentences": [
+   "In a sociological survey of Jewish American culture, the author remarked, \"One musicologist detected 'an uncanny resemblance' between the folk tune 'Havenu [sic] Shalom Aleichem' and the spiritual [sic] 'It Take a Long Pull to Get There' from Porgy and Bess.\" The score makes use of a series of leitmotifs."
+  ],
+  "tried": [
+   "de:ok",
+   "en:ok"
+  ]
+ },
+ {
+  "id": "jaufre",
+  "opera": "L’amour de loin",
+  "composer": "Kaija Saariaho",
+  "premiere": 2000,
+  "article": "L’amour de loin",
+  "figure": "Jaufré Rudel",
+  "aliases": [
+   "Jaufré"
+  ],
+  "sex": "m",
+  "cause": "natur",
+  "detail": "Stirbt in Clémences Armen",
+  "lang": "de",
+  "title": "L’amour de loin",
+  "url": "https://de.wikipedia.org/wiki/L%E2%80%99amour_de_loin",
+  "sentences": [
+   "Jaufré verzweifelt angesichts seines bevorstehenden Todes.",
+   "Zweites Bild: „Si la mort pouvait attendre“ – Wenn der Tod warten könnte Jaufré erkennt Clémence sofort."
+  ],
+  "tried": [
+   "de:ok"
+  ]
+ },
+ {
+  "id": "written-skin",
+  "fail": true,
+  "tried": [
+   "de:ok",
+   "en:ok",
+   "it:ok",
+   "fr:ok"
+  ]
+ }
+]
