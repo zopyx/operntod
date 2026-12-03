@@ -9,19 +9,19 @@ mit einem wörtlichen Satz aus der Quelle**.
 
 ## Was drin ist
 
-80 belegte Todesfälle aus 58 Opern von 31 Komponisten (Uraufführungen 1643–2000).
+89 belegte Todesfälle aus 66 Opern von 35 Komponisten (Uraufführungen 1643–2000).
 
 | Todesart | Fälle |
 |---|---|
-| Mord / Tötung | 32 |
-| Suizid | 18 |
-| Natürlicher Tod | 16 |
-| Hinrichtung | 8 |
+| Mord / Tötung | 36 |
+| Suizid | 20 |
+| Natürlicher Tod | 18 |
+| Hinrichtung | 9 |
 | Übernatürlich | 3 |
 | Unfall / Katastrophe | 2 |
 | Unklar / strittig | 1 |
 
-131 Fälle wurden geprüft, 51 verworfen, weil die herangezogene Quelle den Tod
+140 Fälle wurden geprüft, 51 verworfen, weil die herangezogene Quelle den Tod
 der Figur nicht belegt. Diese Verwerfungen sind Teil der Methode, nicht ein
 Schönheitsfehler: lieber weniger Fälle als erfundene Belege.
 
@@ -32,10 +32,10 @@ Schönheitsfehler: lieber weniger Fälle als erfundene Belege.
   dem Artikeltext aus; ein Beleg kann also nicht erfunden werden.
 - **Altersgruppen** werden nur gesetzt, wenn der Text sie hergibt (z. B.
   „fünfzehn Jahre“ bei Cio-Cio-San, die „alte Gräfin“ in *Pique Dame*).
-  Bei 71 von 80 Fällen ist das Alter nicht bestimmbar – das steht so in der
+  Bei 80 von 89 Fällen ist das Alter nicht bestimmbar – das steht so in der
   Auswertung, statt eine Zahl zu schätzen.
 - **Der Korpus ist kuratiert, keine Zufallsstichprobe.** Die Epochen sind
-  ungleich besetzt (Romantik 52, Barock 2) – ein Artefakt der Quellenlage.
+  ungleich besetzt (Romantik 57, Barock 3) – ein Artefakt der Quellenlage.
   Epochenvergleiche zeigen Tendenzen innerhalb dieses Korpus.
 - **Nicht gezählt:** Tode vor Handlungsbeginn, namenlose Massenopfer,
   bloß angedrohte Tode.

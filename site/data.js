@@ -37,6 +37,23 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
+"id": "ariodante",
+"opera": "Ariodante",
+"composer": "Georg Friedrich Händel",
+"year": 1735,
+"epoch": "barock",
+"figure": "Polinesso",
+"sex": "m",
+"cause": "mord",
+"detail": "Wird im Duell getötet",
+"age": "?",
+"certainty": "belegt",
+"source": "https://de.wikipedia.org/wiki/Ariodante",
+"sourceTitle": "Ariodante",
+"evidence": "Dalinda bestätigt die Geschichte und auch Polinesso hat vor seinem Tod noch seine Missetaten gestanden.",
+"evidence2": null
+},
+{
 "id": "euridice",
 "opera": "Orfeo ed Euridice",
 "composer": "Christoph Willibald Gluck",
@@ -292,6 +309,23 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
+"id": "nabucco",
+"opera": "Nabucco",
+"composer": "Giuseppe Verdi",
+"year": 1842,
+"epoch": "romantik",
+"figure": "Abigaille",
+"sex": "w",
+"cause": "suizid",
+"detail": "Vergiftet sich",
+"age": "?",
+"certainty": "belegt",
+"source": "https://de.wikipedia.org/wiki/Nabucco",
+"sourceTitle": "Nabucco",
+"evidence": "Die besiegte Abigaille vergiftet sich.",
+"evidence2": null
+},
+{
 "id": "rienzi",
 "opera": "Rienzi",
 "composer": "Richard Wagner",
@@ -323,6 +357,23 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Der_fliegende_Holl%C3%A4nder",
 "sourceTitle": "Der fliegende Holländer",
 "evidence": "Doch Senta setzt ihm nach, verkündet nochmals laut, ihm treu […] bis zum Tod zu sein, und stürzt sich von dem Felsen ins Meer.",
+"evidence2": null
+},
+{
+"id": "lombardi",
+"opera": "I Lombardi alla prima crociata",
+"composer": "Giuseppe Verdi",
+"year": 1843,
+"epoch": "romantik",
+"figure": "Oronte",
+"sex": "m",
+"cause": "mord",
+"detail": "Stirbt an der Wunde",
+"age": "?",
+"certainty": "belegt",
+"source": "https://de.wikipedia.org/wiki/I_Lombardi_alla_prima_crociata",
+"sourceTitle": "I Lombardi alla prima crociata",
+"evidence": "Der Einsiedler spendet Oronte das Sakrament der Taufe, bevor dieser stirbt.",
 "evidence2": null
 },
 {
@@ -360,6 +411,23 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
+"id": "attila",
+"opera": "Attila",
+"composer": "Giuseppe Verdi",
+"year": 1846,
+"epoch": "romantik",
+"figure": "Attila",
+"sex": "m",
+"cause": "mord",
+"detail": "Wird von Odabella erstochen",
+"age": "?",
+"certainty": "belegt",
+"source": "https://de.wikipedia.org/wiki/Attila_(Oper)",
+"sourceTitle": "Attila (Oper)",
+"evidence": "Wie die biblische Judith ersticht sie schließlich Attila. === Historischer Hintergrund === Der Hunnenkönig Attila war der erfolgreichste Eroberer zur Zeit der Völkerwanderung. 452 fiel er mit seinem Heer in Italien ein und zerstörte die Stadt Aquileia.",
+"evidence2": null
+},
+{
 "id": "banco",
 "opera": "Macbeth",
 "composer": "Giuseppe Verdi",
@@ -394,6 +462,23 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
+"id": "corsaro",
+"opera": "Il corsaro",
+"composer": "Giuseppe Verdi",
+"year": 1848,
+"epoch": "romantik",
+"figure": "Medora",
+"sex": "w",
+"cause": "suizid",
+"detail": "Nimmt Gift",
+"age": "?",
+"certainty": "belegt",
+"source": "https://de.wikipedia.org/wiki/Il_corsaro",
+"sourceTitle": "Il corsaro",
+"evidence": "Medora dankt Gulnara für Corrados Rettung, bevor sie in seinen Armen stirbt.",
+"evidence2": null
+},
+{
 "id": "jean",
 "opera": "Le prophète",
 "composer": "Giacomo Meyerbeer",
@@ -425,6 +510,23 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Lohengrin",
 "sourceTitle": "Lohengrin",
 "evidence": "Es kommt zu einem Kampf, in dessen Verlauf Telramund vom Fremden erschlagen wird.",
+"evidence2": null
+},
+{
+"id": "elsa",
+"opera": "Lohengrin",
+"composer": "Richard Wagner",
+"year": 1850,
+"epoch": "romantik",
+"figure": "Elsa",
+"sex": "w",
+"cause": "natur",
+"detail": "Sinkt entseelt zusammen",
+"age": "?",
+"certainty": "belegt",
+"source": "https://de.wikipedia.org/wiki/Lohengrin",
+"sourceTitle": "Lohengrin",
+"evidence": "Elsa sinkt entseelt in Gottfrieds Armen ebenfalls zu Boden, das Volk (Chor) gibt sein Entsetzen „Weh!“ kund. == Entstehung == Die erste Idee zur Oper kam Wagner 1842 in Paris: Durch eine Abhandlung von C.T.L.",
 "evidence2": null
 },
 {
@@ -1006,6 +1108,23 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
+"id": "rusalka-prinz",
+"opera": "Rusalka",
+"composer": "Antonín Dvořák",
+"year": 1901,
+"epoch": "moderne",
+"figure": "Der Prinz",
+"sex": "m",
+"cause": "natur",
+"detail": "Stirbt an Rusalkas Kuss",
+"age": "?",
+"certainty": "belegt",
+"source": "https://de.wikipedia.org/wiki/Rusalka_(Oper)",
+"sourceTitle": "Rusalka (Oper)",
+"evidence": "Rusalka küsst den Prinzen, der darauf stirbt, und verschwindet im Wald. == Gestaltung == === Instrumentation === Die Orchesterbesetzung der Oper enthält die folgenden Instrumente: Holzbläser: Piccoloflöte, zwei Flöten, zwei Oboen, Englischhorn, zwei Klarinetten, Bassklarinette, zwei Fagotte Blechbläser: vier Hörner, drei Trompeten, drei Posaunen, Tuba Pauken, Schlagzeug: Große Trommel, Becken, Triangel, Tamtam Harfe Streicher Bühnenmusik hinter der Szene: Hörner, Harmonium === Musikalische Konzeption === Im Gegensatz zu den Opern von E.",
+"evidence2": null
+},
+{
 "id": "pelleas",
 "opera": "Pelléas et Mélisande",
 "composer": "Claude Debussy",
@@ -1193,6 +1312,23 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
+"id": "porgy-robbins",
+"opera": "Porgy and Bess",
+"composer": "George Gershwin",
+"year": 1935,
+"epoch": "moderne",
+"figure": "Robbins",
+"sex": "m",
+"cause": "mord",
+"detail": "Wird von Crown erstochen",
+"age": "?",
+"certainty": "belegt",
+"source": "https://de.wikipedia.org/wiki/Porgy_and_Bess",
+"sourceTitle": "Porgy and Bess",
+"evidence": "Ein Streit entsteht, Crown ersticht den Catfish-Row-Bewohner Robbins und flüchtet.",
+"evidence2": null
+},
+{
 "id": "lucretia",
 "opera": "The Rape of Lucretia",
 "composer": "Benjamin Britten",
@@ -1258,6 +1394,23 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Dialogues_des_Carm%C3%A9lites",
 "sourceTitle": "Dialogues des Carmélites",
 "evidence": "Das Werk behandelt die Ereignisse im Karmelitinnenkloster von Compiègne bis zur Hinrichtung der 16 Karmelitinnen durch die Guillotine am 17.",
+"evidence2": null
+},
+{
+"id": "crucible",
+"opera": "The Crucible",
+"composer": "Robert Ward",
+"year": 1961,
+"epoch": "gegenwart",
+"figure": "John Proctor",
+"sex": "m",
+"cause": "hinrichtung",
+"detail": "Wird gehenkt",
+"age": "?",
+"certainty": "belegt",
+"source": "https://de.wikipedia.org/wiki/The_Crucible_(Oper)",
+"sourceTitle": "The Crucible (Oper)",
+"evidence": "Hale, Samuel und Betty Parris bemühen sich bei Danforth um einen Aufschub der für den Morgen angesetzten Hinrichtungen von Proctor und Rebecca Nurse.",
 "evidence2": null
 },
 {
@@ -1446,21 +1599,21 @@ window.OPERNTOD = {
 }
 ],
 "stats": {
-"cases": 80,
-"operas": 58,
-"composers": 31,
+"cases": 89,
+"operas": 66,
+"composers": 35,
 "first": 1643,
 "last": 2000,
-"screened": 131,
+"screened": 140,
 "dropped": 51,
-"ageUnknown": 71,
+"ageUnknown": 80,
 "certainty_flagged": 3,
 "epochCounts": {
-"barock": 2,
+"barock": 3,
 "klassik": 4,
-"romantik": 52,
-"moderne": 13,
-"gegenwart": 9
+"romantik": 57,
+"moderne": 15,
+"gegenwart": 10
 }
 }
 };

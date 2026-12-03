@@ -800,5 +800,95 @@
    "url": "https://de.wikipedia.org/wiki/Werther_(Massenet)",
    "lang": "de"
   }
+ },
+ "ariodante": {
+  "sentences": [
+   "Dalinda bestätigt die Geschichte und auch Polinesso hat vor seinem Tod noch seine Missetaten gestanden."
+  ],
+  "src": {
+   "title": "Ariodante",
+   "url": "https://de.wikipedia.org/wiki/Ariodante",
+   "lang": "de"
+  }
+ },
+ "attila": {
+  "sentences": [
+   "Wie die biblische Judith ersticht sie schließlich Attila. === Historischer Hintergrund === Der Hunnenkönig Attila war der erfolgreichste Eroberer zur Zeit der Völkerwanderung. 452 fiel er mit seinem Heer in Italien ein und zerstörte die Stadt Aquileia."
+  ],
+  "src": {
+   "title": "Attila (Oper)",
+   "url": "https://de.wikipedia.org/wiki/Attila_(Oper)",
+   "lang": "de"
+  }
+ },
+ "nabucco": {
+  "sentences": [
+   "Die besiegte Abigaille vergiftet sich."
+  ],
+  "src": {
+   "title": "Nabucco",
+   "url": "https://de.wikipedia.org/wiki/Nabucco",
+   "lang": "de"
+  }
+ },
+ "corsaro": {
+  "sentences": [
+   "Medora dankt Gulnara für Corrados Rettung, bevor sie in seinen Armen stirbt."
+  ],
+  "src": {
+   "title": "Il corsaro",
+   "url": "https://de.wikipedia.org/wiki/Il_corsaro",
+   "lang": "de"
+  }
+ },
+ "lombardi": {
+  "sentences": [
+   "Der Einsiedler spendet Oronte das Sakrament der Taufe, bevor dieser stirbt."
+  ],
+  "src": {
+   "title": "I Lombardi alla prima crociata",
+   "url": "https://de.wikipedia.org/wiki/I_Lombardi_alla_prima_crociata",
+   "lang": "de"
+  }
+ },
+ "porgy-robbins": {
+  "sentences": [
+   "Ein Streit entsteht, Crown ersticht den Catfish-Row-Bewohner Robbins und flüchtet."
+  ],
+  "src": {
+   "title": "Porgy and Bess",
+   "url": "https://de.wikipedia.org/wiki/Porgy_and_Bess",
+   "lang": "de"
+  }
+ },
+ "elsa": {
+  "sentences": [
+   "Elsa sinkt entseelt in Gottfrieds Armen ebenfalls zu Boden, das Volk (Chor) gibt sein Entsetzen „Weh!“ kund. == Entstehung == Die erste Idee zur Oper kam Wagner 1842 in Paris: Durch eine Abhandlung von C.T.L."
+  ],
+  "src": {
+   "title": "Lohengrin",
+   "url": "https://de.wikipedia.org/wiki/Lohengrin",
+   "lang": "de"
+  }
+ },
+ "rusalka-prinz": {
+  "sentences": [
+   "Rusalka küsst den Prinzen, der darauf stirbt, und verschwindet im Wald. == Gestaltung == === Instrumentation === Die Orchesterbesetzung der Oper enthält die folgenden Instrumente: Holzbläser: Piccoloflöte, zwei Flöten, zwei Oboen, Englischhorn, zwei Klarinetten, Bassklarinette, zwei Fagotte Blechbläser: vier Hörner, drei Trompeten, drei Posaunen, Tuba Pauken, Schlagzeug: Große Trommel, Becken, Triangel, Tamtam Harfe Streicher Bühnenmusik hinter der Szene: Hörner, Harmonium === Musikalische Konzeption === Im Gegensatz zu den Opern von E."
+  ],
+  "src": {
+   "title": "Rusalka (Oper)",
+   "url": "https://de.wikipedia.org/wiki/Rusalka_(Oper)",
+   "lang": "de"
+  }
+ },
+ "crucible": {
+  "sentences": [
+   "Hale, Samuel und Betty Parris bemühen sich bei Danforth um einen Aufschub der für den Morgen angesetzten Hinrichtungen von Proctor und Rebecca Nurse."
+  ],
+  "src": {
+   "title": "The Crucible (Oper)",
+   "url": "https://de.wikipedia.org/wiki/The_Crucible_(Oper)",
+   "lang": "de"
+  }
  }
 }

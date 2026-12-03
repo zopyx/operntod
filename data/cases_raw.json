@@ -2122,5 +2122,149 @@
   "detail": "Erfriert in der Silvesternacht",
   "age": "<25",
   "certainty": "belegt"
+ },
+ {
+  "id": "ariodante",
+  "opera": "Ariodante",
+  "composer": "Georg Friedrich Händel",
+  "premiere": 1735,
+  "article": "Ariodante",
+  "figure": "Polinesso",
+  "aliases": [
+   "Polinesso"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Wird im Duell getötet",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "attila",
+  "opera": "Attila",
+  "composer": "Giuseppe Verdi",
+  "premiere": 1846,
+  "article": "Attila (Oper)",
+  "figure": "Attila",
+  "aliases": [
+   "Attila"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Wird von Odabella erstochen",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "nabucco",
+  "opera": "Nabucco",
+  "composer": "Giuseppe Verdi",
+  "premiere": 1842,
+  "article": "Nabucco",
+  "figure": "Abigaille",
+  "aliases": [
+   "Abigaille"
+  ],
+  "sex": "w",
+  "cause": "suizid",
+  "detail": "Vergiftet sich",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "corsaro",
+  "opera": "Il corsaro",
+  "composer": "Giuseppe Verdi",
+  "premiere": 1848,
+  "article": "Il corsaro",
+  "figure": "Medora",
+  "aliases": [
+   "Medora"
+  ],
+  "sex": "w",
+  "cause": "suizid",
+  "detail": "Nimmt Gift",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "lombardi",
+  "opera": "I Lombardi alla prima crociata",
+  "composer": "Giuseppe Verdi",
+  "premiere": 1843,
+  "article": "I Lombardi alla prima crociata",
+  "figure": "Oronte",
+  "aliases": [
+   "Oronte"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Stirbt an der Wunde",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "porgy-robbins",
+  "opera": "Porgy and Bess",
+  "composer": "George Gershwin",
+  "premiere": 1935,
+  "article": "Porgy and Bess",
+  "figure": "Robbins",
+  "aliases": [
+   "Robbins"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Wird von Crown erstochen",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "elsa",
+  "opera": "Lohengrin",
+  "composer": "Richard Wagner",
+  "premiere": 1850,
+  "article": "Lohengrin",
+  "figure": "Elsa",
+  "aliases": [
+   "Elsa"
+  ],
+  "sex": "w",
+  "cause": "natur",
+  "detail": "Sinkt entseelt zusammen",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "rusalka-prinz",
+  "opera": "Rusalka",
+  "composer": "Antonín Dvořák",
+  "premiere": 1901,
+  "article": "Rusalka (Oper)",
+  "figure": "Der Prinz",
+  "aliases": [
+   "Prinz"
+  ],
+  "sex": "m",
+  "cause": "natur",
+  "detail": "Stirbt an Rusalkas Kuss",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "crucible",
+  "opera": "The Crucible",
+  "composer": "Robert Ward",
+  "premiere": 1961,
+  "article": "The Crucible (Oper)",
+  "figure": "John Proctor",
+  "aliases": [
+   "Proctor"
+  ],
+  "sex": "m",
+  "cause": "hinrichtung",
+  "detail": "Wird gehenkt",
+  "age": "?",
+  "certainty": "belegt"
  }
 ]
