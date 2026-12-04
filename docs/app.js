@@ -739,6 +739,9 @@
   $("#age-known").textContent = nf.format(S.cases - S.ageUnknown);
   $("#age-total").textContent = nf.format(S.cases);
   $("#ep-rom").textContent = nf.format((S.epochCounts && S.epochCounts.romantik) || 0);
+  const vg = $("#vg-count"); if (vg) vg.textContent = nf.format(S.vorgeschichte || 0);
+  const rc = $("#res-cases"); if (rc) rc.textContent = nf.format(S.researchCases || 0);
+  const ro = $("#res-operas"); if (ro) ro.textContent = nf.format(S.researchOperas || 0);
 
   (function corpus() {
     const box = $("#corpus");
@@ -750,6 +753,8 @@
       ["Uraufführungen", S.first + "–" + S.last],
       ["geprüfte Kandidaten", nf.format(S.screened)],
       ["verworfen (ohne Beleg)", nf.format(S.dropped)],
+      ["davon aus Volltext-Recherche", nf.format(S.researchCases || 0)],
+      ["Recherche-Fälle verworfen", nf.format(S.researchDropped || 0)],
       ["als strittig geführt", nf.format(S.certainty_flagged)],
       ["vor der Handlung", nf.format(S.vorgeschichte || 0)],
       ["Alter unbekannt", nf.format(S.ageUnknown)],

@@ -3,3 +3,13 @@ __pycache__/
 *.pyc
 .DS_Store
 .vercel/
+
+# Zwischenprodukte der Volltext-Recherche (aus Wikipedia neu erzeugbar)
+data/research/batches/
+data/research/batches.json
+data/research/results/
+data/research/excerpts*.jsonl
+data/research/case_meta.json
+data/research/extra2_meta.json
+data/research/operas.json
+data/research/operas_en.json

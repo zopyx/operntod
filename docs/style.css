@@ -191,7 +191,8 @@ h1::first-letter{color:var(--blood2)}
 .tags{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}
 .tag{
   position:relative;background:var(--card);border:1px solid var(--line2);
-  padding:16px 16px 30px 30px;transition:.18s
+  padding:16px 16px 30px 30px;transition:.18s;
+  content-visibility:auto;contain-intrinsic-size:auto 188px
 }
 .tag::before{
   content:"";position:absolute;left:11px;top:24px;width:9px;height:9px;border-radius:50%;
