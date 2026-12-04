@@ -73,7 +73,29 @@
     </div>
   </section>
 
-  <section id="statistik" class="band alt">
+  <section id="zeit" class="band alt">
+    <div class="wrap">
+      <div class="band-head">
+        <h2>Der Zeitraffer</h2>
+        <p>Zieh den Deckel über die Jahrhunderte. Links bleibt liegen, was schon tot ist — rechts kommt dazu, was noch stirbt.</p>
+      </div>
+      <div class="tl-tools">
+        <button id="tl-play" class="tool" aria-pressed="false"><span class="ic">▶</span> Zeitraffer</button>
+        <button id="tl-reset" class="tool">zurücksetzen</button>
+        <button id="tl-random" class="tool">☠ Leiche ziehen</button>
+        <button id="tl-sound" class="tool" aria-pressed="false">Ton: aus</button>
+        <span class="tl-readout" id="tl-readout">alle Jahre · 234 Fälle</span>
+      </div>
+      <div class="timeline" id="timeline" role="slider" tabindex="0"
+           aria-label="Jahr bis zu dem Fälle gezeigt werden" aria-valuemin="1600" aria-valuemax="2024" aria-valuenow="2024">
+        <div class="tl-bars" id="tl-bars"></div>
+        <div class="tl-cursor" id="tl-cursor"></div>
+      </div>
+      <div class="tl-axis" id="tl-axis"></div>
+    </div>
+  </section>
+
+  <section id="statistik" class="band">
     <div class="wrap">
       <div class="band-head">
         <h2>Statistik der Sterblichkeit</h2>
@@ -194,6 +216,25 @@
     </div>
   </div>
 </footer>
+
+<div class="panel" id="case-panel" role="dialog" aria-modal="true" aria-labelledby="case-fig" hidden>
+  <div class="panel-card" id="panel-card">
+    <button class="panel-close" id="case-close" aria-label="Sektionsbericht schließen">×</button>
+    <p class="panel-kicker" id="case-kind">Sektionsbericht</p>
+    <h2 id="case-fig">—</h2>
+    <p class="panel-op" id="case-op">—</p>
+    <dl class="panel-facts" id="case-facts"></dl>
+    <blockquote id="case-quote">—</blockquote>
+    <blockquote id="case-quote2" hidden></blockquote>
+    <p class="panel-warn" id="case-warn" hidden></p>
+    <a class="panel-src" id="case-src" target="_blank" rel="noopener noreferrer">Quelle öffnen</a>
+    <div class="panel-nav">
+      <button id="case-prev" class="tool">← vorheriger</button>
+      <span id="case-idx" class="panel-idx"></span>
+      <button id="case-next" class="tool">nächster →</button>
+    </div>
+  </div>
+</div>
 
 <script src="data.js"></script>
 <script src="app.js"></script>

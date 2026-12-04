@@ -1,5 +1,5 @@
 """cases_raw.json + manual_resolved.json -> site/data.js  (+ Qualitaetsreport)"""
-import json, os
+import json, os, re
 from collections import Counter
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -22,6 +22,21 @@ EPOCHS = [
 ]
 AGES = [("<25", "jugendlich (< 25)"), ("25-59", "erwachsen (25–59)"),
         ("60+", "alt (60+)"), ("?", "nicht bestimmbar")]
+
+
+HEAD = re.compile(r"={2,}\s*[^=]{0,80}?\s*={2,}")
+
+
+def clean_evidence(s):
+    """Wiki-Abschnittsmarker (== Dritter Akt ==) aus dem Belegsatz entfernen."""
+    if not s:
+        return s
+    s = HEAD.sub(" ", s)
+    s = re.sub(r"\s{2,}", " ", s).strip()
+    s = s.strip(" .,;:·—-")
+    # Reste der Abschnittsgliederung ("I", "1", "2.") am Satzende entfernen
+    s = re.sub(r"\s+(\d{1,2}|[IVX]{1,4})\.?$", "", s)
+    return s.strip(" .,;:·—-")
 
 
 def epoch_of(y):
@@ -49,7 +64,8 @@ for cid, ev in man.items():
         "certainty": c.get("certainty", "belegt"), "vorgeschichte": False,
         "source": ev["src"]["url"], "sourceTitle": ev["src"]["title"],
         "sourceKind": "Wikipedia",
-        "evidence": sents[0], "evidence2": sents[1] if len(sents) > 1 else None,
+        "evidence": clean_evidence(sents[0]),
+        "evidence2": clean_evidence(sents[1]) if len(sents) > 1 else None,
     })
 
 # Zweite Schicht: kuratierte CSV (Operntode-200), eine Hauptfigur je Werk

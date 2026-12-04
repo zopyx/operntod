@@ -28,7 +28,10 @@
   const state = {
     causes: new Set(), epochs: new Set(), sexes: new Set(), ages: new Set(),
     q: "", onlySolid: false, sort: "year", dir: 1,
+    toYear: null, playing: false, sound: false,
   };
+  const Y_MIN = Math.min.apply(null, CASES.map((c) => c.year));
+  const Y_MAX = Math.max.apply(null, CASES.map((c) => c.year));
 
   const $ = (s, r) => (r || document).querySelector(s);
   const $$ = (s, r) => Array.from((r || document).querySelectorAll(s));
@@ -49,6 +52,7 @@
   function match(c, o) {
     o = o || {};
     if (state.onlySolid && c.certainty !== "belegt") return false;
+    if (!o.ignoreYear && state.toYear != null && c.year > state.toYear) return false;
     if (!o.ignoreEpoch && state.epochs.size && !state.epochs.has(c.epoch)) return false;
     if (!o.ignoreCause && state.causes.size && !state.causes.has(c.cause)) return false;
     if (!o.ignoreSex && state.sexes.size && !state.sexes.has(c.sex)) return false;
@@ -260,6 +264,19 @@
 
   function tag(c) {
     const card = el("article", "tag");
+    card.dataset.cause = c.cause;
+    card.dataset.epoch = c.epoch;
+    card.dataset.id = c.id;
+    card.tabIndex = 0;
+    card.setAttribute("role", "button");
+    card.setAttribute("aria-label", c.figure + " in " + c.opera + " — Sektionsbericht öffnen");
+    card.addEventListener("click", (e) => {
+      if (e.target.closest("summary, a")) return;
+      openCase(c.id);
+    });
+    card.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openCase(c.id); }
+    });
 
     const head = el("div", "tag-head");
     const left = el("div");
@@ -394,15 +411,235 @@
     if (p.get("v") === "1") { state.onlySolid = true; $("#only-solid").checked = true; }
   }
 
+  /* ================= Zeitraffer ================= */
+  function decadeOf(y) { return Math.floor(y / 10) * 10; }
+  const D_FROM = decadeOf(Y_MIN), D_TO = decadeOf(Y_MAX);
+  const DECADES = [];
+  for (let d = D_FROM; d <= D_TO; d += 10) DECADES.push(d);
+
+  function renderTimeline() {
+    const base = filtered({ ignoreYear: true });
+    const byDec = {};
+    base.forEach((c) => { const d = decadeOf(c.year); byDec[d] = (byDec[d] || 0) + 1; });
+    const max = Math.max(1, ...DECADES.map((d) => byDec[d] || 0));
+    const bars = $("#tl-bars");
+    bars.innerHTML = "";
+    DECADES.forEach((d) => {
+      const n = byDec[d] || 0;
+      const b = el("div", "tl-bar");
+      b.style.height = Math.max(1.5, (n / max) * 100) + "%";
+      b.title = d + "er: " + n + (n === 1 ? " Fall" : " Fälle");
+      const on = state.toYear == null || d <= state.toYear;
+      if (on) b.classList.add("on");
+      if (state.toYear != null && d <= state.toYear && d + 9 > state.toYear) b.classList.add("hit");
+      bars.appendChild(b);
+    });
+    const span = Y_MAX - Y_MIN || 1;
+    const p = state.toYear == null ? 1 : Math.max(0, Math.min(1, (state.toYear - Y_MIN) / span));
+    $("#tl-cursor").style.left = (p * 100) + "%";
+    const ax = $("#tl-axis");
+    ax.innerHTML = "";
+    [D_FROM, Math.round((D_FROM + D_TO) / 20) * 10, D_TO + 9].forEach((y) => ax.appendChild(el("span", null, String(y))));
+
+    const shown = filtered().length;
+    $("#tl-readout").textContent = (state.toYear == null ? "alle Jahre" : "bis " + state.toYear) +
+      " · " + nf.format(shown) + " Fälle";
+    const tl = $("#timeline");
+    tl.setAttribute("aria-valuenow", String(state.toYear == null ? Y_MAX : state.toYear));
+    tl.setAttribute("aria-valuetext", (state.toYear == null ? "alle Jahre" : "bis " + state.toYear) + ", " + shown + " Fälle");
+  }
+
+  let rafPending = false;
+  function renderSoon() {
+    if (rafPending) return;
+    rafPending = true;
+    requestAnimationFrame(() => { rafPending = false; render(); });
+  }
+
+  function setYearFromX(clientX) {
+    const r = $("#timeline").getBoundingClientRect();
+    const p = Math.min(1, Math.max(0, (clientX - r.left) / r.width));
+    const y = Math.round(Y_MIN + p * (Y_MAX - Y_MIN));
+    state.toYear = y >= Y_MAX ? null : y;
+    renderSoon();
+  }
+
+  function stopPlay() {
+    state.playing = false;
+    $("#tl-play").setAttribute("aria-pressed", "false");
+    $("#tl-play").innerHTML = '<span class="ic">▶</span> Zeitraffer';
+  }
+
+  function startPlay() {
+    if (state.playing) { stopPlay(); return; }
+    closeCase();
+    state.playing = true;
+    $("#tl-play").setAttribute("aria-pressed", "true");
+    $("#tl-play").innerHTML = '<span class="ic">❚❚</span> läuft';
+    const t0 = performance.now(), dur = 11000;
+    let last = 0;
+    /* beim Fortsetzen dort weiterlaufen, wo pausiert wurde */
+    const from = state.toYear != null ? state.toYear : Y_MIN;
+    state.toYear = from;
+    function frame(t) {
+      if (!state.playing) return;
+      const p = Math.min(1, (t - t0) / dur);
+      state.toYear = Math.round(from + p * (Y_MAX - from));
+      if (t - last > 70) { last = t; render(); }
+      if (p < 1) requestAnimationFrame(frame);
+      else { state.toYear = null; stopPlay(); render(); }
+    }
+    requestAnimationFrame(frame);
+  }
+
+  /* ================= Ton ================= */
+  let AC = null;
+  function thud(freq, dur, gain) {
+    if (!state.sound) return;
+    try {
+      AC = AC || new (window.AudioContext || window.webkitAudioContext)();
+      const now = AC.currentTime;
+      const o = AC.createOscillator(), g = AC.createGain();
+      o.type = "sine";
+      o.frequency.setValueAtTime(freq || 70, now);
+      o.frequency.exponentialRampToValueAtTime(32, now + (dur || 0.35));
+      g.gain.setValueAtTime(0.0001, now);
+      g.gain.exponentialRampToValueAtTime(gain || 0.2, now + 0.012);
+      g.gain.exponentialRampToValueAtTime(0.0001, now + (dur || 0.35));
+      o.connect(g); g.connect(AC.destination);
+      o.start(now); o.stop(now + (dur || 0.35) + 0.03);
+    } catch (e) { /* Ton ist Beiwerk */ }
+  }
+
+  /* ================= Sektionsbericht ================= */
+  let current = null;
+
+  function openCase(id) {
+    const list = sorted(filtered());
+    const idx = list.findIndex((c) => c.id === id);
+    if (idx < 0) return;
+    current = { list, idx };
+    renderPanel();
+    $("#case-panel").hidden = false;
+    document.body.style.overflow = "hidden";
+    $("#case-close").focus();
+    const u = new URL(location.href);
+    u.searchParams.set("fall", id);
+    history.replaceState(null, "", u);
+    thud(64, 0.4, 0.22);
+  }
+
+  function closeCase() {
+    if (!current) return;
+    $("#case-panel").hidden = true;
+    document.body.style.overflow = "";
+    current = null;
+    const u = new URL(location.href);
+    u.searchParams.delete("fall");
+    history.replaceState(null, "", u);
+  }
+
+  function stepCase(d) {
+    if (!current) return;
+    current.idx = (current.idx + d + current.list.length) % current.list.length;
+    renderPanel();
+    thud(58, 0.22, 0.12);
+  }
+
+  function renderPanel() {
+    if (!current) return;
+    const c = current.list[current.idx];
+    $("#case-fig").textContent = c.figure;
+    $("#case-op").textContent = c.opera + " · " + c.composer + " · UA " + c.year;
+    $("#case-kind").textContent = "Sektionsbericht Nr. " + (current.idx + 1);
+
+    const facts = $("#case-facts");
+    facts.innerHTML = "";
+    const ep = (EPOCHS.find((e) => e.key === c.epoch) || {}).label || c.epoch;
+    const rows = [
+      ["Todesart", (CAUSES[c.cause] && (CAUSES[c.cause].label || CAUSES[c.cause].short)) || c.cause],
+      ["Epoche", ep],
+      ["Geschlecht", c.sex === "w" ? "weiblich" : c.sex === "m" ? "männlich" : "ohne Zuordnung"],
+      ["Alter", c.age === "?" ? "nicht bestimmbar" : c.age],
+      ["Belegstatus", c.certainty === "belegt" ? "belegt" : "strittig"],
+      ["Quellenart", c.sourceKind || "Wikipedia"],
+    ];
+    rows.forEach(([k, v]) => { facts.appendChild(el("dt", null, k)); facts.appendChild(el("dd", null, v)); });
+
+    $("#case-quote").textContent = "„" + c.evidence + "“";
+    const q2 = $("#case-quote2");
+    if (c.evidence2) { q2.textContent = "„" + c.evidence2 + "“"; q2.hidden = false; } else { q2.hidden = true; }
+
+    const warn = $("#case-warn");
+    const notes = [];
+    if (c.vorgeschichte) notes.push("Der Tod liegt vor der Handlung.");
+    if (c.certainty !== "belegt") notes.push("Als strittig geführt: die Quelle lässt die Deutung offen.");
+    warn.hidden = notes.length === 0;
+    warn.textContent = notes.join(" ");
+
+    const src = $("#case-src");
+    src.href = c.source;
+    src.textContent = "→ " + c.sourceTitle + " (" + (c.sourceKind || "Quelle") + ")";
+
+    $("#case-idx").textContent = (current.idx + 1) + " / " + current.list.length;
+  }
+
+  function drawRandom() {
+    const pool = filtered();
+    if (!pool.length) return;
+    const pick = pool[Math.floor(Math.random() * pool.length)];
+    openCase(pick.id);
+    const figEl = $("#case-fig");
+    let n = 0;
+    const iv = setInterval(() => {
+      figEl.textContent = pool[Math.floor(Math.random() * pool.length)].figure;
+      if (++n > 7) { clearInterval(iv); renderPanel(); }
+    }, 55);
+    thud(48, 0.6, 0.3);
+  }
+
+  /* ================= Hover-Verbindung ================= */
+  function clearHl() {
+    const tags = $("#tags");
+    if (!tags) return;
+    tags.classList.remove("hovering");
+    $$(".tag.hl", tags).forEach((t) => t.classList.remove("hl"));
+  }
+  function hlBy(attr, value) {
+    const tags = $("#tags");
+    if (!tags) return;
+    tags.classList.add("hovering");
+    $$(".tag", tags).forEach((t) => t.classList.toggle("hl", t.dataset[attr] === value));
+  }
+  function bindHover() {
+    $$(".coffin").forEach((b) => {
+      const key = b.querySelector(".lb").textContent;
+      const hit = Object.keys(CAUSES).find((k) => (CAUSES[k].label || CAUSES[k].short) === key);
+      if (!hit) return;
+      b.addEventListener("mouseenter", () => hlBy("cause", hit));
+      b.addEventListener("mouseleave", clearHl);
+      b.addEventListener("focus", () => hlBy("cause", hit));
+      b.addEventListener("blur", clearHl);
+    });
+    $$("#ch-epoch > div").forEach((col, i) => {
+      const key = EPOCHS[i] && EPOCHS[i].key;
+      if (!key) return;
+      col.addEventListener("mouseenter", () => hlBy("epoch", key));
+      col.addEventListener("mouseleave", clearHl);
+    });
+  }
+
   /* ---------- Render ---------- */
   function render() {
     buildMarks();
     renderKPIs();
+    renderTimeline();
     renderCauses();
     renderSex();
     renderAges();
     renderStack();
     renderRegister();
+    bindHover();
     renderCompare();
     syncHash();
   }
@@ -428,6 +665,50 @@
     renderRegister();
   }));
   $("#cmp-dim").addEventListener("change", () => { fillCompare(); renderCompare(); });
+
+  /* Zeitraffer-Bedienung */
+  const tl = $("#timeline");
+  tl.addEventListener("pointerdown", (e) => {
+    if (state.playing) stopPlay();
+    tl.setPointerCapture(e.pointerId);
+    setYearFromX(e.clientX);
+  });
+  tl.addEventListener("pointermove", (e) => { if (e.buttons) setYearFromX(e.clientX); });
+  tl.addEventListener("keydown", (e) => {
+    const step = e.shiftKey ? 50 : 10;
+    const cur = state.toYear == null ? Y_MAX : state.toYear;
+    if (e.key === "ArrowLeft") { state.toYear = Math.max(Y_MIN, cur - step); render(); }
+    else if (e.key === "ArrowRight") { const n = Math.min(Y_MAX, cur + step); state.toYear = n >= Y_MAX ? null : n; render(); }
+    else if (e.key === "Home") { state.toYear = Y_MIN; render(); }
+    else if (e.key === "End") { state.toYear = null; render(); }
+    else return;
+    e.preventDefault();
+  });
+  $("#tl-play").addEventListener("click", startPlay);
+  $("#tl-reset").addEventListener("click", () => { stopPlay(); state.toYear = null; render(); });
+  $("#tl-random").addEventListener("click", drawRandom);
+  $("#tl-sound").addEventListener("click", (e) => {
+    state.sound = !state.sound;
+    e.currentTarget.setAttribute("aria-pressed", state.sound ? "true" : "false");
+    e.currentTarget.textContent = state.sound ? "Ton: an" : "Ton: aus";
+    if (state.sound) thud(70, 0.3, 0.18);
+  });
+
+  /* Sektionsbericht */
+  $("#case-close").addEventListener("click", closeCase);
+  $("#case-prev").addEventListener("click", () => stepCase(-1));
+  $("#case-next").addEventListener("click", () => stepCase(1));
+  $("#case-panel").addEventListener("click", (e) => { if (e.target.id === "case-panel") closeCase(); });
+
+  document.addEventListener("keydown", (e) => {
+    const inField = /^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName);
+    if (e.key === "Escape" && current) { closeCase(); return; }
+    if (current && e.key === "ArrowRight") { stepCase(1); e.preventDefault(); return; }
+    if (current && e.key === "ArrowLeft") { stepCase(-1); e.preventDefault(); return; }
+    if (inField) return;
+    if (e.key === "/") { e.preventDefault(); $("#q").focus(); }
+    if (e.key === "r" || e.key === "R") { e.preventDefault(); drawRandom(); }
+  });
   $("#cmp-a").addEventListener("change", renderCompare);
   $("#cmp-b").addEventListener("change", renderCompare);
 
@@ -461,4 +742,9 @@
   readHash();
   fillCompare();
   render();
+
+  (function deepLink() {
+    const id = new URL(location.href).searchParams.get("fall");
+    if (id) openCase(id);
+  })();
 })();

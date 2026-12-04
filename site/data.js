@@ -37,7 +37,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/L%E2%80%99incoronazione_di_Poppea",
 "sourceTitle": "L’incoronazione di Poppea",
 "sourceKind": "Wikipedia",
-"evidence": "Er versammelt seine Schüler um sich und öffnet sich im Bad die Pulsadern.",
+"evidence": "Er versammelt seine Schüler um sich und öffnet sich im Bad die Pulsadern",
 "evidence2": null
 },
 {
@@ -56,8 +56,8 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Atys_(Lully)",
 "sourceTitle": "Atys (Lully)",
 "sourceKind": "Wikipedia",
-"evidence": "Nachdem er wieder zur Vernunft gekommen ist, ersticht Atys sich selbst.",
-"evidence2": "Um zumindest im Tode mit Sangaride vereint zu sein, hat Atys sich selbst erstochen."
+"evidence": "Nachdem er wieder zur Vernunft gekommen ist, ersticht Atys sich selbst",
+"evidence2": "Um zumindest im Tode mit Sangaride vereint zu sein, hat Atys sich selbst erstochen"
 },
 {
 "id": "csv-pers-e",
@@ -113,8 +113,8 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Venus_and_Adonis_(Blow)",
 "sourceTitle": "Venus and Adonis (Blow)",
 "sourceKind": "Wikipedia",
-"evidence": "Der von einem wilden Eber tödlich verwundete Adonis wird hereingetragen.",
-"evidence2": "Adonis stirbt in Venus Armen, und die Masque endet mit einem Trauerchor. == Weblinks == Libretto auf opera.stanford.edu == Einzelnachweise =="
+"evidence": "Der von einem wilden Eber tödlich verwundete Adonis wird hereingetragen",
+"evidence2": "Adonis stirbt in Venus Armen, und die Masque endet mit einem Trauerchor. Libretto auf opera.stanford.edu"
 },
 {
 "id": "csv-david-et-jonathas",
@@ -151,7 +151,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Dido_and_Aeneas",
 "sourceTitle": "Dido and Aeneas",
 "sourceKind": "Wikipedia",
-"evidence": "Als Aeneas gegangen ist, spürt Dido, dass sie nicht mehr weiter leben kann, und begeht Selbstmord.",
+"evidence": "Als Aeneas gegangen ist, spürt Dido, dass sie nicht mehr weiter leben kann, und begeht Selbstmord",
 "evidence2": null
 },
 {
@@ -170,7 +170,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/M%C3%A9d%C3%A9e_(Charpentier)",
 "sourceTitle": "Médée (Charpentier)",
 "sourceKind": "Wikipedia",
-"evidence": "Créuse stirbt in Jasons Armen, und er schwört Rache.",
+"evidence": "Créuse stirbt in Jasons Armen, und er schwört Rache",
 "evidence2": null
 },
 {
@@ -189,8 +189,8 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Giulio_Cesare",
 "sourceTitle": "Giulio Cesare",
 "sourceKind": "Wikipedia",
-"evidence": "In dem Moment erscheint Sesto; es kommt zum Kampf und Tolomeo stirbt durch Sestos Schwert.",
-"evidence2": "Dass der Pharao Tolomeo gegen Ende der Oper von Sesto Pompeo aus Vergeltung für die Ermordung seines Vaters getötet wird, ist nicht historisch überliefert; der reale Tolomeo kam auf dem Schlachtfeld, sozusagen „anonym“, ums Leben."
+"evidence": "In dem Moment erscheint Sesto; es kommt zum Kampf und Tolomeo stirbt durch Sestos Schwert",
+"evidence2": "Dass der Pharao Tolomeo gegen Ende der Oper von Sesto Pompeo aus Vergeltung für die Ermordung seines Vaters getötet wird, ist nicht historisch überliefert; der reale Tolomeo kam auf dem Schlachtfeld, sozusagen „anonym“, ums Leben"
 },
 {
 "id": "csv-tamerlano",
@@ -265,7 +265,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Ariodante",
 "sourceTitle": "Ariodante",
 "sourceKind": "Wikipedia",
-"evidence": "Dalinda bestätigt die Geschichte und auch Polinesso hat vor seinem Tod noch seine Missetaten gestanden.",
+"evidence": "Dalinda bestätigt die Geschichte und auch Polinesso hat vor seinem Tod noch seine Missetaten gestanden",
 "evidence2": null
 },
 {
@@ -303,8 +303,8 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Orfeo_ed_Euridice",
 "sourceTitle": "Orfeo ed Euridice",
 "sourceKind": "Wikipedia",
-"evidence": "Als sie bereits fast ans Tageslicht treten (Duett: „Vieni appaga il tuo consorte“/„Viens, suis un époux“), klagt Eurydike, dass ihr Mann sie nicht ansehe, also nicht mehr liebe und sie lieber in die Unterwelt zurückkehren wolle.",
-"evidence2": "In diesem Moment bricht sie zusammen und stirbt."
+"evidence": "Als sie bereits fast ans Tageslicht treten (Duett: „Vieni appaga il tuo consorte“/„Viens, suis un époux“), klagt Eurydike, dass ihr Mann sie nicht ansehe, also nicht mehr liebe und sie lieber in die Unterwelt zurückkehren wolle",
+"evidence2": "In diesem Moment bricht sie zusammen und stirbt"
 },
 {
 "id": "mitridate",
@@ -322,7 +322,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Mitridate,_re_di_Ponto",
 "sourceTitle": "Mitridate, re di Ponto",
 "sourceKind": "Wikipedia",
-"evidence": "Mitridate hat sich in sein eigenes Schwert gestürzt, um nicht den Römern in die Hände zu fallen.",
+"evidence": "Mitridate hat sich in sein eigenes Schwert gestürzt, um nicht den Römern in die Hände zu fallen",
 "evidence2": null
 },
 {
@@ -379,7 +379,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Don_Giovanni",
 "sourceTitle": "Don Giovanni",
 "sourceKind": "Wikipedia",
-"evidence": "Der Komtur erzwingt ein Duell und wird von Don Giovanni erstochen.",
+"evidence": "Der Komtur erzwingt ein Duell und wird von Don Giovanni erstochen",
 "evidence2": null
 },
 {
@@ -398,7 +398,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Don_Giovanni",
 "sourceTitle": "Don Giovanni",
 "sourceKind": "Wikipedia",
-"evidence": "Flammen umschließen Don Giovanni, der meint, seine Seele zerreiße; unterirdische Chöre rufen, angesichts seiner Sünden sei dies wenig, und Leporello zeigt sich äußerst erschrocken.",
+"evidence": "Flammen umschließen Don Giovanni, der meint, seine Seele zerreiße; unterirdische Chöre rufen, angesichts seiner Sünden sei dies wenig, und Leporello zeigt sich äußerst erschrocken",
 "evidence2": null
 },
 {
@@ -493,7 +493,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Der_Freisch%C3%BCtz",
 "sourceTitle": "Der Freischütz",
 "sourceKind": "Wikipedia",
-"evidence": "Doch das Erscheinen des Eremiten bei Agathe hat die siebte Freikugel umgelenkt: Nicht Agathe, sondern Kaspar wird tödlich getroffen.",
+"evidence": "Doch das Erscheinen des Eremiten bei Agathe hat die siebte Freikugel umgelenkt: Nicht Agathe, sondern Kaspar wird tödlich getroffen",
 "evidence2": null
 },
 {
@@ -626,7 +626,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Anna_Bolena",
 "sourceTitle": "Anna Bolena",
 "sourceKind": "Wikipedia",
-"evidence": "Da kommt Giovanna und empfiehlt ihrer Herrin (offenbar unter dem Einfluss des Königs), sich schuldig zu bekennen, um sich vor der Hinrichtung zu bewahren; einen anderen Ausweg gebe es nicht.",
+"evidence": "Da kommt Giovanna und empfiehlt ihrer Herrin (offenbar unter dem Einfluss des Königs), sich schuldig zu bekennen, um sich vor der Hinrichtung zu bewahren; einen anderen Ausweg gebe es nicht",
 "evidence2": null
 },
 {
@@ -664,8 +664,8 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Norma_(Oper)",
 "sourceTitle": "Norma (Oper)",
 "sourceKind": "Wikipedia",
-"evidence": "Als der verzweifelte Pollione ihr den Dolch entreißen will, ruft sie die Gallier zusammen und lässt einen Scheiterhaufen errichten für eine Priesterin, die das Keuschheitsgebot gebrochen habe.",
-"evidence2": "Sie vertraut ihre Kinder dem Schutz Orovesos an (Deh! non volerli vittime), bittet ihn um Vergebung und geht gefasst ihrem Tod entgegen."
+"evidence": "Als der verzweifelte Pollione ihr den Dolch entreißen will, ruft sie die Gallier zusammen und lässt einen Scheiterhaufen errichten für eine Priesterin, die das Keuschheitsgebot gebrochen habe",
+"evidence2": "Sie vertraut ihre Kinder dem Schutz Orovesos an (Deh! non volerli vittime), bittet ihn um Vergebung und geht gefasst ihrem Tod entgegen"
 },
 {
 "id": "pollione",
@@ -683,7 +683,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Norma_(Oper)",
 "sourceTitle": "Norma (Oper)",
 "sourceKind": "Wikipedia",
-"evidence": "Überwältigt und von neuer Liebe erfasst, folgt ihr Pollione. == Gestaltung == === Orchester === Die Orchesterbesetzung der Oper enthält nach der kritischen Ausgabe von Maurizio Biondi und Riccardo Minasi die folgenden Instrumente: Holzbläser: zwei Flöten (beide auch Piccolo), zwei Oboen, zwei Klarinetten, zwei Fagotte Blechbläser: vier Hörner, zwei Trompeten (1 colle chiavi), drei Posaunen, Cimbasso Pauken, Schlagzeug: große Trommel und Becken, Tamtam Streicher Bühnenmusik: nicht differenziert == Musikalische und szenische Struktur == Sinfonia === Akt I === Im heiligen Hain der Druiden Introduzione: Ite sul colle, o Druidi (Chor, Oroveso) Rezitativ und Cavatina des Pollione: Svanir le voci! – Meco all’altar di Venere – Me protegge, me difende (Pollione, Flavio) Chor: Norma viene Scena und Cavatina der Norma: Sediziose voci – Casta Diva – Fine al rito – Ah, bello a me ritorna (Norma, Oroveso, Chor) Scena und Duett Adalgisa, Pollione: Sgombra è la sacra selva – Eccola – Va’, crudele, al Dio spietato – Vieni in Roma (Adalgisa, Pollione) Wohnung Normas Scena und Duett Norma, Adalgisa: Vanne, e li cela entrambi – Oh, rimembranza – Sola, furtiva, al tempio (Norma, Clotilde, Adalgisa) (Finale I) Scena und Terzett Norma, Adalgisa, Pollione: Ma dí ... l’amato giovane – Tremi tu? e per chi? – Ah! di qual sei tu vittima – Perfido! – Vanne, sì, mi lascia indegno (Norma, Adalgisa, Pollione) === Akt II === Im Hause Normas, Nachts Introduzione und Scena: Dormono entrambi (Norma, Clotilde) Scena und Duett Norma, Adalgisa: Mi chiami, o Norma? – Deh! con te, con te li prendi... – Mira, o Norma, ai tuoi ginocchi – Sì, fino all'ore estreme compagna tua m’avrai (Norma, Adalgisa) Im heiligen Wald der Druiden Chor: Non partì?...",
+"evidence": "Überwältigt und von neuer Liebe erfasst, folgt ihr Pollione. Die Orchesterbesetzung der Oper enthält nach der kritischen Ausgabe von Maurizio Biondi und Riccardo Minasi die folgenden Instrumente: Holzbläser: zwei Flöten (beide auch Piccolo), zwei Oboen, zwei Klarinetten, zwei Fagotte Blechbläser: vier Hörner, zwei Trompeten (1 colle chiavi), drei Posaunen, Cimbasso Pauken, Schlagzeug: große Trommel und Becken, Tamtam Streicher Bühnenmusik: nicht differenziert Sinfonia Im heiligen Hain der Druiden Introduzione: Ite sul colle, o Druidi (Chor, Oroveso) Rezitativ und Cavatina des Pollione: Svanir le voci! – Meco all’altar di Venere – Me protegge, me difende (Pollione, Flavio) Chor: Norma viene Scena und Cavatina der Norma: Sediziose voci – Casta Diva – Fine al rito – Ah, bello a me ritorna (Norma, Oroveso, Chor) Scena und Duett Adalgisa, Pollione: Sgombra è la sacra selva – Eccola – Va’, crudele, al Dio spietato – Vieni in Roma (Adalgisa, Pollione) Wohnung Normas Scena und Duett Norma, Adalgisa: Vanne, e li cela entrambi – Oh, rimembranza – Sola, furtiva, al tempio (Norma, Clotilde, Adalgisa) (Finale I) Scena und Terzett Norma, Adalgisa, Pollione: Ma dí ... l’amato giovane – Tremi tu? e per chi? – Ah! di qual sei tu vittima – Perfido! – Vanne, sì, mi lascia indegno (Norma, Adalgisa, Pollione) Im Hause Normas, Nachts Introduzione und Scena: Dormono entrambi (Norma, Clotilde) Scena und Duett Norma, Adalgisa: Mi chiami, o Norma? – Deh! con te, con te li prendi... – Mira, o Norma, ai tuoi ginocchi – Sì, fino all'ore estreme compagna tua m’avrai (Norma, Adalgisa) Im heiligen Wald der Druiden Chor: Non partì?",
 "evidence2": null
 },
 {
@@ -702,7 +702,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Lucrezia_Borgia_(Oper)",
 "sourceTitle": "Lucrezia Borgia (Oper)",
 "sourceKind": "Wikipedia",
-"evidence": "Zu spät erkennt sie, dass Gennaro entgegen ihrem Wunsch nicht geflohen ist, sondern sich ebenfalls unter den Vergifteten befindet.",
+"evidence": "Zu spät erkennt sie, dass Gennaro entgegen ihrem Wunsch nicht geflohen ist, sondern sich ebenfalls unter den Vergifteten befindet",
 "evidence2": null
 },
 {
@@ -778,8 +778,8 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/La_Juive",
 "sourceTitle": "La Juive",
 "sourceKind": "Wikipedia",
-"evidence": "Ruggiero verliest das Todesurteil für Éléazar und Rachel („Le concile prononce un arrêt rigoureux“).",
-"evidence2": "Die Soldaten schleppen Éléazar und Rachel herbei, und Ruggiero verurteilt beide zum Tod auf dem Scheiterhaufen."
+"evidence": "Ruggiero verliest das Todesurteil für Éléazar und Rachel („Le concile prononce un arrêt rigoureux“)",
+"evidence2": "Die Soldaten schleppen Éléazar und Rachel herbei, und Ruggiero verurteilt beide zum Tod auf dem Scheiterhaufen"
 },
 {
 "id": "arturo",
@@ -797,7 +797,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Lucia_di_Lammermoor",
 "sourceTitle": "Lucia di Lammermoor",
 "sourceKind": "Wikipedia",
-"evidence": "Zweites Bild: Galerie des Schlosses von Ravenswood Die fröhliche Hochzeitsfeier wird durch Raimondo unterbrochen, der berichtet, dass Lucia ihren Bräutigam Arturo erstochen habe und offenbar wahnsinnig geworden sei.",
+"evidence": "Zweites Bild: Galerie des Schlosses von Ravenswood Die fröhliche Hochzeitsfeier wird durch Raimondo unterbrochen, der berichtet, dass Lucia ihren Bräutigam Arturo erstochen habe und offenbar wahnsinnig geworden sei",
 "evidence2": null
 },
 {
@@ -816,7 +816,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Lucia_di_Lammermoor",
 "sourceTitle": "Lucia di Lammermoor",
 "sourceKind": "Wikipedia",
-"evidence": "Die Oper handelt von zwei Liebenden aus den verfeindeten Adelsfamilien Ashton und Ravenswood, die erst im Tode vereint werden.",
+"evidence": "Die Oper handelt von zwei Liebenden aus den verfeindeten Adelsfamilien Ashton und Ravenswood, die erst im Tode vereint werden",
 "evidence2": null
 },
 {
@@ -835,7 +835,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Maria_Stuarda",
 "sourceTitle": "Maria Stuarda",
 "sourceKind": "Wikipedia",
-"evidence": "Talbot und Cecil kommen und überbringen ihr das Todesurteil.",
+"evidence": "Talbot und Cecil kommen und überbringen ihr das Todesurteil",
 "evidence2": null
 },
 {
@@ -854,7 +854,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Les_Huguenots",
 "sourceTitle": "Les Huguenots",
 "sourceKind": "Wikipedia",
-"evidence": "Anders als in den Opern Wagners, wo der Tod der Heldinnen fast immer ein hehrer Opfertod ist, gleichsam eine Apotheose, stellt diese Szene das Sterben von Valentine und Raoul fast beiläufig als „Kollateralschaden“ dar.",
+"evidence": "Anders als in den Opern Wagners, wo der Tod der Heldinnen fast immer ein hehrer Opfertod ist, gleichsam eine Apotheose, stellt diese Szene das Sterben von Valentine und Raoul fast beiläufig als „Kollateralschaden“ dar",
 "evidence2": null
 },
 {
@@ -873,7 +873,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Les_Huguenots",
 "sourceTitle": "Les Huguenots",
 "sourceKind": "Wikipedia",
-"evidence": "Anders als in den Opern Wagners, wo der Tod der Heldinnen fast immer ein hehrer Opfertod ist, gleichsam eine Apotheose, stellt diese Szene das Sterben von Valentine und Raoul fast beiläufig als „Kollateralschaden“ dar.",
+"evidence": "Anders als in den Opern Wagners, wo der Tod der Heldinnen fast immer ein hehrer Opfertod ist, gleichsam eine Apotheose, stellt diese Szene das Sterben von Valentine und Raoul fast beiläufig als „Kollateralschaden“ dar",
 "evidence2": null
 },
 {
@@ -911,7 +911,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Roberto_Devereux",
 "sourceTitle": "Roberto Devereux",
 "sourceKind": "Wikipedia",
-"evidence": "Doch zu spät: Ein Kanonenschuss verkündet Robertos Tod.",
+"evidence": "Doch zu spät: Ein Kanonenschuss verkündet Robertos Tod",
 "evidence2": null
 },
 {
@@ -968,7 +968,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Nabucco",
 "sourceTitle": "Nabucco",
 "sourceKind": "Wikipedia",
-"evidence": "Die besiegte Abigaille vergiftet sich.",
+"evidence": "Die besiegte Abigaille vergiftet sich",
 "evidence2": null
 },
 {
@@ -987,7 +987,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Rienzi",
 "sourceTitle": "Rienzi",
 "sourceKind": "Wikipedia",
-"evidence": "Es kommt zum Volksaufstand gegen Rienzi: Die Plebejer selbst setzen das Kapitol in Brand, wo der Tribun residiert, Rienzi und Irene gehen stolz und von allen verlassen unter.",
+"evidence": "Es kommt zum Volksaufstand gegen Rienzi: Die Plebejer selbst setzen das Kapitol in Brand, wo der Tribun residiert, Rienzi und Irene gehen stolz und von allen verlassen unter",
 "evidence2": null
 },
 {
@@ -1006,7 +1006,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Der_fliegende_Holl%C3%A4nder",
 "sourceTitle": "Der fliegende Holländer",
 "sourceKind": "Wikipedia",
-"evidence": "Doch Senta setzt ihm nach, verkündet nochmals laut, ihm treu […] bis zum Tod zu sein, und stürzt sich von dem Felsen ins Meer.",
+"evidence": "Doch Senta setzt ihm nach, verkündet nochmals laut, ihm treu […] bis zum Tod zu sein, und stürzt sich von dem Felsen ins Meer",
 "evidence2": null
 },
 {
@@ -1044,7 +1044,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/I_Lombardi_alla_prima_crociata",
 "sourceTitle": "I Lombardi alla prima crociata",
 "sourceKind": "Wikipedia",
-"evidence": "Der Einsiedler spendet Oronte das Sakrament der Taufe, bevor dieser stirbt.",
+"evidence": "Der Einsiedler spendet Oronte das Sakrament der Taufe, bevor dieser stirbt",
 "evidence2": null
 },
 {
@@ -1120,8 +1120,8 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Giovanna_d%E2%80%99Arco",
 "sourceTitle": "Giovanna d’Arco",
 "sourceKind": "Wikipedia",
-"evidence": "Man bringt Giovanna auf einer Trage und beklagt ihren Tod.",
-"evidence2": "Die Engländer werden besiegt, doch Giovanna wird tödlich verletzt."
+"evidence": "Man bringt Giovanna auf einer Trage und beklagt ihren Tod",
+"evidence2": "Die Engländer werden besiegt, doch Giovanna wird tödlich verletzt"
 },
 {
 "id": "elisabeth",
@@ -1139,7 +1139,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Tannh%C3%A4user_und_der_S%C3%A4ngerkrieg_auf_Wartburg",
 "sourceTitle": "Tannhäuser und der Sängerkrieg auf Wartburg",
 "sourceKind": "Wikipedia",
-"evidence": "Akt (Tannhäusers Pilgerfahrt) und ließ am Schluss Venus noch einmal auftreten und den Leichenzug der Elisabeth szenisch aufführen.",
+"evidence": "Akt (Tannhäusers Pilgerfahrt) und ließ am Schluss Venus noch einmal auftreten und den Leichenzug der Elisabeth szenisch aufführen",
 "evidence2": null
 },
 {
@@ -1158,7 +1158,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Tannh%C3%A4user_und_der_S%C3%A4ngerkrieg_auf_Wartburg",
 "sourceTitle": "Tannhäuser und der Sängerkrieg auf Wartburg",
 "sourceKind": "Wikipedia",
-"evidence": "Tannhäuser bricht auf Elisabeths Bahre zusammen und stirbt, mit seinen letzten Worten Elisabeth um Hilfe bei Gott bittend.",
+"evidence": "Tannhäuser bricht auf Elisabeths Bahre zusammen und stirbt, mit seinen letzten Worten Elisabeth um Hilfe bei Gott bittend",
 "evidence2": null
 },
 {
@@ -1177,7 +1177,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Attila_(Oper)",
 "sourceTitle": "Attila (Oper)",
 "sourceKind": "Wikipedia",
-"evidence": "Wie die biblische Judith ersticht sie schließlich Attila. === Historischer Hintergrund === Der Hunnenkönig Attila war der erfolgreichste Eroberer zur Zeit der Völkerwanderung. 452 fiel er mit seinem Heer in Italien ein und zerstörte die Stadt Aquileia.",
+"evidence": "Wie die biblische Judith ersticht sie schließlich Attila. Der Hunnenkönig Attila war der erfolgreichste Eroberer zur Zeit der Völkerwanderung. 452 fiel er mit seinem Heer in Italien ein und zerstörte die Stadt Aquileia",
 "evidence2": null
 },
 {
@@ -1215,7 +1215,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Macbeth_(Verdi)",
 "sourceTitle": "Macbeth (Verdi)",
 "sourceKind": "Wikipedia",
-"evidence": "Drittes Bild: Glänzender Saal Bancos Tod durch einen Mörder wird dem König gemeldet, der an demselben Abend ein glänzendes Fest gibt.",
+"evidence": "Drittes Bild: Glänzender Saal Bancos Tod durch einen Mörder wird dem König gemeldet, der an demselben Abend ein glänzendes Fest gibt",
 "evidence2": null
 },
 {
@@ -1234,7 +1234,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Macbeth_(Verdi)",
 "sourceTitle": "Macbeth (Verdi)",
 "sourceKind": "Wikipedia",
-"evidence": "Sie beginnt mit der ersten Prophezeiung der Hexen und endet mit dem Tod Macbeths durch Macduff und der Thronbesteigung Malcolms.",
+"evidence": "Sie beginnt mit der ersten Prophezeiung der Hexen und endet mit dem Tod Macbeths durch Macduff und der Thronbesteigung Malcolms",
 "evidence2": null
 },
 {
@@ -1253,7 +1253,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Il_corsaro",
 "sourceTitle": "Il corsaro",
 "sourceKind": "Wikipedia",
-"evidence": "Medora dankt Gulnara für Corrados Rettung, bevor sie in seinen Armen stirbt.",
+"evidence": "Medora dankt Gulnara für Corrados Rettung, bevor sie in seinen Armen stirbt",
 "evidence2": null
 },
 {
@@ -1272,7 +1272,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Il_corsaro",
 "sourceTitle": "Il corsaro",
 "sourceKind": "Wikipedia",
-"evidence": "Corrado stürzt sich ins Meer.",
+"evidence": "Corrado stürzt sich ins Meer",
 "evidence2": null
 },
 {
@@ -1310,7 +1310,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Le_proph%C3%A8te",
 "sourceTitle": "Le prophète",
 "sourceKind": "Wikipedia",
-"evidence": "Jean stirbt in den Armen seiner Mutter. == Musik == === Orchesterbesetzung === Nach der kritischen Ausgabe von Matthias Brzoska ist in der Oper folgende Orchesterbesetzung vorgesehen: Piccoloflöte, 2 Flöten, 2 Oboen, Englischhorn, 2 Klarinetten, Bassklarinette, 4 Fagotte, 4 Hörner, 2 Pumpventil-Hörner, 4 Trompeten (2. auch Pumpventil-Trompete), 3 Posaunen, Ophikleide, 4 Pauken, Schlagwerk: Große Trommel, Becken, Triangel, Tamtam, Militärtrommel, 4 Harfen, Streicher Bühnenmusik hinter der Szene: Klarinette, 4 Trompeten, 4 Militärtrompeten, Orgel (4-händig); auf der Szene: 2 kleine Kornette in Es, 4 Altkornette in Es, 2 Drehventilhörner oder Pumpventilhörner, 2 Drehventiltrompeten oder Trompeten, 4 Tenorhörner oder Drehventilhörner oder Pumpventilhörner, 2 Barytonhörner oder Posaunen, 4 Basstuben oder Ophikleiden, 2 Kontrabasstuben oder Bombardons, 4 Militärtrommeln, Glöckchen in A, Klangstein, Klapper. === Details === Bei dem Choral „Ad nos, ad salutarem undam“, der besonders im ersten Akt als Charakterisierung der Täufer dient, verwendete Meyerbeer keinen überlieferten Choral, sondern komponierte auf einen eigens erstellten lateinischen Text des Librettisten Scribe eine Melodie „im Stile frühprotestantischer Kirchenlieder“.",
+"evidence": "Jean stirbt in den Armen seiner Mutter. Nach der kritischen Ausgabe von Matthias Brzoska ist in der Oper folgende Orchesterbesetzung vorgesehen: Piccoloflöte, 2 Flöten, 2 Oboen, Englischhorn, 2 Klarinetten, Bassklarinette, 4 Fagotte, 4 Hörner, 2 Pumpventil-Hörner, 4 Trompeten (2. auch Pumpventil-Trompete), 3 Posaunen, Ophikleide, 4 Pauken, Schlagwerk: Große Trommel, Becken, Triangel, Tamtam, Militärtrommel, 4 Harfen, Streicher Bühnenmusik hinter der Szene: Klarinette, 4 Trompeten, 4 Militärtrompeten, Orgel (4-händig); auf der Szene: 2 kleine Kornette in Es, 4 Altkornette in Es, 2 Drehventilhörner oder Pumpventilhörner, 2 Drehventiltrompeten oder Trompeten, 4 Tenorhörner oder Drehventilhörner oder Pumpventilhörner, 2 Barytonhörner oder Posaunen, 4 Basstuben oder Ophikleiden, 2 Kontrabasstuben oder Bombardons, 4 Militärtrommeln, Glöckchen in A, Klangstein, Klapper. Bei dem Choral „Ad nos, ad salutarem undam“, der besonders im ersten Akt als Charakterisierung der Täufer dient, verwendete Meyerbeer keinen überlieferten Choral, sondern komponierte auf einen eigens erstellten lateinischen Text des Librettisten Scribe eine Melodie „im Stile frühprotestantischer Kirchenlieder“",
 "evidence2": null
 },
 {
@@ -1348,7 +1348,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Lohengrin",
 "sourceTitle": "Lohengrin",
 "sourceKind": "Wikipedia",
-"evidence": "Es kommt zu einem Kampf, in dessen Verlauf Telramund vom Fremden erschlagen wird.",
+"evidence": "Es kommt zu einem Kampf, in dessen Verlauf Telramund vom Fremden erschlagen wird",
 "evidence2": null
 },
 {
@@ -1367,7 +1367,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Lohengrin",
 "sourceTitle": "Lohengrin",
 "sourceKind": "Wikipedia",
-"evidence": "Elsa sinkt entseelt in Gottfrieds Armen ebenfalls zu Boden, das Volk (Chor) gibt sein Entsetzen „Weh!“ kund. == Entstehung == Die erste Idee zur Oper kam Wagner 1842 in Paris: Durch eine Abhandlung von C.T.L.",
+"evidence": "Elsa sinkt entseelt in Gottfrieds Armen ebenfalls zu Boden, das Volk (Chor) gibt sein Entsetzen „Weh!“ kund. Die erste Idee zur Oper kam Wagner 1842 in Paris: Durch eine Abhandlung von C.T.L",
 "evidence2": null
 },
 {
@@ -1462,7 +1462,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/La_traviata",
 "sourceTitle": "La traviata",
 "sourceKind": "Wikipedia",
-"evidence": "Eine Oper über eine Kurtisane, die noch dazu an Tuberkulose stirbt, war für die damalige Zeit eine unerhörte Neuerung. == Handlung == === Erster Akt === Salon im Haus Violettas Paris, Mitte des 19.",
+"evidence": "Eine Oper über eine Kurtisane, die noch dazu an Tuberkulose stirbt, war für die damalige Zeit eine unerhörte Neuerung. Salon im Haus Violettas Paris, Mitte des",
 "evidence2": null
 },
 {
@@ -1538,7 +1538,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Un_ballo_in_maschera",
 "sourceTitle": "Un ballo in maschera",
 "sourceKind": "Wikipedia",
-"evidence": "Riccardo vergibt seinem Mörder und stirbt.",
+"evidence": "Riccardo vergibt seinem Mörder und stirbt",
 "evidence2": null
 },
 {
@@ -1557,7 +1557,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/La_forza_del_destino",
 "sourceTitle": "La forza del destino",
 "sourceKind": "Wikipedia",
-"evidence": "Carlo wird tödlich verwundet und bleibt liegen.",
+"evidence": "Carlo wird tödlich verwundet und bleibt liegen",
 "evidence2": null
 },
 {
@@ -1576,7 +1576,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/La_forza_del_destino",
 "sourceTitle": "La forza del destino",
 "sourceKind": "Wikipedia",
-"evidence": "Im vierten Akt ist der tödliche Dolchstoß des Don Carlo gegen seine Schwester Leonora und Carlos Tod hinter die Bühne verlegt.",
+"evidence": "Im vierten Akt ist der tödliche Dolchstoß des Don Carlo gegen seine Schwester Leonora und Carlos Tod hinter die Bühne verlegt",
 "evidence2": null
 },
 {
@@ -1595,7 +1595,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Les_Troyens",
 "sourceTitle": "Les Troyens",
 "sourceKind": "Wikipedia",
-"evidence": "In Trance ersticht sich Didon mit dem eigenen Schwert.",
+"evidence": "In Trance ersticht sich Didon mit dem eigenen Schwert",
 "evidence2": null
 },
 {
@@ -1614,7 +1614,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Les_Troyens",
 "sourceTitle": "Les Troyens",
 "sourceKind": "Wikipedia",
-"evidence": "Zusammen mit den meisten anderen Frauen entschließt sie sich für einen Tod in Freiheit.",
+"evidence": "Zusammen mit den meisten anderen Frauen entschließt sie sich für einen Tod in Freiheit",
 "evidence2": null
 },
 {
@@ -1671,7 +1671,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Tristan_und_Isolde_(Oper)",
 "sourceTitle": "Tristan und Isolde (Oper)",
 "sourceKind": "Wikipedia",
-"evidence": "Als Isolde zu ihm eilt, reißt Tristan sich ekstatisch die Verbände vom Leib und stirbt in ihren Armen.",
+"evidence": "Als Isolde zu ihm eilt, reißt Tristan sich ekstatisch die Verbände vom Leib und stirbt in ihren Armen",
 "evidence2": null
 },
 {
@@ -1690,7 +1690,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Tristan_und_Isolde_(Oper)",
 "sourceTitle": "Tristan und Isolde (Oper)",
 "sourceKind": "Wikipedia",
-"evidence": "Isolde jedoch sinkt mit einer Vision, in der sie sich mit Tristan vollkommen vereint sieht, „wie verklärt“ über dessen Leiche.",
+"evidence": "Isolde jedoch sinkt mit einer Vision, in der sie sich mit Tristan vollkommen vereint sieht, „wie verklärt“ über dessen Leiche",
 "evidence2": null
 },
 {
@@ -1709,7 +1709,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Tristan_und_Isolde_(Oper)",
 "sourceTitle": "Tristan und Isolde (Oper)",
 "sourceKind": "Wikipedia",
-"evidence": "Kurwenal wirft sich den vermeintlich feindlichen Eindringlingen mit seinen Leuten entgegen und erschlägt Melot, wird aber selbst im Kampf tödlich verletzt.",
+"evidence": "Kurwenal wirft sich den vermeintlich feindlichen Eindringlingen mit seinen Leuten entgegen und erschlägt Melot, wird aber selbst im Kampf tödlich verletzt",
 "evidence2": null
 },
 {
@@ -1728,7 +1728,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Tristan_und_Isolde_(Oper)",
 "sourceTitle": "Tristan und Isolde (Oper)",
 "sourceKind": "Wikipedia",
-"evidence": "Kurwenal wirft sich den vermeintlich feindlichen Eindringlingen mit seinen Leuten entgegen und erschlägt Melot, wird aber selbst im Kampf tödlich verletzt.",
+"evidence": "Kurwenal wirft sich den vermeintlich feindlichen Eindringlingen mit seinen Leuten entgegen und erschlägt Melot, wird aber selbst im Kampf tödlich verletzt",
 "evidence2": null
 },
 {
@@ -1747,7 +1747,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Mignon_(Oper)",
 "sourceTitle": "Mignon (Oper)",
 "sourceKind": "Wikipedia",
-"evidence": "In der Urfassung endete die Oper mit dem Tod Mignons.",
+"evidence": "In der Urfassung endete die Oper mit dem Tod Mignons",
 "evidence2": null
 },
 {
@@ -1785,7 +1785,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Rom%C3%A9o_et_Juliette_(Gounod)",
 "sourceTitle": "Roméo et Juliette (Gounod)",
 "sourceKind": "Wikipedia",
-"evidence": "Er vergiftet sich, und während seines Todeskampfes erwacht Juliette.",
+"evidence": "Er vergiftet sich, und während seines Todeskampfes erwacht Juliette",
 "evidence2": null
 },
 {
@@ -1823,7 +1823,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Hamlet_(Thomas)",
 "sourceTitle": "Hamlet (Thomas)",
 "sourceKind": "Wikipedia",
-"evidence": "Seine Verlobte Ophélie begeht Selbstmord, nachdem sie an Hamlets Wahnsinn verzweifelt ist und Hamlet sie nicht mehr heiraten möchte, als er erfährt, dass ihr Vater Polonius ein Komplize des Mörders ist.",
+"evidence": "Seine Verlobte Ophélie begeht Selbstmord, nachdem sie an Hamlets Wahnsinn verzweifelt ist und Hamlet sie nicht mehr heiraten möchte, als er erfährt, dass ihr Vater Polonius ein Komplize des Mörders ist",
 "evidence2": null
 },
 {
@@ -1842,7 +1842,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Hamlet_(Thomas)",
 "sourceTitle": "Hamlet (Thomas)",
 "sourceKind": "Wikipedia",
-"evidence": "Schließlich ersticht Hamlet Claudius.",
+"evidence": "Schließlich ersticht Hamlet Claudius",
 "evidence2": null
 },
 {
@@ -1899,7 +1899,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Die_Walk%C3%BCre",
 "sourceTitle": "Die Walküre",
 "sourceKind": "Wikipedia",
-"evidence": "Siegmund fällt, da Wotans Speer sein Schwert zerschlägt.",
+"evidence": "Siegmund fällt, da Wotans Speer sein Schwert zerschlägt",
 "evidence2": null
 },
 {
@@ -1918,7 +1918,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Die_Walk%C3%BCre",
 "sourceTitle": "Die Walküre",
 "sourceKind": "Wikipedia",
-"evidence": "Grimmig beauftragt Wotan Hunding, Fricka den Verlauf des Kampfes zu schildern, und tötet ihn durch einen „verächtlichen Handwink“.",
+"evidence": "Grimmig beauftragt Wotan Hunding, Fricka den Verlauf des Kampfes zu schildern, und tötet ihn durch einen „verächtlichen Handwink“",
 "evidence2": null
 },
 {
@@ -1937,7 +1937,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Aida_(Oper)",
 "sourceTitle": "Aida (Oper)",
 "sourceKind": "Wikipedia",
-"evidence": "Daraufhin berichtet Amneris, dass Amonasro gefallen sei.",
+"evidence": "Daraufhin berichtet Amneris, dass Amonasro gefallen sei",
 "evidence2": null
 },
 {
@@ -1975,7 +1975,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Carmen",
 "sourceTitle": "Carmen",
 "sourceKind": "Wikipedia",
-"evidence": "Während der Sieg Escamillos in der Arena bejubelt wird, ersticht José Carmen und bricht verzweifelt über ihrer Leiche zusammen.",
+"evidence": "Während der Sieg Escamillos in der Arena bejubelt wird, ersticht José Carmen und bricht verzweifelt über ihrer Leiche zusammen",
 "evidence2": null
 },
 {
@@ -1994,7 +1994,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/G%C3%B6tterd%C3%A4mmerung",
 "sourceTitle": "Götterdämmerung",
 "sourceKind": "Wikipedia",
-"evidence": "Jetzt erscheint Brünnhilde und befiehlt, einen Scheiterhaufen am Rande des Rheins zu errichten, in dessen Flammen Siegfried, sie selbst und Grane verbrannt werden sollen.",
+"evidence": "Jetzt erscheint Brünnhilde und befiehlt, einen Scheiterhaufen am Rande des Rheins zu errichten, in dessen Flammen Siegfried, sie selbst und Grane verbrannt werden sollen",
 "evidence2": null
 },
 {
@@ -2032,7 +2032,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Siegfried_(Oper)",
 "sourceTitle": "Siegfried (Oper)",
 "sourceKind": "Wikipedia",
-"evidence": "Siegfried kämpft mit Fafner und sticht ihm in einem günstigen Augenblick Nothung ins Herz.",
+"evidence": "Siegfried kämpft mit Fafner und sticht ihm in einem günstigen Augenblick Nothung ins Herz",
 "evidence2": null
 },
 {
@@ -2051,7 +2051,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Siegfried_(Oper)",
 "sourceTitle": "Siegfried (Oper)",
 "sourceKind": "Wikipedia",
-"evidence": "Angeekelt von Mimes Falschheit erschlägt Siegfried ihn; im Hintergrund ist Alberichs Hohngelächter zu hören.",
+"evidence": "Angeekelt von Mimes Falschheit erschlägt Siegfried ihn; im Hintergrund ist Alberichs Hohngelächter zu hören",
 "evidence2": null
 },
 {
@@ -2089,7 +2089,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Eugen_Onegin_(Oper)",
 "sourceTitle": "Eugen Onegin (Oper)",
 "sourceKind": "Wikipedia",
-"evidence": "Onegin trifft Lenski tödlich. === Dritter Akt === 1.",
+"evidence": "Onegin trifft Lenski tödlich",
 "evidence2": null
 },
 {
@@ -2146,8 +2146,8 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Hoffmanns_Erz%C3%A4hlungen",
 "sourceTitle": "Hoffmanns Erzählungen",
 "sourceKind": "Wikipedia",
-"evidence": "Schließlich kann Antonia nicht widerstehen und folgt der Aufforderung, was ihren Tod bedeutet.",
-"evidence2": "Dieser sucht nach dem Tod seiner Geliebten Olympia und Antonia Vergessen im Alkohol und widmet Giulietta die letzte Strophe des Liedes von Kleinzack."
+"evidence": "Schließlich kann Antonia nicht widerstehen und folgt der Aufforderung, was ihren Tod bedeutet",
+"evidence2": "Dieser sucht nach dem Tod seiner Geliebten Olympia und Antonia Vergessen im Alkohol und widmet Giulietta die letzte Strophe des Liedes von Kleinzack"
 },
 {
 "id": "pitichinaccio",
@@ -2165,7 +2165,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Hoffmanns_Erz%C3%A4hlungen",
 "sourceTitle": "Hoffmanns Erzählungen",
 "sourceKind": "Wikipedia",
-"evidence": "Aus Wut ersticht Hoffmann Giuliettas missgestalteten Diener Pitichinaccio, den einzigen Mann, den die Kurtisane jemals geliebt hat.",
+"evidence": "Aus Wut ersticht Hoffmann Giuliettas missgestalteten Diener Pitichinaccio, den einzigen Mann, den die Kurtisane jemals geliebt hat",
 "evidence2": null
 },
 {
@@ -2203,7 +2203,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Parsifal",
 "sourceTitle": "Parsifal",
 "sourceKind": "Wikipedia",
-"evidence": "Die Gralsritter haben darüber ihre Kräfte verloren, und Titurel ist gestorben.",
+"evidence": "Die Gralsritter haben darüber ihre Kräfte verloren, und Titurel ist gestorben",
 "evidence2": null
 },
 {
@@ -2260,7 +2260,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Lakm%C3%A9",
 "sourceTitle": "Lakmé",
 "sourceKind": "Wikipedia",
-"evidence": "Nach ihrem Tod preist Nilakantha das Geschick, das seine Tochter ins Paradies eingehen ließ. == Gestaltung == Lakmé ist eine typische romantische Nummernoper mit eingefügtem Ballett.",
+"evidence": "Nach ihrem Tod preist Nilakantha das Geschick, das seine Tochter ins Paradies eingehen ließ. Lakmé ist eine typische romantische Nummernoper mit eingefügtem Ballett",
 "evidence2": null
 },
 {
@@ -2374,7 +2374,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Otello_(Verdi)",
 "sourceTitle": "Otello (Verdi)",
 "sourceKind": "Wikipedia",
-"evidence": "Otello erwürgt sie.",
+"evidence": "Otello erwürgt sie",
 "evidence2": null
 },
 {
@@ -2393,7 +2393,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Otello_(Verdi)",
 "sourceTitle": "Otello (Verdi)",
 "sourceKind": "Wikipedia",
-"evidence": "Otello tritt zu der ermordeten Geliebten, und ehe es die Umstehenden verhindern können, stößt er sich einen Dolch ins Herz.",
+"evidence": "Otello tritt zu der ermordeten Geliebten, und ehe es die Umstehenden verhindern können, stößt er sich einen Dolch ins Herz",
 "evidence2": null
 },
 {
@@ -2450,7 +2450,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Pique_Dame_(Oper)",
 "sourceTitle": "Pique Dame (Oper)",
 "sourceKind": "Wikipedia",
-"evidence": "Daraufhin wirft sich Lisa in die Newa.",
+"evidence": "Daraufhin wirft sich Lisa in die Newa",
 "evidence2": null
 },
 {
@@ -2469,7 +2469,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Pique_Dame_(Oper)",
 "sourceTitle": "Pique Dame (Oper)",
 "sourceKind": "Wikipedia",
-"evidence": "Sie stirbt durch einen Herzschlag.",
+"evidence": "Sie stirbt durch einen Herzschlag",
 "evidence2": null
 },
 {
@@ -2507,7 +2507,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Pagliacci",
 "sourceTitle": "Pagliacci",
 "sourceKind": "Wikipedia",
-"evidence": "Noch während dieser Aufführung stellt Canio seine Frau zur Rede, wobei Realität und Bühnenspiel tragisch ineinander übergehen; am Ende tötet Canio im Affekt sowohl Nedda als auch ihren Geliebten Silvio vor den Augen des entsetzten Publikums. === Prolog === Tonio tritt im Kostüm seiner Komödienfigur Taddeo vor den geschlossenen Vorhang und heißt das Publikum mit einer Rede über die Unterschiede und Gemeinsamkeiten zwischen Schauspiel und Realität willkommen („Si può?“).",
+"evidence": "Noch während dieser Aufführung stellt Canio seine Frau zur Rede, wobei Realität und Bühnenspiel tragisch ineinander übergehen; am Ende tötet Canio im Affekt sowohl Nedda als auch ihren Geliebten Silvio vor den Augen des entsetzten Publikums. Tonio tritt im Kostüm seiner Komödienfigur Taddeo vor den geschlossenen Vorhang und heißt das Publikum mit einer Rede über die Unterschiede und Gemeinsamkeiten zwischen Schauspiel und Realität willkommen („Si può?“)",
 "evidence2": null
 },
 {
@@ -2526,7 +2526,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Pagliacci",
 "sourceTitle": "Pagliacci",
 "sourceKind": "Wikipedia",
-"evidence": "Noch während dieser Aufführung stellt Canio seine Frau zur Rede, wobei Realität und Bühnenspiel tragisch ineinander übergehen; am Ende tötet Canio im Affekt sowohl Nedda als auch ihren Geliebten Silvio vor den Augen des entsetzten Publikums. === Prolog === Tonio tritt im Kostüm seiner Komödienfigur Taddeo vor den geschlossenen Vorhang und heißt das Publikum mit einer Rede über die Unterschiede und Gemeinsamkeiten zwischen Schauspiel und Realität willkommen („Si può?“).",
+"evidence": "Noch während dieser Aufführung stellt Canio seine Frau zur Rede, wobei Realität und Bühnenspiel tragisch ineinander übergehen; am Ende tötet Canio im Affekt sowohl Nedda als auch ihren Geliebten Silvio vor den Augen des entsetzten Publikums. Tonio tritt im Kostüm seiner Komödienfigur Taddeo vor den geschlossenen Vorhang und heißt das Publikum mit einer Rede über die Unterschiede und Gemeinsamkeiten zwischen Schauspiel und Realität willkommen („Si può?“)",
 "evidence2": null
 },
 {
@@ -2545,7 +2545,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Werther_(Massenet)",
 "sourceTitle": "Werther (Massenet)",
 "sourceKind": "Wikipedia",
-"evidence": "Werther stirbt in ihren Armen („Non … Charlotte … je meurs“).",
+"evidence": "Werther stirbt in ihren Armen („Non … Charlotte … je meurs“)",
 "evidence2": null
 },
 {
@@ -2602,7 +2602,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Manon_Lescaut_(Puccini)",
 "sourceTitle": "Manon Lescaut (Puccini)",
 "sourceKind": "Wikipedia",
-"evidence": "Als Des Grieux ohne Wasser zurückkehrt, beteuert Manon – schon vollständig entkräftet – ihre ewige Liebe zu ihm und stirbt in seinen Armen. == Gestaltung == === Orchester === Die Orchesterbesetzung der Oper enthält die folgenden Instrumente: Holzbläser: drei Flöten (3. auch Piccolo), zwei Oboen, Englischhorn, zwei Klarinetten, Bassklarinette, zwei Fagotte Blechbläser: vier Hörner, drei Trompeten, drei Posaunen, Basstuba Pauken, Schlagzeug: große Trommel, Becken, Glockenspiel, Tamtam, Triangel, Trommel Celesta Harfe Streicher Bühnenmusik: Flöte, Kornett, Schellen, Glocke in g, Trommel === Musiknummern === Die Oper ist durchkomponiert.",
+"evidence": "Als Des Grieux ohne Wasser zurückkehrt, beteuert Manon – schon vollständig entkräftet – ihre ewige Liebe zu ihm und stirbt in seinen Armen. Die Orchesterbesetzung der Oper enthält die folgenden Instrumente: Holzbläser: drei Flöten (3. auch Piccolo), zwei Oboen, Englischhorn, zwei Klarinetten, Bassklarinette, zwei Fagotte Blechbläser: vier Hörner, drei Trompeten, drei Posaunen, Basstuba Pauken, Schlagzeug: große Trommel, Becken, Glockenspiel, Tamtam, Triangel, Trommel Celesta Harfe Streicher Bühnenmusik: Flöte, Kornett, Schellen, Glocke in g, Trommel Die Oper ist durchkomponiert",
 "evidence2": null
 },
 {
@@ -2659,7 +2659,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Tha%C3%AFs_(Oper)",
 "sourceTitle": "Thaïs (Oper)",
 "sourceKind": "Wikipedia",
-"evidence": "Bild – Thaïs’ Tod Athanaël findet Thaïs in Albines Kloster im Sterben liegen.",
+"evidence": "Bild – Thaïs’ Tod Athanaël findet Thaïs in Albines Kloster im Sterben liegen",
 "evidence2": null
 },
 {
@@ -2678,7 +2678,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Andrea_Ch%C3%A9nier",
 "sourceTitle": "Andrea Chénier",
 "sourceKind": "Wikipedia",
-"evidence": "Madeleine und Andrea sind im Tode vereint. == Entstehung == Andrea Chénier entstand in den Jahren 1894–1895.",
+"evidence": "Madeleine und Andrea sind im Tode vereint. Andrea Chénier entstand in den Jahren 1894–1895",
 "evidence2": null
 },
 {
@@ -2697,7 +2697,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/La_Boh%C3%A8me",
 "sourceTitle": "La Bohème",
 "sourceKind": "Wikipedia",
-"evidence": "Schließlich kehren die Freunde zurück, und die durch Tuberkulose geschwächte Mimì kann sich noch kurz über den mitgebrachten Muff freuen, ehe es mit ihrem Leben zu Ende geht und sie stirbt.",
+"evidence": "Schließlich kehren die Freunde zurück, und die durch Tuberkulose geschwächte Mimì kann sich noch kurz über den mitgebrachten Muff freuen, ehe es mit ihrem Leben zu Ende geht und sie stirbt",
 "evidence2": null
 },
 {
@@ -2773,8 +2773,8 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Die_Zarenbraut",
 "sourceTitle": "Die Zarenbraut",
 "sourceKind": "Wikipedia",
-"evidence": "Der Zar lässt ihnen durch Grjasnoi mitteilen, dass Marfa vergiftet wurde.",
-"evidence2": "Er gibt zu, Lykow zu Unrecht beschuldigt und Marfa selbst vergiftet zu haben."
+"evidence": "Der Zar lässt ihnen durch Grjasnoi mitteilen, dass Marfa vergiftet wurde",
+"evidence2": "Er gibt zu, Lykow zu Unrecht beschuldigt und Marfa selbst vergiftet zu haben"
 },
 {
 "id": "scarpia",
@@ -2792,7 +2792,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Tosca",
 "sourceTitle": "Tosca",
 "sourceKind": "Wikipedia",
-"evidence": "Während Scarpia diesen Brief schreibt, sieht Tosca ein Messer auf dem Tisch, sie nimmt es an sich, und als Scarpia Tosca an sich ziehen will („Tosca, finalmente mia!“), stößt sie ihm das Messer in die Brust („Questo è il bacio di Tosca“).",
+"evidence": "Während Scarpia diesen Brief schreibt, sieht Tosca ein Messer auf dem Tisch, sie nimmt es an sich, und als Scarpia Tosca an sich ziehen will („Tosca, finalmente mia!“), stößt sie ihm das Messer in die Brust („Questo è il bacio di Tosca“)",
 "evidence2": null
 },
 {
@@ -2811,7 +2811,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Tosca",
 "sourceTitle": "Tosca",
 "sourceKind": "Wikipedia",
-"evidence": "Das Erschießungskommando erscheint und erschießt Cavaradossi.",
+"evidence": "Das Erschießungskommando erscheint und erschießt Cavaradossi",
 "evidence2": null
 },
 {
@@ -2830,7 +2830,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Rusalka_(Oper)",
 "sourceTitle": "Rusalka (Oper)",
 "sourceKind": "Wikipedia",
-"evidence": "Rusalka küsst den Prinzen, der darauf stirbt, und verschwindet im Wald. == Gestaltung == === Instrumentation === Die Orchesterbesetzung der Oper enthält die folgenden Instrumente: Holzbläser: Piccoloflöte, zwei Flöten, zwei Oboen, Englischhorn, zwei Klarinetten, Bassklarinette, zwei Fagotte Blechbläser: vier Hörner, drei Trompeten, drei Posaunen, Tuba Pauken, Schlagzeug: Große Trommel, Becken, Triangel, Tamtam Harfe Streicher Bühnenmusik hinter der Szene: Hörner, Harmonium === Musikalische Konzeption === Im Gegensatz zu den Opern von E.",
+"evidence": "Rusalka küsst den Prinzen, der darauf stirbt, und verschwindet im Wald. Die Orchesterbesetzung der Oper enthält die folgenden Instrumente: Holzbläser: Piccoloflöte, zwei Flöten, zwei Oboen, Englischhorn, zwei Klarinetten, Bassklarinette, zwei Fagotte Blechbläser: vier Hörner, drei Trompeten, drei Posaunen, Tuba Pauken, Schlagzeug: Große Trommel, Becken, Triangel, Tamtam Harfe Streicher Bühnenmusik hinter der Szene: Hörner, Harmonium Im Gegensatz zu den Opern von E",
 "evidence2": null
 },
 {
@@ -2887,7 +2887,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Pell%C3%A9as_et_M%C3%A9lisande_(Oper)",
 "sourceTitle": "Pelléas et Mélisande (Oper)",
 "sourceKind": "Wikipedia",
-"evidence": "Golaud der sich hinter einem Baum versteckt hat, tötet Pelléas, und Mélisande flieht. === Fünfter Akt === Mélisande liegt nach der Geburt einer Tochter und anschließendem Fieber im Sterben.",
+"evidence": "Golaud der sich hinter einem Baum versteckt hat, tötet Pelléas, und Mélisande flieht. Mélisande liegt nach der Geburt einer Tochter und anschließendem Fieber im Sterben",
 "evidence2": null
 },
 {
@@ -2906,7 +2906,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Pell%C3%A9as_et_M%C3%A9lisande_(Oper)",
 "sourceTitle": "Pelléas et Mélisande (Oper)",
 "sourceKind": "Wikipedia",
-"evidence": "Nachdem Mélisande erstmals ihre Tochter gesehen hat, stirbt sie.",
+"evidence": "Nachdem Mélisande erstmals ihre Tochter gesehen hat, stirbt sie",
 "evidence2": null
 },
 {
@@ -2963,7 +2963,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Madama_Butterfly",
 "sourceTitle": "Madama Butterfly",
 "sourceKind": "Wikipedia",
-"evidence": "Das Kind verlässt die Szene und Butterfly tötet sich.",
+"evidence": "Das Kind verlässt die Szene und Butterfly tötet sich",
 "evidence2": null
 },
 {
@@ -2982,7 +2982,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Salome_(Oper)",
 "sourceTitle": "Salome (Oper)",
 "sourceKind": "Wikipedia",
-"evidence": "Im Laufe des 95-minütigen Einakters sterben drei – Narraboth durch Suizid auf offener Bühne, Jochanaan und Salome durch illegitime Todesurteile.",
+"evidence": "Im Laufe des 95-minütigen Einakters sterben drei – Narraboth durch Suizid auf offener Bühne, Jochanaan und Salome durch illegitime Todesurteile",
 "evidence2": null
 },
 {
@@ -3001,7 +3001,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Salome_(Oper)",
 "sourceTitle": "Salome (Oper)",
 "sourceKind": "Wikipedia",
-"evidence": "Im Laufe des 95-minütigen Einakters sterben drei – Narraboth durch Suizid auf offener Bühne, Jochanaan und Salome durch illegitime Todesurteile.",
+"evidence": "Im Laufe des 95-minütigen Einakters sterben drei – Narraboth durch Suizid auf offener Bühne, Jochanaan und Salome durch illegitime Todesurteile",
 "evidence2": null
 },
 {
@@ -3020,7 +3020,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Salome_(Oper)",
 "sourceTitle": "Salome (Oper)",
 "sourceKind": "Wikipedia",
-"evidence": "Als Narraboth Salomes exzessive Schwärmereien mitbekommt und vergeblich versucht, sie zur Vernunft und den Propheten zurück in den Kerker zu bringen, ersticht er sich vor ihren Augen und fällt ihr dabei zu Füßen.",
+"evidence": "Als Narraboth Salomes exzessive Schwärmereien mitbekommt und vergeblich versucht, sie zur Vernunft und den Propheten zurück in den Kerker zu bringen, ersticht er sich vor ihren Augen und fällt ihr dabei zu Füßen",
 "evidence2": null
 },
 {
@@ -3115,7 +3115,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Elektra_(Strauss)",
 "sourceTitle": "Elektra (Strauss)",
 "sourceKind": "Wikipedia",
-"evidence": "Nur Elektra bleibt, begrüßt ihn mit heuchlerischer Freundlichkeit und leuchtet ihm den Weg in den Palast, wo er von Orest erschlagen wird.",
+"evidence": "Nur Elektra bleibt, begrüßt ihn mit heuchlerischer Freundlichkeit und leuchtet ihm den Weg in den Palast, wo er von Orest erschlagen wird",
 "evidence2": null
 },
 {
@@ -3381,7 +3381,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Die_tote_Stadt",
 "sourceTitle": "Die tote Stadt",
 "sourceKind": "Wikipedia",
-"evidence": "Dies macht Paul derart wütend, dass er Marietta erwürgt.",
+"evidence": "Dies macht Paul derart wütend, dass er Marietta erwürgt",
 "evidence2": null
 },
 {
@@ -3419,7 +3419,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Der_Zwerg_(Oper)",
 "sourceTitle": "Der Zwerg (Oper)",
 "sourceKind": "Wikipedia",
-"evidence": "Ghita findet den zusammengebrochenen Zwerg, der sie um die weiße Rose bittet, bevor er stirbt. == Hintergrund == In Oscar Wildes tragischem Märchen spiegelt sich nicht nur Zemlinskys Identitätssuche, sondern auch seine eigene Leidensgeschichte.",
+"evidence": "Ghita findet den zusammengebrochenen Zwerg, der sie um die weiße Rose bittet, bevor er stirbt. In Oscar Wildes tragischem Märchen spiegelt sich nicht nur Zemlinskys Identitätssuche, sondern auch seine eigene Leidensgeschichte",
 "evidence2": null
 },
 {
@@ -3438,7 +3438,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Wozzeck_(Berg)",
 "sourceTitle": "Wozzeck (Berg)",
 "sourceKind": "Wikipedia",
-"evidence": "Szene – Invention über einen Ton (H): Wozzeck und Marie – Waldweg am Teich, Es dunkelt Wozzeck tötet Marie. 3.",
+"evidence": "Szene – Invention über einen Ton (H): Wozzeck und Marie – Waldweg am Teich, Es dunkelt Wozzeck tötet Marie",
 "evidence2": null
 },
 {
@@ -3457,7 +3457,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Wozzeck_(Berg)",
 "sourceTitle": "Wozzeck (Berg)",
 "sourceKind": "Wikipedia",
-"evidence": "Er geht weiter in den Teich hinein und ertrinkt.",
+"evidence": "Er geht weiter in den Teich hinein und ertrinkt",
 "evidence2": null
 },
 {
@@ -3476,7 +3476,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Cardillac",
 "sourceTitle": "Cardillac",
 "sourceKind": "Wikipedia",
-"evidence": "Die wütende Menge erschlägt ihn. == Handlung der Neufassung == === Erster Akt === Erstes Bild: Freier Platz vor Cardillacs Haus Eine Serie seltsamer Morde hat das Volk von Paris in Aufruhr versetzt.",
+"evidence": "Die wütende Menge erschlägt ihn. Erstes Bild: Freier Platz vor Cardillacs Haus Eine Serie seltsamer Morde hat das Volk von Paris in Aufruhr versetzt",
 "evidence2": null
 },
 {
@@ -3647,7 +3647,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Porgy_and_Bess",
 "sourceTitle": "Porgy and Bess",
 "sourceKind": "Wikipedia",
-"evidence": "Ein Streit entsteht, Crown ersticht den Catfish-Row-Bewohner Robbins und flüchtet.",
+"evidence": "Ein Streit entsteht, Crown ersticht den Catfish-Row-Bewohner Robbins und flüchtet",
 "evidence2": null
 },
 {
@@ -3780,7 +3780,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/The_Rape_of_Lucretia",
 "sourceTitle": "The Rape of Lucretia",
 "sourceKind": "Wikipedia",
-"evidence": "Lucretia begeht Selbstmord. == Entstehungsgeschichte == Benjamin Britten legte mit dem Werk The Rape of Lucretia seine erste Kammeroper vor, bei deren Instrumentierung er sich auf dreizehn Musiker beschränkte.",
+"evidence": "Lucretia begeht Selbstmord. Benjamin Britten legte mit dem Werk The Rape of Lucretia seine erste Kammeroper vor, bei deren Instrumentierung er sich auf dreizehn Musiker beschränkte",
 "evidence2": null
 },
 {
@@ -3799,7 +3799,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Billy_Budd_(Oper)",
 "sourceTitle": "Billy Budd (Oper)",
 "sourceKind": "Wikipedia",
-"evidence": "Claggart wiederholt seine Anschuldigung, Billy verfällt in fassungsloses Stottern und holt zum Schlag aus, wobei er Claggart tödlich trifft.",
+"evidence": "Claggart wiederholt seine Anschuldigung, Billy verfällt in fassungsloses Stottern und holt zum Schlag aus, wobei er Claggart tödlich trifft",
 "evidence2": null
 },
 {
@@ -3837,7 +3837,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/The_Turn_of_the_Screw_(Oper)",
 "sourceTitle": "The Turn of the Screw (Oper)",
 "sourceKind": "Wikipedia",
-"evidence": "Als der Junge schließlich Quints Namen herausschreit, bricht er tot zusammen. == Anmerkungen == Weder die Textvorlage noch das Bühnenwerk geben eine Deutung der Handlung, die sowohl als Geistergeschichte als auch als psychologische Studie des Bewusstseinsstroms der Gouvernante aufgefasst werden kann: Es bleibt offen, was sich tatsächlich abspielt, und was nur in der Vorstellungswelt der Erzieherin geschieht.",
+"evidence": "Als der Junge schließlich Quints Namen herausschreit, bricht er tot zusammen. Weder die Textvorlage noch das Bühnenwerk geben eine Deutung der Handlung, die sowohl als Geistergeschichte als auch als psychologische Studie des Bewusstseinsstroms der Gouvernante aufgefasst werden kann: Es bleibt offen, was sich tatsächlich abspielt, und was nur in der Vorstellungswelt der Erzieherin geschieht",
 "evidence2": null
 },
 {
@@ -3894,7 +3894,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Dialogues_des_Carm%C3%A9lites",
 "sourceTitle": "Dialogues des Carmélites",
 "sourceKind": "Wikipedia",
-"evidence": "Das Werk behandelt die Ereignisse im Karmelitinnenkloster von Compiègne bis zur Hinrichtung der 16 Karmelitinnen durch die Guillotine am 17.",
+"evidence": "Das Werk behandelt die Ereignisse im Karmelitinnenkloster von Compiègne bis zur Hinrichtung der 16 Karmelitinnen durch die Guillotine am",
 "evidence2": null
 },
 {
@@ -3932,7 +3932,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/The_Crucible_(Oper)",
 "sourceTitle": "The Crucible (Oper)",
 "sourceKind": "Wikipedia",
-"evidence": "Hale, Samuel und Betty Parris bemühen sich bei Danforth um einen Aufschub der für den Morgen angesetzten Hinrichtungen von Proctor und Rebecca Nurse.",
+"evidence": "Hale, Samuel und Betty Parris bemühen sich bei Danforth um einen Aufschub der für den Morgen angesetzten Hinrichtungen von Proctor und Rebecca Nurse",
 "evidence2": null
 },
 {
@@ -3970,7 +3970,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Die_Bassariden",
 "sourceTitle": "Die Bassariden",
 "sourceKind": "Wikipedia",
-"evidence": "Seine eigene Mutter Agaue tötet ihn im Glauben, es handle sich um einen Löwen, und nimmt seinen Kopf als Trophäe.",
+"evidence": "Seine eigene Mutter Agaue tötet ihn im Glauben, es handle sich um einen Löwen, und nimmt seinen Kopf als Trophäe",
 "evidence2": null
 },
 {
@@ -4065,7 +4065,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Lear_(Oper)",
 "sourceTitle": "Lear (Oper)",
 "sourceKind": "Wikipedia",
-"evidence": "Lear erscheint mit der Leiche Cordelias.",
+"evidence": "Lear erscheint mit der Leiche Cordelias",
 "evidence2": null
 },
 {
@@ -4084,7 +4084,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Lear_(Oper)",
 "sourceTitle": "Lear (Oper)",
 "sourceKind": "Wikipedia",
-"evidence": "Er stirbt verzweifelt. == Orchesterbesetzung == 3 Flöten (auch 3 Piccoli, 3. auch Bassflöte), 1 Altflöte, 2 Oboen, 1 Englischhorn, 2 Klarinetten (2. auch Es-Klarinette), 1 Bassklarinette, 2 Fagotte, 1 Kontrafagott – 6 Hörner, 4 Trompeten, 3 Posaunen, 1 Tuba – Pauken, Schlagzeug (5 Bongos, 5 Tomtoms, 5 Tempelblocks, 3 Schlitztrommeln, 1 Rührtrommel, 1 Kleine Trommel, 1 Große Trommel, Becken, 4 hohe und 3 tiefe Gongs, 4 Tamtams, hängende Bronzeplatten, Metallfolie, Metallblock, Holzfass) – 2 Harfen – Streicher: 24 Violinen, 10 Bratschen, 8 Violoncelli, 6 Kontrabässe == Aufnahmen/Tonträger == 1978: Dietrich Fischer-Dieskau, Karl Helm, Hans Wilbrink, Georg Paskuda, Richard Holm, Hans Günter Nöcker, David Knutson, Werner Götz, Helga Dernesch, Colette Lorand, Júlia Várady, Rolf Boysen, Markus Goritzki, Gerhard Auer; Bayerisches Staatsorchester, Chor der Bayerischen Staatsoper; Gerd Albrecht, Dir.",
+"evidence": "Er stirbt verzweifelt. 3 Flöten (auch 3 Piccoli, 3. auch Bassflöte), 1 Altflöte, 2 Oboen, 1 Englischhorn, 2 Klarinetten (2. auch Es-Klarinette), 1 Bassklarinette, 2 Fagotte, 1 Kontrafagott – 6 Hörner, 4 Trompeten, 3 Posaunen, 1 Tuba – Pauken, Schlagzeug (5 Bongos, 5 Tomtoms, 5 Tempelblocks, 3 Schlitztrommeln, 1 Rührtrommel, 1 Kleine Trommel, 1 Große Trommel, Becken, 4 hohe und 3 tiefe Gongs, 4 Tamtams, hängende Bronzeplatten, Metallfolie, Metallblock, Holzfass) – 2 Harfen – Streicher: 24 Violinen, 10 Bratschen, 8 Violoncelli, 6 Kontrabässe 1978: Dietrich Fischer-Dieskau, Karl Helm, Hans Wilbrink, Georg Paskuda, Richard Holm, Hans Günter Nöcker, David Knutson, Werner Götz, Helga Dernesch, Colette Lorand, Júlia Várady, Rolf Boysen, Markus Goritzki, Gerhard Auer; Bayerisches Staatsorchester, Chor der Bayerischen Staatsoper; Gerd Albrecht, Dir",
 "evidence2": null
 },
 {
@@ -4103,7 +4103,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Lear_(Oper)",
 "sourceTitle": "Lear (Oper)",
 "sourceKind": "Wikipedia",
-"evidence": "Regan wird von Goneril vergiftet.",
+"evidence": "Regan wird von Goneril vergiftet",
 "evidence2": null
 },
 {
@@ -4160,7 +4160,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/The_Death_of_Klinghoffer",
 "sourceTitle": "The Death of Klinghoffer",
 "sourceKind": "Wikipedia",
-"evidence": "Dabei wurde der 69-jährige Leon Klinghoffer ermordet, ein Amerikaner jüdischen Glaubens, der auf den Rollstuhl angewiesen war.",
+"evidence": "Dabei wurde der 69-jährige Leon Klinghoffer ermordet, ein Amerikaner jüdischen Glaubens, der auf den Rollstuhl angewiesen war",
 "evidence2": null
 },
 {
@@ -4179,7 +4179,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Das_M%C3%A4dchen_mit_den_Schwefelh%C3%B6lzern_(Lachenmann)",
 "sourceTitle": "Das Mädchen mit den Schwefelhölzern (Lachenmann)",
 "sourceKind": "Wikipedia",
-"evidence": "Epilog: „Aber in der kalten Morgenstunde“ Märchen: Am nächsten Morgen sitzt das Mädchen erfroren, aber lächelnd, im Winkel.",
+"evidence": "Epilog: „Aber in der kalten Morgenstunde“ Märchen: Am nächsten Morgen sitzt das Mädchen erfroren, aber lächelnd, im Winkel",
 "evidence2": null
 },
 {
@@ -4198,7 +4198,7 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Dead_Man_Walking_(Oper)",
 "sourceTitle": "Dead Man Walking (Oper)",
 "sourceKind": "Wikipedia",
-"evidence": "Joseph wird an eine Bahre gefesselt.",
+"evidence": "Joseph wird an eine Bahre gefesselt",
 "evidence2": null
 },
 {
