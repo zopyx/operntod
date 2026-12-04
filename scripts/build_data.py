@@ -69,7 +69,7 @@ for c in csv_rows:
 
 out.sort(key=lambda c: (c["year"], c["opera"]))
 payload = {
-    "generated": "2026-12-03", "cases": out, "causes": CAUSES,
+    "generated": __import__("datetime").date.today().isoformat(), "cases": out, "causes": CAUSES,
     "epochs": [{"key": k, "label": l, "span": s} for k, l, s, _, _ in EPOCHS],
     "ages": [{"key": k, "label": l} for k, l in AGES],
     "stats": {"cases": len(out), "operas": len({c["opera"] for c in out}),

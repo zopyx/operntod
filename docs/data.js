@@ -1,6 +1,6 @@
 // automatisch erzeugt aus data/manual_resolved.json
 window.OPERNTOD = {
-"generated": "2026-12-03",
+"generated": "2026-12-04",
 "cases": [
 {
 "id": "csv-l-orfeo",
