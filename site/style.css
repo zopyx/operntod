@@ -26,15 +26,16 @@ body{
   margin:0;color:var(--bone);background:var(--soot);
   font-family:var(--serif);font-size:17px;line-height:1.55;
   -webkit-font-smoothing:antialiased;
+  /* Korn als fertig gerasterte Kachel: kein Live-SVG-Filter, keine eigene
+     Compositing-Ebene — beides liess die Seite beim Scrollen flackern. */
   background-image:
+    url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAADiElEQVR42iXRzSukcQDA8e8zZvKbeXr6NWnkbUZ5q2FSc7BFGcrbyjZPcUEUReslJWoPpOTt4MCFSGocXKzDuEi23XaFG6HVbGKoSUZb7Hp/q5k97L/w+cSEw2HZ398vuru7xfX1tcjNzRVbW1vi4uJCKIoidnZ2hNPpFG9vb8JisYhIJCJ+/PghhoaGRDAYFEpsbKxMTEwkEolwf3+PruskJSUxNTXF6ekpX758oaCggOHhYeLi4khNTaW9vZ2YmBicTicx4XBYmM1m+vr6WF9fp7CwkPT0dOx2O6FQiJ6eHpaXl7m/v+fTp0+MjY3x8vJCX18fnz9/RhFCyOfnZ7q6uohEIvj9fgKBAPv7+6iqiqqq6LpOcXExmZmZpKWlMTg4SG9vL6qqYohGoxwcHLC3t8fR0REtLS2UlJRQVlZGTU0NCQkJHB4e8vDwQCAQID8/n7y8PBYXF3G5XBi/fftGR0cHk5OTaJrG9PQ0u7u7jI+PY7VaSUlJobm5GZPJRHt7O16vl1AoRF5eHjMzMxgdDgeVlZUUFBSwuLhITk4O29vbNDU1oSgKGRkZRKNR7HY7Ho+H1dVVDAYD2dnZ1NXVYbTZbGxsbLCxscHs7Cw3NzcIIdB1HVVVCYVChMNhXl9f+f79O263G7fbjd/v59evXxg8Hg+3t7d4vV4yMzNxuVw4nU6klNTW1jI3N0dZWRkPDw80NjZSWVnJhw8fcDgcaJqGsb6+nmAwiNvtZmxsjOTkZKSU6LqOpmmMjIzg8/l4eXmhpKSEd+/e4XK58Hq9WCwWWF9fl+Xl5fLi4kIuLS3JiooKabVapdlslnd3d3JtbU36fD5ptVqlxWKRWVlZ8vHxUaalpUmfzycNv3//JhqNUlRUxMDAAAsLCywvL6NpGrqu8/T0hM1mIykpicvLSxRF4ezsjKurq//QsbGx8uvXr0SjUUpLS3E4HJhMJkwmE5qm8f79e6qrqzk8PMRut5ORkcHT0xOqquLxeDAKITg+PmZiYoK/f/9is9no6Ohga2uLzc1NXl9fGR8fZ3h4mLW1NVZWVvD7/TgcDlwuF4aFhQVKS0v5+fMno6OjzM/PU19fT0VFBR8/fuT8/Jzz83Pa2toQQhAIBP7/G438+fOHmKurK9HZ2cnq6ioDAwNsbm4SHx/P/v4+JycnNDQ0UFVVRTAYZHt7m9bWVsxmM62trSiKwj8S72L8nDEDAQAAAABJRU5ErkJggg=="),
     radial-gradient(1200px 600px at 50% -200px,#1a1310 0%,transparent 70%),
     repeating-linear-gradient(0deg,#0a0807 0 2px,#070605 2px 4px);
+  background-size:16px 16px,auto,auto;
+  background-repeat:repeat,no-repeat,repeat;
 }
 .wrap{max-width:1160px;margin:0 auto;padding:0 24px}
-.grain{
-  position:fixed;inset:0;pointer-events:none;z-index:9999;opacity:.05;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='.6'/%3E%3C/svg%3E");
-}
 a{color:var(--brass);text-decoration:none;border-bottom:1px solid #b9914840}
 a:hover{color:var(--blood2);border-color:var(--blood2)}
 .skip{position:absolute;left:-999px;top:0;background:var(--blood);color:#fff;padding:10px 16px;z-index:10000}
@@ -65,6 +66,8 @@ h1::first-letter{color:var(--blood2)}
 }
 .standfirst strong{color:var(--bone);font-weight:600;font-variant-numeric:tabular-nums}
 .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-bottom:-1px}
+/* Platz reservieren, damit der erste Frame nicht springt, wenn JS die Zahlen setzt */
+.kpis{min-height:92px}
 .kpi{background:var(--soot2);padding:16px 18px 18px}
 .kpi b{display:block;font-family:var(--mono);font-weight:700;font-size:clamp(22px,3.4vw,34px);color:var(--bone);line-height:1}
 .kpi span{display:block;margin-top:6px;font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--bone3)}
@@ -336,3 +339,7 @@ footer .links a:hover{color:var(--blood2)}
   .panel{padding:0}
   .panel-card{max-height:100vh;height:100%;border:0;padding:26px 20px 18px}
 }
+
+/* Reserviertes Gerüst gegen Sprünge beim Aufbau des Registers */
+.tags{min-height:58vh}
+@media (max-width:720px){.kpis{min-height:150px}}
