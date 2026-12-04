@@ -215,3 +215,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
 @media(prefers-reduced-motion:reduce){
   *{transition:none!important;scroll-behavior:auto!important}
 }
+
+.vorg{display:inline-block;margin-left:6px;padding:1px 6px;border-radius:9px;font-size:10.5px;
+  letter-spacing:.02em;color:#c9b48a;border:1px solid #c9b48a55;background:#c9b48a12;white-space:nowrap}

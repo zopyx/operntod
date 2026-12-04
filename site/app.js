@@ -219,6 +219,11 @@
     const total = base.length;
     const rows = AGES.map((a) => ({ ...a, n: base.filter((c) => c.age === a.key).length }));
     const max = Math.max(1, ...rows.map((r) => r.n));
+    const known = total - (rows.find((r) => r.key === "?") || { n: 0 }).n;
+    const note = $("#age-note");
+    if (note) note.textContent = total
+      ? `Bei ${known} von ${total} Fällen lässt sich das Alter bestimmen (${Math.round(known / total * 100)} %) – der Rest bleibt bewusst offen.`
+      : "";
     const box = $("#age-bars"); box.innerHTML = "";
     rows.forEach((r) => {
       const row = el("div", "hbar");
@@ -331,11 +336,14 @@
     if (c.evidence2) {
       body.appendChild(el("blockquote", null, "„" + c.evidence2 + "“"));
     }
-    const a = el("a", null, "→ " + c.sourceTitle + " (Wikipedia)");
+    const a = el("a", null, "→ " + c.sourceTitle + " (" + (c.sourceKind || "Wikipedia") + ")");
     a.href = c.source;
     a.target = "_blank";
     a.rel = "noopener noreferrer";
     body.appendChild(a);
+    if (c.vorgeschichte) {
+      body.appendChild(el("div", "dupe", "Tod liegt vor der Handlung: Figur stirbt in der Vorgeschichte, nicht auf der Bühne."));
+    }
     if (c.certainty !== "belegt") {
       const p = el("div", "dupe", "Als strittig markiert: Deutung in der Quelle nicht eindeutig.");
       body.appendChild(p);
@@ -366,6 +374,7 @@
       td2.appendChild(op);
       const td3 = el("td", "num", String(c.year));
       const td4 = el("td"); td4.appendChild(badge(c));
+      if (c.vorgeschichte) td4.appendChild(el("span", "vorg", "vor der Handlung"));
       const td5 = el("td", "num", c.sex === "w" ? "w" : c.sex === "m" ? "m" : "–");
       const td6 = el("td", "num", c.age === "?" ? "–" : c.age);
       const td7 = el("td"); td7.appendChild(evidenceBlock(c));
@@ -395,7 +404,7 @@
     $("#empty").hidden = f.length > 0;
     $("#table-sub").textContent =
       nf.format(f.length) + " Fälle · " + nf.format(new Set(f.map((c) => c.opera)).size) +
-      " Opern · jede Zeile mit wörtlichem Quellenbeleg";
+      " Opern · jede Zeile mit Quellenbeleg";
     $("#src-count").textContent = nf.format(new Set(filtered().map((c) => c.source)).size);
   }
 

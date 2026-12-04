@@ -46,9 +46,25 @@ for cid, ev in man.items():
         "epoch": epoch_of(y), "figure": c["figure"], "sex": c["sex"],
         "cause": c["cause"] if c["cause"] in CAUSES else "unklar",
         "detail": c["detail"], "age": c["age"] if dict(AGES).get(c["age"]) else "?",
-        "certainty": c.get("certainty", "belegt"),
+        "certainty": c.get("certainty", "belegt"), "vorgeschichte": False,
         "source": ev["src"]["url"], "sourceTitle": ev["src"]["title"],
+        "sourceKind": "Wikipedia",
         "evidence": sents[0], "evidence2": sents[1] if len(sents) > 1 else None,
+    })
+
+# Zweite Schicht: kuratierte CSV (Operntode-200), eine Hauptfigur je Werk
+csv_rows = json.load(open(os.path.join(ROOT, "data", "cases_csv.json"), encoding="utf-8"))
+for c in csv_rows:
+    y = int(c["premiere"])
+    out.append({
+        "id": c["id"], "opera": c["opera"], "composer": c["composer"], "year": y,
+        "epoch": epoch_of(y), "figure": c["figure"], "sex": c["sex"],
+        "cause": c["cause"] if c["cause"] in CAUSES else "unklar",
+        "detail": c["detail"], "age": "?", "certainty": c["certainty"],
+        "vorgeschichte": c.get("vorgeschichte", False),
+        "source": c["source"], "sourceTitle": c["sourceTitle"],
+        "sourceKind": "Opernhaus / Fachquelle",
+        "evidence": c["evidence"], "evidence2": None,
     })
 
 out.sort(key=lambda c: (c["year"], c["opera"]))
@@ -59,7 +75,10 @@ payload = {
     "stats": {"cases": len(out), "operas": len({c["opera"] for c in out}),
               "composers": len({c["composer"] for c in out}),
               "first": min(c["year"] for c in out), "last": max(c["year"] for c in out),
-              "screened": len(raw), "dropped": len(raw) - len(out),
+              "screened": len(raw) + len(csv_rows),
+              "dropped": (len(raw) - sum(1 for cid in man if cid in raw and man[cid]["sentences"])),
+              "vorgeschichte": sum(1 for c in out if c["vorgeschichte"]),
+              "csvCases": len(csv_rows),
               "ageUnknown": sum(1 for c in out if c["age"] == "?"),
               "certainty_flagged": sum(1 for c in out if c["certainty"] != "belegt"),
               "epochCounts": dict(Counter(c["epoch"] for c in out))},
@@ -83,4 +102,4 @@ print("Epochen:", dict(Counter(c["epoch"] for c in out)))
 print("Geschlecht:", dict(Counter(c["sex"] for c in out)))
 print("Alter:", dict(Counter(c["age"] for c in out)))
 print("Strittig:", sum(1 for c in out if c["certainty"] != "belegt"))
-print("Ohne Beleg (verworfen):", len(raw) - len(out))
+print("Verworfen (nur Wikipedia-Schicht):", payload["stats"]["dropped"], "| CSV-Schicht:", payload["stats"]["csvCases"])
