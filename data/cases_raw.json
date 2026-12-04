@@ -2443,5 +2443,53 @@
   "detail": "Stirbt im Traum",
   "age": "?",
   "certainty": "strittig"
+ },
+ {
+  "id": "regan",
+  "opera": "Lear",
+  "composer": "Aribert Reimann",
+  "premiere": 1978,
+  "article": "Lear (Oper)",
+  "figure": "Regan",
+  "aliases": [
+   "Regan"
+  ],
+  "sex": "w",
+  "cause": "mord",
+  "detail": "Von Goneril vergiftet",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "corrado",
+  "opera": "Il corsaro",
+  "composer": "Giuseppe Verdi",
+  "premiere": 1848,
+  "article": "Il corsaro",
+  "figure": "Corrado",
+  "aliases": [
+   "Corrado"
+  ],
+  "sex": "m",
+  "cause": "suizid",
+  "detail": "Stürzt sich ins Meer",
+  "age": "?",
+  "certainty": "belegt"
+ },
+ {
+  "id": "pitichinaccio",
+  "opera": "Les Contes d’Hoffmann",
+  "composer": "Jacques Offenbach",
+  "premiere": 1881,
+  "article": "Les Contes d’Hoffmann",
+  "figure": "Pitichinaccio",
+  "aliases": [
+   "Pitichinaccio"
+  ],
+  "sex": "m",
+  "cause": "mord",
+  "detail": "Von Hoffmann erstochen",
+  "age": "?",
+  "certainty": "belegt"
  }
 ]

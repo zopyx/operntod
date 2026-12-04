@@ -1007,5 +1007,45 @@
    "url": "https://de.wikipedia.org/wiki/Die_tote_Stadt",
    "lang": "de"
   }
+ },
+ "cavaradossi": {
+  "sentences": [
+   "Das Erschießungskommando erscheint und erschießt Cavaradossi."
+  ],
+  "src": {
+   "title": "Tosca",
+   "url": "https://de.wikipedia.org/wiki/Tosca",
+   "lang": "de"
+  }
+ },
+ "regan": {
+  "sentences": [
+   "Regan wird von Goneril vergiftet."
+  ],
+  "src": {
+   "title": "Lear (Oper)",
+   "url": "https://de.wikipedia.org/wiki/Lear_(Oper)",
+   "lang": "de"
+  }
+ },
+ "corrado": {
+  "sentences": [
+   "Corrado stürzt sich ins Meer."
+  ],
+  "src": {
+   "title": "Il corsaro",
+   "url": "https://de.wikipedia.org/wiki/Il_corsaro",
+   "lang": "de"
+  }
+ },
+ "pitichinaccio": {
+  "sentences": [
+   "Aus Wut ersticht Hoffmann Giuliettas missgestalteten Diener Pitichinaccio, den einzigen Mann, den die Kurtisane jemals geliebt hat."
+  ],
+  "src": {
+   "title": "Hoffmanns Erzählungen",
+   "url": "https://de.wikipedia.org/wiki/Hoffmanns_Erz%C3%A4hlungen",
+   "lang": "de"
+  }
  }
 }

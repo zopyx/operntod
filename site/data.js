@@ -581,6 +581,23 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
+"id": "corrado",
+"opera": "Il corsaro",
+"composer": "Giuseppe Verdi",
+"year": 1848,
+"epoch": "romantik",
+"figure": "Corrado",
+"sex": "m",
+"cause": "suizid",
+"detail": "Stürzt sich ins Meer",
+"age": "?",
+"certainty": "belegt",
+"source": "https://de.wikipedia.org/wiki/Il_corsaro",
+"sourceTitle": "Il corsaro",
+"evidence": "Corrado stürzt sich ins Meer.",
+"evidence2": null
+},
+{
 "id": "jean",
 "opera": "Le prophète",
 "composer": "Giacomo Meyerbeer",
@@ -1023,6 +1040,23 @@ window.OPERNTOD = {
 "evidence2": "Dieser sucht nach dem Tod seiner Geliebten Olympia und Antonia Vergessen im Alkohol und widmet Giulietta die letzte Strophe des Liedes von Kleinzack."
 },
 {
+"id": "pitichinaccio",
+"opera": "Les Contes d’Hoffmann",
+"composer": "Jacques Offenbach",
+"year": 1881,
+"epoch": "romantik",
+"figure": "Pitichinaccio",
+"sex": "m",
+"cause": "mord",
+"detail": "Von Hoffmann erstochen",
+"age": "?",
+"certainty": "belegt",
+"source": "https://de.wikipedia.org/wiki/Hoffmanns_Erz%C3%A4hlungen",
+"sourceTitle": "Hoffmanns Erzählungen",
+"evidence": "Aus Wut ersticht Hoffmann Giuliettas missgestalteten Diener Pitichinaccio, den einzigen Mann, den die Kurtisane jemals geliebt hat.",
+"evidence2": null
+},
+{
 "id": "titurel",
 "opera": "Parsifal",
 "composer": "Richard Wagner",
@@ -1275,6 +1309,23 @@ window.OPERNTOD = {
 "source": "https://de.wikipedia.org/wiki/Tosca",
 "sourceTitle": "Tosca",
 "evidence": "Während Scarpia diesen Brief schreibt, sieht Tosca ein Messer auf dem Tisch, sie nimmt es an sich, und als Scarpia Tosca an sich ziehen will („Tosca, finalmente mia!“), stößt sie ihm das Messer in die Brust („Questo è il bacio di Tosca“).",
+"evidence2": null
+},
+{
+"id": "cavaradossi",
+"opera": "Tosca",
+"composer": "Giacomo Puccini",
+"year": 1900,
+"epoch": "moderne",
+"figure": "Cavaradossi",
+"sex": "m",
+"cause": "hinrichtung",
+"detail": "Wird standrechtlich erschossen",
+"age": "?",
+"certainty": "belegt",
+"source": "https://de.wikipedia.org/wiki/Tosca",
+"sourceTitle": "Tosca",
+"evidence": "Das Erschießungskommando erscheint und erschießt Cavaradossi.",
 "evidence2": null
 },
 {
@@ -1652,6 +1703,23 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
+"id": "regan",
+"opera": "Lear",
+"composer": "Aribert Reimann",
+"year": 1978,
+"epoch": "gegenwart",
+"figure": "Regan",
+"sex": "w",
+"cause": "mord",
+"detail": "Von Goneril vergiftet",
+"age": "?",
+"certainty": "belegt",
+"source": "https://de.wikipedia.org/wiki/Lear_(Oper)",
+"sourceTitle": "Lear (Oper)",
+"evidence": "Regan wird von Goneril vergiftet.",
+"evidence2": null
+},
+{
 "id": "klinghoffer",
 "opera": "The Death of Klinghoffer",
 "composer": "John Adams",
@@ -1786,21 +1854,21 @@ window.OPERNTOD = {
 }
 ],
 "stats": {
-"cases": 100,
+"cases": 104,
 "operas": 77,
 "composers": 43,
 "first": 1643,
 "last": 2000,
-"screened": 151,
-"dropped": 51,
-"ageUnknown": 91,
+"screened": 154,
+"dropped": 50,
+"ageUnknown": 95,
 "certainty_flagged": 4,
 "epochCounts": {
 "barock": 7,
 "klassik": 4,
-"romantik": 63,
-"moderne": 16,
-"gegenwart": 10
+"romantik": 65,
+"moderne": 17,
+"gegenwart": 11
 }
 }
 };
