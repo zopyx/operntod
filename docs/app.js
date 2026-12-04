@@ -319,10 +319,28 @@
     return card;
   }
 
+  /* Karten werden einmal gebaut und danach nur aus- und eingeblendet.
+     Das frühere Leeren und Neubauen aller 234 Karten liess das Register bei
+     jedem Filterklick sichtbar flackern und warf die Scrollposition weg. */
+  const cardCache = new Map();
+  let cardsBuilt = false;
+
   function renderRegister() {
     const f = sorted(filtered());
-    const box = $("#tags"); box.innerHTML = "";
-    f.forEach((c) => box.appendChild(tag(c)));
+    const box = $("#tags");
+    if (!cardsBuilt) {
+      const frag = document.createDocumentFragment();
+      CASES.forEach((c) => {
+        const n = tag(c);
+        cardCache.set(c.id, n);
+        frag.appendChild(n);
+      });
+      box.appendChild(frag);
+      cardsBuilt = true;
+    }
+    const vis = new Set(f.map((c) => c.id));
+    f.forEach((c) => box.appendChild(cardCache.get(c.id)));
+    cardCache.forEach((n, id) => n.classList.toggle("hide", !vis.has(id)));
     $("#empty").hidden = f.length > 0;
     $("#reg-sub").textContent = nf.format(f.length) + " Fälle · " +
       nf.format(new Set(f.map((c) => c.opera)).size) + " Opern · " +

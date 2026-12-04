@@ -342,4 +342,6 @@ footer .links a:hover{color:var(--blood2)}
 
 /* Reserviertes Gerüst gegen Sprünge beim Aufbau des Registers */
 .tags{min-height:58vh}
+/* Ausgefilterte Karten bleiben im DOM, damit beim Filtern nichts neu gebaut wird */
+.tag.hide{display:none}
 @media (max-width:720px){.kpis{min-height:150px}}
