@@ -3480,33 +3480,9 @@
   "reason": "UA-Jahr fehlt/unglaubwuerdig"
  },
  {
-  "id": "giove-in-argo",
-  "opera": "Giove in Argo",
-  "figure": "Inachos",
-  "reason": "kein Artikeltext"
- },
- {
-  "id": "lalidoro",
-  "opera": "L’Alidoro",
-  "figure": "Lamberto",
-  "reason": "kein Artikeltext"
- },
- {
   "id": "wald",
   "opera": "Der Wald (Oper)",
   "figure": "Heinrich",
-  "reason": "kein Artikeltext"
- },
- {
-  "id": "trouble-in-tahiti",
-  "opera": "Trouble in Tahiti",
-  "figure": "Dinah",
-  "reason": "kein Artikeltext"
- },
- {
-  "id": "kronprinz-friedrich",
-  "opera": "Kronprinz Friedrich (Oper)",
-  "figure": "Leutnant von Katte",
-  "reason": "kein Artikeltext"
+  "reason": "kein Todes-Stichwort im Zitat"
  }
 ]

@@ -1,7 +1,7 @@
 # Operntod – interaktiver Explorer
 
 Wer stirbt in der Oper, woran – und wie verschiebt sich das über die Epochen?
-Dieser Explorer zählt namentliche Todesfälle aus 1.030 Opern, filtert und vergleicht
+Dieser Explorer zählt namentliche Todesfälle aus 1.034 Opern, filtert und vergleicht
 sie nach Epoche, Todesart, Geschlecht und Altersgruppe und belegt **jeden Fall
 mit einem Quellensatz**.
 
@@ -9,16 +9,16 @@ mit einem Quellensatz**.
 
 ## Was drin ist
 
-1.217 Todesfälle aus 1.030 Opern von 584 Komponisten (Uraufführungen 1607–2023).
+1.221 Todesfälle aus 1.034 Opern von 586 Komponisten (Uraufführungen 1607–2023).
 
 | Todesart | Fälle |
 |---|---|
-| Mord / Tötung | 564 |
+| Mord / Tötung | 565 |
 | Suizid | 213 |
-| Unklar / strittig | 154 |
+| Unklar / strittig | 155 |
 | Natürlicher Tod | 113 |
-| Hinrichtung | 75 |
-| Unfall / Katastrophe | 60 |
+| Hinrichtung | 76 |
+| Unfall / Katastrophe | 61 |
 | Übernatürlich | 38 |
 
 Der Datensatz hat **drei Schichten**:
@@ -32,20 +32,20 @@ Der Datensatz hat **drei Schichten**:
    verwendeten 46 Todesarten wurden in `scripts/import_csv.py` auf dieselben
    sieben Klassen abgebildet; die Zuordnung ist dokumentiert und im Feld
    `rawCause` nachvollziehbar.
-3. **983 Fälle aus 876 weiteren Werken** stammen aus einem Volltext-Durchgang
+3. **987 Fälle aus 880 weiteren Werken** stammen aus einem Volltext-Durchgang
    über die deutsch- und englischsprachige Wikipedia. 2.633 deutsche und 5.655
    englische Opernartikel wurden nach Todesstellen durchsucht, die Fundstellen
    von Subagenten klassifiziert und jedes Zitat maschinell gegen den Artikeltext
-   geprüft. 464 Fälle belegen deutschsprachige Artikel, 519 englischsprachige.
+   geprüft. 466 Fälle belegen deutschsprachige Artikel, 521 englischsprachige.
 
 Von den 154 geprüften Wikipedia-Kandidaten der ersten Schicht wurden 50
 verworfen, weil die Quelle den Tod der Figur nicht belegt. In der dritten
-Schicht wurden 585 der 1.568 eingereichten Fälle verworfen (darunter 311
+Schicht wurden 581 der 1.568 eingereichten Fälle verworfen (darunter 311
 Nicht-Opern, 106 Artikel ohne Operngenre, 58 Dubletten, 53 Zitate ohne
 Todes-Stichwort). Diese Verwerfungen sind Teil der Methode, nicht ein
 Schönheitsfehler: lieber weniger Fälle als erfundene Belege.
 
-167 Fälle sind als **vor der Handlung** markiert (Figur stirbt in der
+170 Fälle sind als **vor der Handlung** markiert (Figur stirbt in der
 Vorgeschichte, etwa Gianni Schicchis Buoso Donati oder Orfeos Euridice). Sie
 sind in Tabelle und Filter sichtbar gekennzeichnet, weil sie für Fragen nach
 Todesarten auf offener Bühne nicht dasselbe Gewicht haben.
@@ -60,13 +60,13 @@ Todesarten auf offener Bühne nicht dasselbe Gewicht haben.
   Artikeltexts geprüft; Abweichungen fallen raus.
 - **Altersgruppen** werden nur gesetzt, wenn der Text sie hergibt (z. B.
   „fünfzehn Jahre“ bei Cio-Cio-San, die „alte Gräfin“ in *Pique Dame*).
-  Bei 1.198 von 1.217 Fällen ist das Alter nicht bestimmbar – das steht so in
+  Bei 1.202 von 1.221 Fällen ist das Alter nicht bestimmbar – das steht so in
   der Auswertung, statt eine Zahl zu schätzen.
-- **20 Fälle ohne Geschlechtszuordnung** (Gruppenereignisse wie das Massaker
+- **16 Fälle ohne Geschlechtszuordnung** (Gruppenereignisse wie das Massaker
   der Sizilianischen Vesper oder ein Säugling) werden als „ohne Zuordnung“
   geführt und nicht in die Geschlechteranteile eingerechnet.
 - **Der Korpus ist kuratiert, keine Zufallsstichprobe.** Die Epochen sind
-  ungleich besetzt (Romantik 388, Gegenwart 400, Barock 128, Klassik 70)
+  ungleich besetzt (Romantik 388, Gegenwart 402, Barock 130, Klassik 70)
   – ein Artefakt der Quellenlage. Epochenvergleiche zeigen Tendenzen innerhalb
   dieses Korpus.
 - **Ein Fall je Werk, höchstens zwei.** Die Volltext-Recherche erfasst pro Oper
@@ -106,7 +106,7 @@ Verwurfsliste (`data/research/rejects.json`).
 
 ## Was weiter fehlt
 
-Die Wikipedia-Schicht ist mit 876 neuen Werken ausgeschöpft. Für die volle
+Die Wikipedia-Schicht ist mit 880 neuen Werken ausgeschöpft. Für die volle
 Tausend fehlen rund 120 Opern, für die es in de/en Wikipedia keinen Artikel mit
 belegbarer Todesstelle gibt. Der nächste Schritt ist ein anderer Textkorpus:
 Libretti (IMSLP, Wikisource) oder Opernführer-Synopsen. Die Prüfregel bleibt

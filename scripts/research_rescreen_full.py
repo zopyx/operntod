@@ -56,6 +56,10 @@ def main():
                         "premiere": m["premiere"], "source": d.get("url", m["source"]),
                         "sourceLang": lang,
                         "text": (intro_of(txt, 320) + "\n\n" + ex).strip()})
+            pd = os.path.join(CACHE, "plain_extra")
+            os.makedirs(pd, exist_ok=True)
+            json.dump({"id": slug, "text": txt},
+                      open(os.path.join(pd, slug + ".json"), "w", encoding="utf-8"), ensure_ascii=False)
     out.sort(key=lambda r: (r["premiere"], r["id"]))
     with open(os.path.join(R, "excerpts_extra3.jsonl"), "w", encoding="utf-8") as f:
         for r in out:

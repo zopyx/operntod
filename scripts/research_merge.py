@@ -89,7 +89,7 @@ def main():
         old_op_names.setdefault(opnorm(c["opera"]), c["opera"])
     old_pairs = {(opnorm(c["opera"]), fold(c["figure"])) for c in old}
     plain = {}
-    for sub in ("plain", "plain_en"):
+    for sub in ("plain", "plain_en", "plain_extra"):
         for p in glob.glob(os.path.join(ROOT, "cache", "research", sub, "*.json")):
             d = json.load(open(p, encoding="utf-8"))
             plain[d["id"]] = norm(d["text"])
