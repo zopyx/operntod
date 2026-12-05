@@ -78,12 +78,6 @@
   "reason": "Zitat fehlt/zu kurz"
  },
  {
-  "id": "dievo-avinlis",
-  "opera": "Dievo avinėlis",
-  "figure": "Kvedaras",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
- },
- {
   "id": "dornroschen",
   "opera": "Dornröschen (Oper)",
   "figure": "Dämonia",
@@ -204,6 +198,18 @@
   "reason": "Figur nicht im Zitat genannt"
  },
  {
+  "id": "jour-de-gloire",
+  "opera": "Jour de gloire",
+  "figure": "Werner",
+  "reason": "Komponist unbrauchbar"
+ },
+ {
+  "id": "jour-de-gloire",
+  "opera": "Jour de gloire",
+  "figure": "Gertrud",
+  "reason": "Komponist unbrauchbar"
+ },
+ {
   "id": "jungfrau-von-orlans-tschaikowski",
   "opera": "Die Jungfrau von Orléans (Tschaikowski)",
   "figure": "Ioanna",
@@ -255,13 +261,13 @@
   "id": "mlada",
   "opera": "Mlada",
   "figure": "Mlada",
-  "reason": "Artikel nennt kein Operngenre"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "mlada",
   "opera": "Mlada",
   "figure": "Woislawa",
-  "reason": "Artikel nennt kein Operngenre"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "neas-i-carthago",
@@ -294,16 +300,16 @@
   "reason": "kein Todes-Stichwort im Zitat"
  },
  {
+  "id": "padmvat",
+  "opera": "Padmâvatî (Oper)",
+  "figure": "Ratan-Sen",
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
+ },
+ {
   "id": "parisina-donizetti",
   "opera": "Parisina (Donizetti)",
   "figure": "Ugo",
   "reason": "kein Todes-Stichwort im Zitat"
- },
- {
-  "id": "penthesilea-schoeck",
-  "opera": "Penthesilea (Schoeck)",
-  "figure": "Achill",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
  },
  {
   "id": "phaedra-henze",
@@ -432,6 +438,12 @@
   "reason": "Figur nicht im Zitat genannt"
  },
  {
+  "id": "thomas-chatterton-drama",
+  "opera": "Thomas Chatterton (Drama)",
+  "figure": "Thomas Chatterton",
+  "reason": "kein Opernwerk (Film/Serie)"
+ },
+ {
   "id": "time-of-our-singing",
   "opera": "The Time of Our Singing (Oper)",
   "figure": "Robert",
@@ -483,7 +495,7 @@
   "id": "happy-end-komodie",
   "opera": "Happy End (Komödie)",
   "figure": "Baxley",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "kein Opernwerk (Film/Serie)"
  },
  {
   "id": "idomne",
@@ -507,7 +519,7 @@
   "id": "monkey-journey-to-the-west",
   "opera": "Monkey: Journey to the West",
   "figure": "White Skeleton Demon",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "UA-Jahr fehlt/unglaubwuerdig"
  },
  {
   "id": "semjon-kotko",
@@ -519,13 +531,13 @@
   "id": "en-antigone-sophocles-play",
   "opera": "Antigone (Sophocles play)",
   "figure": "Polynices",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel nennt kein Operngenre"
  },
  {
   "id": "en-electra-sophocles-play",
   "opera": "Electra (Sophocles play)",
   "figure": "Agamemnon",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel nennt kein Operngenre"
  },
  {
   "id": "en-iphigenia-in-tauris",
@@ -543,19 +555,19 @@
   "id": "en-romeo-and-juliet",
   "opera": "Romeo and Juliet",
   "figure": "Mercutio",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel nennt kein Operngenre"
  },
  {
   "id": "en-romeo-and-juliet",
   "opera": "Romeo and Juliet",
   "figure": "Tybalt",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel nennt kein Operngenre"
  },
  {
   "id": "en-dido-queen-of-carthage-play",
   "opera": "Dido, Queen of Carthage (play)",
   "figure": "Iarbas",
-  "reason": "UA-Jahr fehlt/unglaubwuerdig"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-wedding-of-frederick-v-of-the-palatinate-and-princess-elizab",
@@ -567,49 +579,49 @@
   "id": "en-hamlet",
   "opera": "Hamlet",
   "figure": "Hamlet's father",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel nennt kein Operngenre"
  },
  {
   "id": "en-hamlet",
   "opera": "Hamlet",
   "figure": "Polonius",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel nennt kein Operngenre"
  },
  {
   "id": "en-othello",
   "opera": "Othello",
   "figure": "Desdemona",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel nennt kein Operngenre"
  },
  {
   "id": "en-coriolanus",
   "opera": "Coriolanus",
   "figure": "Coriolanus",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel nennt kein Operngenre"
  },
  {
   "id": "en-don-quixote",
   "opera": "Don Quixote",
   "figure": "Quixano",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-king-lear",
   "opera": "King Lear",
   "figure": "Cordelia",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel nennt kein Operngenre"
  },
  {
   "id": "en-king-lear",
   "opera": "King Lear",
   "figure": "Lear",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel nennt kein Operngenre"
  },
  {
   "id": "en-macbeth",
   "opera": "Macbeth",
   "figure": "Duncan",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel nennt kein Operngenre"
  },
  {
   "id": "en-l-orfeo",
@@ -621,7 +633,7 @@
   "id": "en-le-cid",
   "opera": "Le Cid",
   "figure": "the count",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel nennt kein Operngenre"
  },
  {
   "id": "en-polyeucte",
@@ -639,19 +651,19 @@
   "id": "en-the-contention-of-ajax-and-ulysses",
   "opera": "The Contention of Ajax and Ulysses",
   "figure": "Ajax",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-indian-queen-play",
   "opera": "The Indian Queen (play)",
   "figure": "Acacis",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-indian-queen-play",
   "opera": "The Indian Queen (play)",
   "figure": "Zempoalla",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-david-et-jonathas",
@@ -669,7 +681,7 @@
   "id": "en-manon-lescaut",
   "opera": "Manon Lescaut",
   "figure": "Manon Lescaut",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-castor-et-pollux",
@@ -699,7 +711,7 @@
   "id": "en-the-history-of-tom-jones-a-foundling",
   "opera": "The History of Tom Jones, a Foundling",
   "figure": "Captain Blifil",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-theodora-handel",
@@ -717,19 +729,19 @@
   "id": "en-the-winter-s-tale",
   "opera": "The Winter's Tale",
   "figure": "Mamillius",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-last-of-the-mohicans",
   "opera": "The Last of the Mohicans",
   "figure": "Cora",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-last-of-the-mohicans",
   "opera": "The Last of the Mohicans",
   "figure": "Uncas",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-candide",
@@ -759,61 +771,61 @@
   "id": "en-thamos-king-of-egypt",
   "opera": "Thamos, King of Egypt",
   "figure": "Pheron",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-thamos-king-of-egypt",
   "opera": "Thamos, King of Egypt",
   "figure": "Mirza",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-captain-s-daughter",
   "opera": "The Captain's Daughter",
   "figure": "Captain Mironov",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-sorrows-of-young-werther",
   "opera": "The Sorrows of Young Werther",
   "figure": "Werther",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-soldiers-play",
   "opera": "The Soldiers (play)",
   "figure": "Desportes",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-soldiers-play",
   "opera": "The Soldiers (play)",
   "figure": "Stolzius",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-adaptations-of-manon-lescaut",
   "opera": "Adaptations of Manon Lescaut",
   "figure": "Manon",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel nennt kein Operngenre"
  },
  {
   "id": "en-les-liaisons-dangereuses",
   "opera": "Les Liaisons dangereuses",
   "figure": "Valmont",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-les-liaisons-dangereuses",
   "opera": "Les Liaisons dangereuses",
   "figure": "Madame de Tourvel",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-don-carlos-play",
   "opera": "Don Carlos (play)",
   "figure": "Posa",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel nennt kein Operngenre"
  },
  {
   "id": "en-the-stone-guest-play",
@@ -825,49 +837,55 @@
   "id": "en-paul-et-virginie",
   "opera": "Paul et Virginie",
   "figure": "Paul",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-guilty-mother",
   "opera": "The Guilty Mother",
   "figure": "Chérubin",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "kein Todes-Stichwort im Zitat"
  },
  {
   "id": "en-wilhelm-meister-s-apprenticeship",
   "opera": "Wilhelm Meister's Apprenticeship",
   "figure": "Mariane",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel nennt kein Operngenre"
  },
  {
   "id": "en-the-monk",
   "opera": "The Monk",
   "figure": "Antonia",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-mary-stuart-schiller-play",
   "opera": "Mary Stuart (Schiller play)",
   "figure": "Mary",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-mary-stuart-schiller-play",
   "opera": "Mary Stuart (Schiller play)",
   "figure": "Mortimer",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-maid-of-orleans-play",
   "opera": "The Maid of Orleans (play)",
   "figure": "Joan",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel nennt kein Operngenre"
+ },
+ {
+  "id": "en-william-tell-play",
+  "opera": "William Tell (play)",
+  "figure": "Gessler",
+  "reason": "kein Opernwerk (Film/Serie)"
  },
  {
   "id": "en-goethe-s-faust",
   "opera": "Goethe's Faust",
   "figure": "Gretchen's brother",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-attila-opera",
@@ -903,25 +921,25 @@
   "id": "en-the-private-memoirs-and-confessions-of-a-justified-sinner",
   "opera": "The Private Memoirs and Confessions of a Justified Sinner",
   "figure": "George",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-private-memoirs-and-confessions-of-a-justified-sinner",
   "opera": "The Private Memoirs and Confessions of a Justified Sinner",
   "figure": "Robert",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-eugene-onegin",
   "opera": "Eugene Onegin",
   "figure": "Lensky",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-betrothed",
   "opera": "The Betrothed",
   "figure": "Christopher",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-il-pirata",
@@ -933,7 +951,7 @@
   "id": "en-la-grande-bret-che",
   "opera": "La Grande Bretèche",
   "figure": "Madame de Merret",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-norma-opera",
@@ -966,6 +984,12 @@
   "reason": "Duplikat (Altbestand)"
  },
  {
+  "id": "en-la-tentation",
+  "opera": "La tentation",
+  "figure": "Miranda",
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
+ },
+ {
   "id": "en-le-pr-aux-clercs",
   "opera": "Le pré aux clercs",
   "figure": "Comminge",
@@ -975,13 +999,19 @@
   "id": "en-le-roi-s-amuse",
   "opera": "Le roi s'amuse",
   "figure": "Blanche",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
+ },
+ {
+  "id": "en-balladyna-drama",
+  "opera": "Balladyna (drama)",
+  "figure": "Alina",
+  "reason": "kein Opernwerk (Film/Serie)"
  },
  {
   "id": "en-the-last-days-of-pompeii",
   "opera": "The Last Days of Pompeii",
   "figure": "Nydia",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-carlo-di-borgogna",
@@ -999,7 +1029,7 @@
   "id": "en-the-tragedy-of-donohoe",
   "opera": "The Tragedy of Donohoe",
   "figure": "William Clements",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-dr-heidegger-s-experiment",
@@ -1035,7 +1065,7 @@
   "id": "en-the-charterhouse-of-parma",
   "opera": "The Charterhouse of Parma",
   "figure": "Fabrice del Dongo",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-la-favorite",
@@ -1053,7 +1083,7 @@
   "id": "en-the-black-spider",
   "opera": "The Black Spider",
   "figure": "von Stoffeln",
-  "reason": "Artikel nennt kein Operngenre"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-a-christmas-carol",
@@ -1068,12 +1098,6 @@
   "reason": "Duplikat (Altbestand)"
  },
  {
-  "id": "en-don-c-sar-de-bazan",
-  "opera": "Don César de Bazan",
-  "figure": "Don José",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
- },
- {
   "id": "en-i-due-foscari",
   "opera": "I due Foscari",
   "figure": "Jacopo Foscari",
@@ -1083,19 +1107,25 @@
   "id": "en-rappaccini-s-daughter",
   "opera": "Rappaccini's Daughter",
   "figure": "Beatrice",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-wandering-jew-sue-novel",
   "opera": "The Wandering Jew (Sue novel)",
   "figure": "Djalma",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-wandering-jew-sue-novel",
   "opera": "The Wandering Jew (Sue novel)",
   "figure": "Adrienne",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
+ },
+ {
+  "id": "en-carmen-novella",
+  "opera": "Carmen (novella)",
+  "figure": "Carmen",
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-i-lombardi-alla-prima-crociata",
@@ -1107,13 +1137,13 @@
   "id": "en-wuthering-heights",
   "opera": "Wuthering Heights",
   "figure": "Catherine",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel nennt kein Operngenre"
  },
  {
   "id": "en-the-tenant-of-wildfell-hall",
   "opera": "The Tenant of Wildfell Hall",
   "figure": "Huntingdon",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel nennt kein Operngenre"
  },
  {
   "id": "en-luisa-miller",
@@ -1137,13 +1167,13 @@
   "id": "en-the-house-of-the-seven-gables",
   "opera": "The House of the Seven Gables",
   "figure": "Colonel Pyncheon",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-scarlet-letter",
   "opera": "The Scarlet Letter",
   "figure": "Dimmesdale",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-sapho-gounod",
@@ -1155,37 +1185,37 @@
   "id": "en-feathertop",
   "opera": "Feathertop",
   "figure": "Feathertop",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-pierre-or-the-ambiguities",
   "opera": "Pierre; or, The Ambiguities",
   "figure": "Pierre Glendinning",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel nennt kein Operngenre"
  },
  {
   "id": "en-pierre-or-the-ambiguities",
   "opera": "Pierre; or, The Ambiguities",
   "figure": "Lucy Tartan",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel nennt kein Operngenre"
  },
  {
   "id": "en-the-corsican-brothers-play",
   "opera": "The Corsican Brothers (play)",
   "figure": "Louis dei Franchi",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-corsican-brothers-play",
   "opera": "The Corsican Brothers (play)",
   "figure": "Chateau-Renaud",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-lady-of-the-camellias",
   "opera": "The Lady of the Camellias",
   "figure": "Marguerite Gautier",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-octoroon",
@@ -1203,19 +1233,19 @@
   "id": "en-madame-bovary",
   "opera": "Madame Bovary",
   "figure": "Emma Bovary",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel nennt kein Operngenre"
  },
  {
   "id": "en-singoalla-novel",
   "opera": "Singoalla (novel)",
   "figure": "Sorgbarn",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-le-r-ve-novel",
   "opera": "Le Rêve (novel)",
   "figure": "Angélique",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel nennt kein Operngenre"
  },
  {
   "id": "en-die-kinder-der-heide",
@@ -1227,25 +1257,25 @@
   "id": "en-salammb",
   "opera": "Salammbô",
   "figure": "Salammbô",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-water-babies",
   "opera": "The Water-Babies",
   "figure": "Grimes",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-war-and-peace",
   "opera": "War and Peace",
   "figure": "Lise",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-war-and-peace",
   "opera": "War and Peace",
   "figure": "Old Prince Bolkonsky",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-mireille-opera",
@@ -1257,13 +1287,13 @@
   "id": "en-lady-macbeth-of-the-mtsensk-district-novella",
   "opera": "Lady Macbeth of the Mtsensk District (novella)",
   "figure": "Fedya",
-  "reason": "Artikel nennt kein Operngenre"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-lady-macbeth-of-the-mtsensk-district-novella",
   "opera": "Lady Macbeth of the Mtsensk District (novella)",
   "figure": "Katerina",
-  "reason": "Artikel nennt kein Operngenre"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-mignon",
@@ -1275,19 +1305,19 @@
   "id": "en-the-bells-play",
   "opera": "The Bells (play)",
   "figure": "Koveski",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-bells-play",
   "opera": "The Bells (play)",
   "figure": "Mathias",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-legend-of-thyl-ulenspiegel-and-lamme-goedzak",
   "opera": "The Legend of Thyl Ulenspiegel and Lamme Goedzak",
   "figure": "Soetkin",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-dalibor-opera",
@@ -1305,7 +1335,7 @@
   "id": "en-the-man-who-laughs",
   "opera": "The Man Who Laughs",
   "figure": "Hardquannone",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-pretty-druidess",
@@ -1317,13 +1347,13 @@
   "id": "en-boris-godunov-play",
   "opera": "Boris Godunov (play)",
   "figure": "Boris Godunow",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-boris-godunov-play",
   "opera": "Boris Godunov (play)",
   "figure": "Maria Godunova und Feodor",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-die-walk-re",
@@ -1335,19 +1365,19 @@
   "id": "en-carmilla",
   "opera": "Carmilla",
   "figure": "Bertha",
-  "reason": "Artikel nennt kein Operngenre"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-far-from-the-madding-crowd",
   "opera": "Far from the Madding Crowd",
   "figure": "Fanny Robin",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel nennt kein Operngenre"
  },
  {
   "id": "en-far-from-the-madding-crowd",
   "opera": "Far from the Madding Crowd",
   "figure": "Troy",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel nennt kein Operngenre"
  },
  {
   "id": "en-la-haine-drama",
@@ -1371,19 +1401,19 @@
   "id": "en-l-assommoir",
   "opera": "L'Assommoir",
   "figure": "Coupeau",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel nennt kein Operngenre"
  },
  {
   "id": "en-l-assommoir",
   "opera": "L'Assommoir",
   "figure": "Gervaise",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel nennt kein Operngenre"
  },
  {
   "id": "en-penthesilea-kleist",
   "opera": "Penthesilea (Kleist)",
   "figure": "Achilles",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel nennt kein Operngenre"
  },
  {
   "id": "en-siegfried-opera",
@@ -1407,7 +1437,7 @@
   "id": "en-senso-novel",
   "opera": "Senso (novel)",
   "figure": "Remigio",
-  "reason": "Artikel nennt kein Operngenre"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-lakm",
@@ -1419,13 +1449,13 @@
   "id": "en-the-duchess-of-padua",
   "opera": "The Duchess of Padua",
   "figure": "Simone Gesso, Duke of Padua",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel nennt kein Operngenre"
  },
  {
   "id": "en-the-duchess-of-padua",
   "opera": "The Duchess of Padua",
   "figure": "Beatrice",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel nennt kein Operngenre"
  },
  {
   "id": "en-le-villi",
@@ -1437,7 +1467,7 @@
   "id": "en-little-lord-fauntleroy",
   "opera": "Little Lord Fauntleroy",
   "figure": "Captain Cedric Errol",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-dr-jekyll-and-mr-hyde-1888-play",
@@ -1449,7 +1479,7 @@
   "id": "en-the-woodlanders",
   "opera": "The Woodlanders",
   "figure": "Mrs Charmond",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-la-tosca",
@@ -1485,7 +1515,7 @@
   "id": "en-mysteries-novel",
   "opera": "Mysteries (novel)",
   "figure": "Karlsen",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel nennt kein Operngenre"
  },
  {
   "id": "en-pagliacci",
@@ -1527,7 +1557,7 @@
   "id": "en-quo-vadis-novel",
   "opera": "Quo Vadis (novel)",
   "figure": "Petronius",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-la-boh-me",
@@ -1539,7 +1569,7 @@
   "id": "en-cyrano-de-bergerac-play",
   "opera": "Cyrano de Bergerac (play)",
   "figure": "Cyrano",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-k-nigskinder",
@@ -1551,7 +1581,7 @@
   "id": "en-bebdo-play",
   "opera": "Bebdo (play)",
   "figure": "Valente",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-iris-opera",
@@ -1563,19 +1593,19 @@
   "id": "en-the-turn-of-the-screw",
   "opera": "The Turn of the Screw",
   "figure": "Miles",
-  "reason": "Artikel nennt kein Operngenre"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-heart-of-darkness",
   "opera": "Heart of Darkness",
   "figure": "Kurtz",
-  "reason": "Artikel nennt kein Operngenre"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-mcteague",
   "opera": "McTeague",
   "figure": "Marcus",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-countess-cathleen",
@@ -1587,7 +1617,7 @@
   "id": "en-sister-carrie",
   "opera": "Sister Carrie",
   "figure": "Hurstwood",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-tosca",
@@ -1605,7 +1635,7 @@
   "id": "en-three-sisters-play",
   "opera": "Three Sisters (play)",
   "figure": "Tuzenbach",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-adriana-lecouvreur",
@@ -1617,7 +1647,7 @@
   "id": "en-danton-s-death",
   "opera": "Danton's Death",
   "figure": "Danton",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel nennt kein Operngenre"
  },
  {
   "id": "en-flammen-schreker",
@@ -1653,7 +1683,7 @@
   "id": "en-the-wings-of-the-dove",
   "opera": "The Wings of the Dove",
   "figure": "Milly",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-siberia-opera",
@@ -1665,7 +1695,7 @@
   "id": "en-riders-to-the-sea",
   "opera": "Riders to the Sea",
   "figure": "Bartley",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-pipe-of-desire",
@@ -1707,7 +1737,7 @@
   "id": "en-murderer-the-hope-of-women",
   "opera": "Murderer, the Hope of Women",
   "figure": "the Woman",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-safi",
@@ -1716,16 +1746,22 @@
   "reason": "Artikel nennt kein Operngenre"
  },
  {
+  "id": "en-the-phantom-of-the-opera-novel",
+  "opera": "The Phantom of the Opera (novel)",
+  "figure": "Joseph Buquet",
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
+ },
+ {
   "id": "en-deirdre-of-the-sorrows",
   "opera": "Deirdre of the Sorrows",
   "figure": "Naoise",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-deirdre-of-the-sorrows",
   "opera": "Deirdre of the Sorrows",
   "figure": "Deirdre",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-don-quichotte",
@@ -1737,13 +1773,13 @@
   "id": "en-howards-end",
   "opera": "Howards End",
   "figure": "Ruth",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-howards-end",
   "opera": "Howards End",
   "figure": "Leonard",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-d-janire",
@@ -1755,19 +1791,19 @@
   "id": "en-man-of-smoke",
   "opera": "Man of Smoke",
   "figure": "Alloro",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-man-of-smoke",
   "opera": "Man of Smoke",
   "figure": "Oliva",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-secret-garden",
   "opera": "The Secret Garden",
   "figure": "Lilias",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-anoush",
@@ -1779,7 +1815,13 @@
   "id": "en-marie-tudor",
   "opera": "Marie Tudor",
   "figure": "Fabiano Fabiani",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
+ },
+ {
+  "id": "en-el-c-ndor-pasa-zarzuela",
+  "opera": "El cóndor pasa (zarzuela)",
+  "figure": "Mr. King",
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-cl-op-tre",
@@ -1791,49 +1833,49 @@
   "id": "en-the-perils-of-pauline-1914-serial",
   "opera": "The Perils of Pauline (1914 serial)",
   "figure": "Owen",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-woyzeck",
   "opera": "Woyzeck",
   "figure": "Marie",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-trial",
   "opera": "The Trial",
   "figure": "K.",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-a-death-in-the-family",
   "opera": "A Death in the Family",
   "figure": "Jay Follet",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-victory-novel",
   "opera": "Victory (novel)",
   "figure": "Axel Heyst",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-barriers-of-society",
   "opera": "Barriers of Society",
   "figure": "Arnold",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel nennt kein Operngenre"
  },
  {
   "id": "en-doctor-neighbor",
   "opera": "Doctor Neighbor",
   "figure": "Hazel",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-morals-of-hilda",
   "opera": "The Morals of Hilda",
   "figure": "Hilda",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-yaqui",
@@ -1857,7 +1899,7 @@
   "id": "en-be-silent-my-sorrow-be-silent",
   "opera": "Be Silent, My Sorrow, Be Silent",
   "figure": "Paula",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-il-tabarro",
@@ -1881,37 +1923,37 @@
   "id": "en-a-carmen-of-the-north",
   "opera": "A Carmen of the North",
   "figure": "Carmen",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel nennt kein Operngenre"
  },
  {
   "id": "en-the-moon-and-sixpence",
   "opera": "The Moon and Sixpence",
   "figure": "Blanche",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-stronger-vow",
   "opera": "The Stronger Vow",
   "figure": "Pedro",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-a-voyage-to-arcturus",
   "opera": "A Voyage to Arcturus",
   "figure": "Crimtyphon",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-beyond-the-horizon-play",
   "opera": "Beyond the Horizon (play)",
   "figure": "Mr. Mayo",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-helen-of-four-gates",
   "opera": "Helen of Four Gates",
   "figure": "Fielding",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-cabinet-of-dr-caligari",
@@ -1941,79 +1983,67 @@
   "id": "en-six-characters-in-search-of-an-author",
   "opera": "Six Characters in Search of an Author",
   "figure": "The Boy",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-six-characters-in-search-of-an-author",
   "opera": "Six Characters in Search of an Author",
   "figure": "The Child",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-barricade",
   "opera": "The Barricade",
   "figure": "Michael Brennon",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-face-between",
   "opera": "The Face Between",
   "figure": "Marianna",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-green-temptation",
   "opera": "The Green Temptation",
   "figure": "Gaspard",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-makropulos-affair",
   "opera": "The Makropulos Affair",
   "figure": "Janek",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-toll-of-the-sea",
   "opera": "The Toll of the Sea",
   "figure": "Lotus Flower",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-orphan-rescues-grandfather",
   "opera": "Orphan Rescues Grandfather",
   "figure": "Yang Daosheng",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-red-light-annie",
   "opera": "Red Light Annie",
   "figure": "Nick",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-daring-years",
   "opera": "The Daring Years",
   "figure": "Jim Moran",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel nennt kein Operngenre"
  },
  {
   "id": "en-the-dingo",
   "opera": "The Dingo",
   "figure": "Molly",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
- },
- {
-  "id": "en-the-famous-tragedy-of-the-queen-of-cornwall",
-  "opera": "The Famous Tragedy of the Queen of Cornwall",
-  "figure": "Tristram",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
- },
- {
-  "id": "en-the-famous-tragedy-of-the-queen-of-cornwall",
-  "opera": "The Famous Tragedy of the Queen of Cornwall",
-  "figure": "Mark",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-life-s-greatest-game",
@@ -2025,7 +2055,7 @@
   "id": "en-the-average-woman",
   "opera": "The Average Woman",
   "figure": "Van Alten",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-dangerous-flirt",
@@ -2037,25 +2067,25 @@
   "id": "en-the-great-gatsby",
   "opera": "The Great Gatsby",
   "figure": "Gatsby",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-great-gatsby",
   "opera": "The Great Gatsby",
   "figure": "Myrtle",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-next-corner",
   "opera": "The Next Corner",
   "figure": "Don Arturo",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel nennt kein Operngenre"
  },
  {
   "id": "en-the-silent-watcher",
   "opera": "The Silent Watcher",
   "figure": "Elliott",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel nennt kein Operngenre"
  },
  {
   "id": "en-the-spirit-of-the-usa",
@@ -2067,61 +2097,61 @@
   "id": "en-an-american-tragedy",
   "opera": "An American Tragedy",
   "figure": "Roberta",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-an-american-tragedy",
   "opera": "An American Tragedy",
   "figure": "Clyde",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-an-enemy-of-men",
   "opera": "An Enemy of Men",
   "figure": "John",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-and-quiet-flows-the-don",
   "opera": "And Quiet Flows the Don",
   "figure": "Natalya",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-and-quiet-flows-the-don",
   "opera": "And Quiet Flows the Don",
   "figure": "Aksinia",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-heart-of-a-dog",
   "opera": "Heart of a Dog",
   "figure": "Klim Grigorievich Chugunkin",
-  "reason": "Artikel nennt kein Operngenre"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-her-market-value",
   "opera": "Her Market Value",
   "figure": "Dumont",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-lady-who-lied",
   "opera": "The Lady Who Lied",
   "figure": "Alan",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-lure-of-the-wild",
   "opera": "The Lure of the Wild",
   "figure": "Jim Belmont",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-street-of-forgotten-men",
   "opera": "The Street of Forgotten Men",
   "figure": "Portland Fancy",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel nennt kein Operngenre"
  },
  {
   "id": "en-cardillac",
@@ -2133,13 +2163,13 @@
   "id": "en-the-noose-play",
   "opera": "The Noose (play)",
   "figure": "Buck Gordon",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-elmer-gantry",
   "opera": "Elmer Gantry",
   "figure": "Sharon Falconer",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-jonny-spielt-auf",
@@ -2151,13 +2181,13 @@
   "id": "en-steppenwolf-novel",
   "opera": "Steppenwolf (novel)",
   "figure": "Hermine",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel nennt kein Operngenre"
  },
  {
   "id": "en-the-letter-play",
   "opera": "The Letter (play)",
   "figure": "Geoff Hammond",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-lone-eagle",
@@ -2169,7 +2199,7 @@
   "id": "en-to-the-lighthouse",
   "opera": "To the Lighthouse",
   "figure": "Mrs Ramsay",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-general-crack",
@@ -2181,43 +2211,43 @@
   "id": "en-les-enfants-terribles",
   "opera": "Les Enfants terribles",
   "figure": "Paul",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-les-enfants-terribles",
   "opera": "Les Enfants terribles",
   "figure": "Elisabeth",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-last-performance",
   "opera": "The Last Performance",
   "figure": "Buffo",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel nennt kein Operngenre"
  },
  {
   "id": "en-the-rogue-song",
   "opera": "The Rogue Song",
   "figure": "Nadja",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-safe-in-hell",
   "opera": "Safe in Hell",
   "figure": "Van Saal",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-lady-refuses",
   "opera": "The Lady Refuses",
   "figure": "Berthine",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-young-donovan-s-kid",
   "opera": "Young Donovan's Kid",
   "figure": "Ben Murray",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-der-kreidekreis-opera",
@@ -2229,25 +2259,25 @@
   "id": "en-the-love-of-don-perlimpl-n-and-belisa-in-the-garden",
   "opera": "The Love of Don Perlimplín and Belisa in the Garden",
   "figure": "Don Perlimplín",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-thunderstorm-play",
   "opera": "Thunderstorm (play)",
   "figure": "Zhou Ping",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-cross-streets",
   "opera": "Cross Streets",
   "figure": "Adam",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-i-claudius",
   "opera": "I, Claudius",
   "figure": "Augustus",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-la-fiamma",
@@ -2265,13 +2295,13 @@
   "id": "en-a-feather-in-her-hat",
   "opera": "A Feather in Her Hat",
   "figure": "Clarissa",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-blood-dark",
   "opera": "Blood Dark",
   "figure": "Cripure",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-koanga",
@@ -2289,43 +2319,43 @@
   "id": "en-rickshaw-boy",
   "opera": "Rickshaw Boy",
   "figure": "Huniu",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-rickshaw-boy",
   "opera": "Rickshaw Boy",
   "figure": "Fuzi",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-schlu-akkord",
   "opera": "Schlußakkord",
   "figure": "Charlotte",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-crimes-of-stephen-hawke",
   "opera": "The Crimes of Stephen Hawke",
   "figure": "Slaughter",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-master-and-margarita",
   "opera": "The Master and Margarita",
   "figure": "Berlioz",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-earth-spirit-play",
   "opera": "Earth Spirit (play)",
   "figure": "Dr Goll",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-earth-spirit-play",
   "opera": "Earth Spirit (play)",
   "figure": "Schön",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-harlem-on-the-prairie",
@@ -2337,25 +2367,25 @@
   "id": "en-la-habanera",
   "opera": "La Habanera",
   "figure": "Don Pedro",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel nennt kein Operngenre"
  },
  {
   "id": "en-lovers-and-luggers",
   "opera": "Lovers and Luggers",
   "figure": "Mendoza",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-dangerous-to-know",
   "opera": "Dangerous to Know",
   "figure": "Rance",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-dangerous-to-know",
   "opera": "Dangerous to Know",
   "figure": "Lan Ying",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-purgatory-drama",
@@ -2367,7 +2397,7 @@
   "id": "en-rebecca-novel",
   "opera": "Rebecca (novel)",
   "figure": "Rebecca",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-five-came-back",
@@ -2385,37 +2415,37 @@
   "id": "en-the-grapes-of-wrath",
   "opera": "The Grapes of Wrath",
   "figure": "Grampa",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-grapes-of-wrath",
   "opera": "The Grapes of Wrath",
   "figure": "Casy",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-sneh-bandhan",
   "opera": "Sneh Bandhan",
   "figure": "Gopal",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-sneh-bandhan",
   "opera": "Sneh Bandhan",
   "figure": "Pratap",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-transposed-heads",
   "opera": "The Transposed Heads",
   "figure": "Nanda",
-  "reason": "Artikel nennt kein Operngenre"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-transposed-heads",
   "opera": "The Transposed Heads",
   "figure": "Sita",
-  "reason": "Artikel nennt kein Operngenre"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-hello-out-there",
@@ -2427,127 +2457,121 @@
   "id": "en-penny-serenade",
   "opera": "Penny Serenade",
   "figure": "Trina",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-saint-in-palm-springs",
   "opera": "The Saint in Palm Springs",
   "figure": "Margaret Forbes",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
- },
- {
-  "id": "en-carmen-jones",
-  "opera": "Carmen Jones",
-  "figure": "Carmen",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-man-in-grey",
   "opera": "The Man in Grey",
   "figure": "Clarissa",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-man-in-grey",
   "opera": "The Man in Grey",
   "figure": "Hesther",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-experiment-perilous",
   "opera": "Experiment Perilous",
   "figure": "Nick",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-no-exit",
   "opera": "No Exit",
   "figure": "Joseph",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-no-exit",
   "opera": "No Exit",
   "figure": "Inèz",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-animal-farm",
   "opera": "Animal Farm",
   "figure": "Old Major",
-  "reason": "Artikel nennt kein Operngenre"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-animal-farm",
   "opera": "Animal Farm",
   "figure": "Boxer",
-  "reason": "Artikel nennt kein Operngenre"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-caligula-play",
   "opera": "Caligula (play)",
   "figure": "Drusilla",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-madonna-of-the-seven-moons",
   "opera": "Madonna of the Seven Moons",
   "figure": "Maddalena",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-madonna-of-the-seven-moons",
   "opera": "Madonna of the Seven Moons",
   "figure": "Sandro",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-house-of-bernarda-alba",
   "opera": "The House of Bernarda Alba",
   "figure": "Adela",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-wicked-lady",
   "opera": "The Wicked Lady",
   "figure": "Barbara",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-wicked-lady",
   "opera": "The Wicked Lady",
   "figure": "Jackson",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-all-the-king-s-men",
   "opera": "All the King's Men",
   "figure": "Willie Stark",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-that-brennan-girl",
   "opera": "That Brennan Girl",
   "figure": "Neilson",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-naked-angel",
   "opera": "The Naked Angel",
   "figure": "Elsa",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-a-streetcar-named-desire",
   "opera": "A Streetcar Named Desire",
   "figure": "Allan Grey",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-desire-me",
   "opera": "Desire Me",
   "figure": "Jean",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-always-another-dawn",
@@ -2559,79 +2583,85 @@
   "id": "en-christ-recrucified",
   "opera": "Christ Recrucified",
   "figure": "Manolios",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-los-pulpos",
   "opera": "Los pulpos",
   "figure": "Horacio",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
+ },
+ {
+  "id": "en-carmen-1949-ballet",
+  "opera": "Carmen (1949 ballet)",
+  "figure": "Carmen",
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-forbidden-street",
   "opera": "The Forbidden Street",
   "figure": "Henry",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-reckless-moment",
   "opera": "The Reckless Moment",
   "figure": "Nagel",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-a-life-of-her-own",
   "opera": "A Life of Her Own",
   "figure": "Mary",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-paolo-e-francesca",
   "opera": "Paolo e Francesca",
   "figure": "Paolo",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-paolo-e-francesca",
   "opera": "Paolo e Francesca",
   "figure": "Francesca",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-beggar-s-daughter",
   "opera": "The Beggar's Daughter",
   "figure": "Giorgio",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-judge-and-his-hangman",
   "opera": "The Judge and His Hangman",
   "figure": "Ulrich Schmied",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-judge-and-his-hangman",
   "opera": "The Judge and His Hangman",
   "figure": "Gastmann",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-martian-chronicles",
   "opera": "The Martian Chronicles",
   "figure": "York",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-woman-in-hiding",
   "opera": "Woman in Hiding",
   "figure": "Patricia Monahan",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-awaara",
   "opera": "Awaara",
   "figure": "Jagga",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-billy-budd-opera",
@@ -2643,43 +2673,43 @@
   "id": "en-the-end-of-the-affair",
   "opera": "The End of the Affair",
   "figure": "Sarah",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-evil-forest",
   "opera": "The Evil Forest",
   "figure": "Klingsor",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-ergastolo",
   "opera": "Ergastolo",
   "figure": "Pasquale Anitra",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel nennt kein Operngenre"
  },
  {
   "id": "en-parchhain",
   "opera": "Parchhain",
   "figure": "Saloni",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-prisoners-of-darkness",
   "opera": "Prisoners of Darkness",
   "figure": "Marchesa Rionero",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-bad-and-the-beautiful",
   "opera": "The Bad and the Beautiful",
   "figure": "Rosemary",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-shameless-sex",
   "opera": "The Shameless Sex",
   "figure": "Nadina",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-addio-figlio-mio",
@@ -2697,19 +2727,19 @@
   "id": "en-passionate-song",
   "opera": "Passionate Song",
   "figure": "Alberto",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-go-between",
   "opera": "The Go-Between",
   "figure": "Ted",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-ponder-heart",
   "opera": "The Ponder Heart",
   "figure": "Bonnie Dee",
-  "reason": "Artikel nennt kein Operngenre"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-torna",
@@ -2718,16 +2748,10 @@
   "reason": "Artikel nennt kein Operngenre"
  },
  {
-  "id": "en-les-caprices-de-marianne",
-  "opera": "Les caprices de Marianne",
-  "figure": "Coelio",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
- },
- {
   "id": "en-mid-century-loves",
   "opera": "Mid-Century Loves",
   "figure": "Antonio",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel nennt kein Operngenre"
  },
  {
   "id": "en-the-transposed-heads-opera",
@@ -2739,115 +2763,115 @@
   "id": "en-lolita",
   "opera": "Lolita",
   "figure": "Charlotte",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-rebel-without-a-cause",
   "opera": "Rebel Without a Cause",
   "figure": "Buzz",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-rebel-without-a-cause",
   "opera": "Rebel Without a Cause",
   "figure": "Plato",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-big-knife",
   "opera": "The Big Knife",
   "figure": "Charlie",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-anak-ku-sazali",
   "opera": "Anak-ku Sazali",
   "figure": "Mahani",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel nennt kein Operngenre"
  },
  {
   "id": "en-the-temple-of-the-golden-pavilion",
   "opera": "The Temple of the Golden Pavilion",
   "figure": "Uiko",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-written-on-the-wind",
   "opera": "Written on the Wind",
   "figure": "Jasper",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel nennt kein Operngenre"
  },
  {
   "id": "en-written-on-the-wind",
   "opera": "Written on the Wind",
   "figure": "Kyle",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel nennt kein Operngenre"
  },
  {
   "id": "en-all-mine-to-give",
   "opera": "All Mine to Give",
   "figure": "Robert",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-all-mine-to-give",
   "opera": "All Mine to Give",
   "figure": "Mamie",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-la-trovatella-di-pompei",
   "opera": "La trovatella di Pompei",
   "figure": "Edvige",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-orpheus-descending",
   "opera": "Orpheus Descending",
   "figure": "Lady",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-orpheus-descending",
   "opera": "Orpheus Descending",
   "figure": "Val",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-crooked-sky",
   "opera": "The Crooked Sky",
   "figure": "Wilson",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel nennt kein Operngenre"
  },
  {
   "id": "en-our-man-in-havana",
   "opera": "Our Man in Havana",
   "figure": "Dr. Hasselbacher",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-our-man-in-havana",
   "opera": "Our Man in Havana",
   "figure": "Carter",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-chirag-kahan-roshni-kahan",
   "opera": "Chirag Kahan Roshni Kahan",
   "figure": "Maya",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-henderson-the-rain-king",
   "opera": "Henderson the Rain King",
   "figure": "Dahfu",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-kalyana-parisu",
   "opera": "Kalyana Parisu",
   "figure": "Geetha",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel nennt kein Operngenre"
  },
  {
   "id": "en-the-manchurian-candidate",
@@ -2859,121 +2883,127 @@
   "id": "en-portrait-in-black",
   "opera": "Portrait in Black",
   "figure": "Matthew",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-portrait-in-black",
   "opera": "Portrait in Black",
   "figure": "Howard",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-rocco-and-his-brothers",
   "opera": "Rocco and His Brothers",
   "figure": "Nadia",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-marriage-gombrowicz-play",
   "opera": "The Marriage (Gombrowicz play)",
   "figure": "Władzio",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-surayya",
   "opera": "Surayya",
   "figure": "Yasmeen",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
- },
- {
-  "id": "en-the-exterminating-angel",
-  "opera": "The Exterminating Angel",
-  "figure": "Sergio",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
- },
- {
-  "id": "en-the-exterminating-angel",
-  "opera": "The Exterminating Angel",
-  "figure": "Eduardo and Beatriz",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-garden-of-the-finzi-continis",
   "opera": "The Garden of the Finzi-Continis",
   "figure": "Guido",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-garden-of-the-finzi-continis",
   "opera": "The Garden of the Finzi-Continis",
   "figure": "Alberto",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
+ },
+ {
+  "id": "en-the-love-eterne",
+  "opera": "The Love Eterne",
+  "figure": "Yingtai",
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-s-ance-on-a-wet-afternoon",
   "opera": "Séance on a Wet Afternoon",
   "figure": "Arthur",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-naked-kiss",
   "opera": "The Naked Kiss",
   "figure": "Grant",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-royal-hunt-of-the-sun",
   "opera": "The Royal Hunt of the Sun",
   "figure": "Atahualpa",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-tenant-novel",
   "opera": "The Tenant (novel)",
   "figure": "Simone Choule",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-umbrellas-of-cherbourg",
   "opera": "The Umbrellas of Cherbourg",
   "figure": "Élise",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-smile-at-the-foot-of-the-ladder",
   "opera": "The Smile at the Foot of the Ladder",
   "figure": "August",
-  "reason": "Artikel nennt kein Operngenre"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
+ },
+ {
+  "id": "en-arden-must-die",
+  "opera": "Arden Must Die",
+  "figure": "Thomas Arden",
+  "reason": "Komponist unbrauchbar"
+ },
+ {
+  "id": "en-carmen-suite-ballet",
+  "opera": "Carmen Suite (ballet)",
+  "figure": "Carmen",
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-secret-ceremony",
   "opera": "Secret Ceremony",
   "figure": "Cenci",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-secret-ceremony",
   "opera": "Secret Ceremony",
   "figure": "Albert",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-beyond-the-valley-of-the-dolls",
   "opera": "Beyond the Valley of the Dolls",
   "figure": "Lance",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel nennt kein Operngenre"
  },
  {
   "id": "en-he-who-gets-slapped",
   "opera": "He Who Gets Slapped",
   "figure": "Consuelo",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-he-who-gets-slapped",
   "opera": "He Who Gets Slapped",
   "figure": "He",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-owen-wingrave",
@@ -2991,13 +3021,13 @@
   "id": "en-wanted-perfect-mother",
   "opera": "Wanted: Perfect Mother",
   "figure": "Elsa",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-bless-me-ultima",
   "opera": "Bless Me, Ultima",
   "figure": "Ultima",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-pakeezah",
@@ -3009,25 +3039,25 @@
   "id": "en-the-bitter-tears-of-petra-von-kant",
   "opera": "The Bitter Tears of Petra von Kant",
   "figure": "Pierre",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel nennt kein Operngenre"
  },
  {
   "id": "en-the-house-without-a-christmas-tree",
   "opera": "The House Without a Christmas Tree",
   "figure": "Sarah",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel nennt kein Operngenre"
  },
  {
   "id": "en-the-lost-honour-of-katharina-blum",
   "opera": "The Lost Honour of Katharina Blum",
   "figure": "Tötges",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-sholay",
   "opera": "Sholay",
   "figure": "Jai",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-a-bayou-legend",
@@ -3039,19 +3069,19 @@
   "id": "en-alice-sweet-alice",
   "opera": "Alice, Sweet Alice",
   "figure": "Karen",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-discovery-of-slowness",
   "opera": "The Discovery of Slowness",
   "figure": "Franklin",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-witches-novel",
   "opera": "The Witches (novel)",
   "figure": "the Grand High Witch",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-victorine-opera",
@@ -3063,55 +3093,55 @@
   "id": "en-cold-sassy-tree",
   "opera": "Cold Sassy Tree",
   "figure": "Camp Williams",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-cold-sassy-tree",
   "opera": "Cold Sassy Tree",
   "figure": "Rucker",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-hibiscus-town",
   "opera": "Hibiscus Town",
   "figure": "Li Guigui",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-west-pier-play",
   "opera": "West Pier (play)",
   "figure": "Maurice Koch",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-bonfire-of-the-vanities",
   "opera": "The Bonfire of the Vanities",
   "figure": "Arthur",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-qayamat-se-qayamat-tak",
   "opera": "Qayamat Se Qayamat Tak",
   "figure": "Rashmi",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel nennt kein Operngenre"
  },
  {
   "id": "en-qayamat-se-qayamat-tak",
   "opera": "Qayamat Se Qayamat Tak",
   "figure": "Raj",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel nennt kein Operngenre"
  },
  {
   "id": "en-the-love-of-the-nightingale",
   "opera": "The Love of the Nightingale",
   "figure": "Itys",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-carmen-on-ice",
   "opera": "Carmen on Ice",
   "figure": "Carmen",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-tornrak",
@@ -3123,13 +3153,13 @@
   "id": "en-kailan-ka-magiging-akin",
   "opera": "Kailan Ka Magiging Akin",
   "figure": "Shirley",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel nennt kein Operngenre"
  },
  {
   "id": "en-off-track",
   "opera": "Off Track",
   "figure": "Joe",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel nennt kein Operngenre"
  },
  {
   "id": "en-the-death-of-klinghoffer",
@@ -3141,67 +3171,67 @@
   "id": "en-schlafes-bruder",
   "opera": "Schlafes Bruder",
   "figure": "Elias",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-parable-of-the-sower-novel",
   "opera": "Parable of the Sower (novel)",
   "figure": "Keith",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-giver",
   "opera": "The Giver",
   "figure": "Rosemary",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-il-postino-the-postman",
   "opera": "Il Postino: The Postman",
   "figure": "Mario",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-khamoshi-the-musical",
   "opera": "Khamoshi: The Musical",
   "figure": "Sam",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel nennt kein Operngenre"
  },
  {
   "id": "en-orlando-a-biography",
   "opera": "Orlando: A Biography",
   "figure": "Elizabeth",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-cold-mountain-novel",
   "opera": "Cold Mountain (novel)",
   "figure": "Veasey",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-cold-mountain-novel",
   "opera": "Cold Mountain (novel)",
   "figure": "Inman",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-celebration",
   "opera": "The Celebration",
   "figure": "Linda",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-where-angels-fear-to-tread",
   "opera": "Where Angels Fear to Tread",
   "figure": "Lilia Herriton",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-aida-musical",
   "opera": "Aida (musical)",
   "figure": "Mereb",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "kein Opernwerk (Film/Serie)"
  },
  {
   "id": "en-all-about-eve-south-korean-tv-series",
@@ -3219,31 +3249,25 @@
   "id": "en-dancer-in-the-dark",
   "opera": "Dancer in the Dark",
   "figure": "Bill",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
- },
- {
-  "id": "en-carmen-a-hip-hopera",
-  "opera": "Carmen: A Hip Hopera",
-  "figure": "Carmen",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-talk-to-her",
   "opera": "Talk to Her",
   "figure": "Lydia",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-dogville",
   "opera": "Dogville",
   "figure": "Tom",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-oryx-and-crake",
   "opera": "Oryx and Crake",
   "figure": "Crake",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-summer-scent",
@@ -3255,7 +3279,7 @@
   "id": "en-dil-ne-jise-apna-kahaa",
   "opera": "Dil Ne Jise Apna Kahaa",
   "figure": "Pari",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel nennt kein Operngenre"
  },
  {
   "id": "en-joyeux-no-l",
@@ -3273,19 +3297,19 @@
   "id": "en-shalimar-the-clown",
   "opera": "Shalimar the Clown",
   "figure": "Max Ophuls",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-u-carmen-ekhayelitsha",
   "opera": "U-Carmen eKhayelitsha",
   "figure": "Carmen",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel nennt kein Operngenre"
  },
  {
   "id": "en-maging-sino-ka-man-ang-pagbabalik",
   "opera": "Maging Sino Ka Man: Ang Pagbabalik",
   "figure": "Monique",
-  "reason": "Artikel nennt kein Operngenre"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-first-emperor",
@@ -3297,7 +3321,7 @@
   "id": "en-the-miraculous-journey-of-edward-tulane",
   "opera": "The Miraculous Journey of Edward Tulane",
   "figure": "William",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-cabildo-opera",
@@ -3309,13 +3333,13 @@
   "id": "en-carmen-wildhorn-musical",
   "opera": "Carmen (Wildhorn musical)",
   "figure": "Carmen",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-i-ve-loved-you-so-long",
   "opera": "I've Loved You So Long",
   "figure": "Pierre",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-our-american-cousin-opera",
@@ -3327,7 +3351,7 @@
   "id": "en-broken-embraces",
   "opera": "Broken Embraces",
   "figure": "Lena",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-tayong-dalawa",
@@ -3351,13 +3375,25 @@
   "id": "en-the-skin-i-live-in",
   "opera": "The Skin I Live In",
   "figure": "Zeca",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-the-skin-i-live-in",
   "opera": "The Skin I Live In",
   "figure": "Gal",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
+ },
+ {
+  "id": "en-pillai-nila-tv-series",
+  "opera": "Pillai Nila (TV series)",
+  "figure": "Santhosh",
+  "reason": "kein Opernwerk (Film/Serie)"
+ },
+ {
+  "id": "en-valli-tv-series",
+  "opera": "Valli (TV series)",
+  "figure": "Kamala",
+  "reason": "kein Opernwerk (Film/Serie)"
  },
  {
   "id": "en-walang-hanggan-2012-tv-series",
@@ -3387,7 +3423,7 @@
   "id": "en-fearless-defenders",
   "opera": "Fearless Defenders",
   "figure": "Annabelle Riggs",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel nennt kein Operngenre"
  },
  {
   "id": "en-doble-kara",
@@ -3411,7 +3447,7 @@
   "id": "en-tubig-at-langis",
   "opera": "Tubig at Langis",
   "figure": "Jaime",
-  "reason": "Artikel nennt kein Operngenre"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-pusong-ligaw",
@@ -3435,7 +3471,7 @@
   "id": "en-dear-ex",
   "opera": "Dear Ex",
   "figure": "Zheng-yuan",
-  "reason": "Artikel ist kein Opernwerk (Roman/Schauspiel)"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "en-halik-tv-series",
@@ -3450,6 +3486,12 @@
   "reason": "Duplikat (Altbestand)"
  },
  {
+  "id": "en-orson-rehearsed",
+  "opera": "Orson Rehearsed",
+  "figure": "Orson Welles",
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
+ },
+ {
   "id": "en-roja-2018-tv-series",
   "opera": "Roja (2018 TV series)",
   "figure": "Venu",
@@ -3460,6 +3502,12 @@
   "opera": "Last Days (opera)",
   "figure": "Blake",
   "reason": "kein Todes-Stichwort im Zitat"
+ },
+ {
+  "id": "en-sarrasine-opera",
+  "opera": "Sarrasine (opera)",
+  "figure": "Sarrasine",
+  "reason": "Komponist unbrauchbar"
  },
  {
   "id": "en-gettimelam",
@@ -3477,7 +3525,7 @@
   "id": "en-viva-carmen",
   "opera": "Viva Carmen",
   "figure": "Carmen",
-  "reason": "UA-Jahr fehlt/unglaubwuerdig"
+  "reason": "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
  },
  {
   "id": "wald",

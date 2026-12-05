@@ -89,3 +89,31 @@ GENRE = re.compile(
 
 NEG = re.compile(r"^(the |a |an )?(novel|play|film|movie|book|roman|drama|dramma|commedia|"
                  r"tragedia|piece|tv|television|series|serie|serie tv|miniseries)\b", re.I)
+
+
+HEAD_NOUN = re.compile(
+    r"\b(?:is|est|es|è|sono|jest|je|är|er|on|ist|são|é|era|war|fue|fut)\s+"
+    r"(?:a|an|une|un|una|uno|ein|eine|en|ett|um|o|os|as|il|la|le|les)\s+"
+    r"([^.;]{0,80})", re.I)
+NOT_OPERA = {"novella", "novel", "roman", "romance", "ballet", "ballett", "balletto",
+             "play", "film", "movie", "poem", "book", "serie", "series", "tv",
+             "novelle", "romanzo", "novela", "ballet-divertissement"}
+
+
+def first_sentence(text):
+    t = re.sub(r"\s+", " ", text).strip()
+    m = re.search(r"(.{30,320}?[.!?])\s", t)
+    return m.group(1) if m else t[:300]
+
+
+def is_opera(text):
+    """Kopfsubstantiv des ersten Satzes entscheidet, nicht ein Vorkommen von 'opera'."""
+    fs = first_sentence(text)
+    m = HEAD_NOUN.search(fs)
+    if m:
+        words = re.findall(r"[\wÀ-ÿĀ-ž\u0400-\u04FF-]+", m.group(1).lower())
+        if any(w.startswith("oper") for w in words[:4]):
+            return True
+        if any(w in NOT_OPERA or w.startswith("ballet") for w in words[:4]):
+            return False
+    return bool(GENRE.search(fs))

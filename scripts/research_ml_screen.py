@@ -7,7 +7,7 @@ import glob, json, os, re, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from research_parse import plain, plot_body, windows, intro_of  # noqa: E402
-from research_ml_lang import DEATH, GENRE  # noqa: E402
+from research_ml_lang import DEATH, GENRE, is_opera  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ML = os.path.join(ROOT, "data", "research", "ml")
@@ -48,7 +48,7 @@ def main():
             continue
         txt = plain(raw)
         intro = intro_of(txt, 700)
-        if not GENRE.search(intro):
+        if not is_opera(txt):
             stats["no_genre"] += 1
             continue
         pat = DEATH.get(lang)

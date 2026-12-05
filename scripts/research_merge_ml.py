@@ -3,7 +3,7 @@ import glob, json, os, re, sys, collections
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from research_merge import norm, fold, opnorm  # noqa: E402
-from research_ml_lang import DEATH as ML_DEATH, GENRE  # noqa: E402
+from research_ml_lang import DEATH as ML_DEATH, GENRE, is_opera  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ML = os.path.join(ROOT, "data", "research", "ml")
@@ -11,6 +11,21 @@ RESULTS = os.path.join(ML, "results")
 PLAIN = os.path.join(ROOT, "cache", "research", "ml_plain")
 CAUSES = {"mord", "suizid", "hinrichtung", "natur", "unfall", "uebernatuerlich", "unklar"}
 AGES = {"<25", "25-59", "60+", "?"}
+
+
+def clean_composer(c):
+    """Wikitext-/Label-Reste aus Komponistennamen entfernen."""
+    c = str(c or "")
+    c = re.sub(r"<!--.*?-->", "", c, flags=re.S)
+    if "plainlist" in c:
+        parts = [p.strip(" *\t") for p in re.findall(r"\*\s*([^*}{]+)", c)]
+        c = ", ".join(p for p in parts if p)
+    c = re.sub(r"\{\{.*?\}\}", "", c, flags=re.S)
+    c = re.sub(r"^Erste Vertonung von\s+", "", c)
+    c = re.sub(r"\s+", " ", c).strip(" ,;·")
+    return c
+
+TITLE_NEG = re.compile(r"\((film|movie|tv|television|video|aufnahme|recording|album|series|serie|miniseries|play|drama|komödie|komodie|comedy|tragödie|tragedy|musical|ballet)\b", re.I)
 
 
 def main():
@@ -91,7 +106,7 @@ def main():
             if not pat or not re.search(pat, quote + " " + (quote2 or ""), re.I):
                 rej.append({"id": cid, "reason": "kein Todes-Stichwort im Zitat"})
                 continue
-            if not GENRE.search(body[:900]):
+            if not is_opera(body[:1200]):
                 rej.append({"id": cid, "reason": "kein Operngenre im Artikel"})
                 continue
             y = it.get("premiere")
@@ -99,8 +114,12 @@ def main():
                 rej.append({"id": cid, "reason": "UA-Jahr unplausibel"})
                 continue
             composer = it.get("composer") or ""
-            if not composer or len(composer) > 60:
+            composer = clean_composer(composer)
+            if not composer or len(composer) > 60 or any(ch in composer for ch in "{}|<>*"):
                 rej.append({"id": cid, "reason": "Komponist fehlt/uneindeutig"})
+                continue
+            if TITLE_NEG.search(it["opera"]):
+                rej.append({"id": cid, "reason": "kein Opernwerk (Film/Serie)"})
                 continue
             key = (opnorm(it["opera"]), fold(composer.split()[-1]))
             if key in old_names:

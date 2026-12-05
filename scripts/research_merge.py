@@ -46,6 +46,11 @@ OPERA_POS = re.compile(
     r"opéra-comique|opera-comique|masque|serenata|azione teatrale|festa teatrale|"
     r"zarzuela|tonadilla|ballad opera|opera buffa|opera seria|dramma giocoso|"
     r"tragédie en musique|tragedie en musique|comédie-ballet|comedie-ballet)\b", re.I)
+HEAD_NOUN = re.compile(r"\b(?:is|ist|war)\s+(?:an?|eine?|der|die|das)\s+([^.;]{0,80})", re.I)
+NEG_NOUNS = {"novel", "novella", "novelle", "play", "film", "book", "poem", "roman",
+             "romance", "schauspiel", "lustspiel", "trauerspiel", "gedicht",
+             "erzählung", "erzaehlung", "ballet", "ballett", "balletto", "short"}
+
 OPERA_NEG = re.compile(
     r"\b(?:is|ist)\s+(?:an?|eine?|der|die|das)\s+[^.]{0,60}?\b"
     r"(novel|play|film|book|poem|short story|tragicomedy|comedy|roman|schauspiel|"
@@ -79,6 +84,21 @@ def old_corpus():
     rows = [raw[i] for i in man if i in raw]
     rows += json.load(open(os.path.join(ROOT, "data", "cases_csv.json"), encoding="utf-8"))
     return rows
+
+
+def clean_composer(c):
+    """Wikitext-/Label-Reste aus Komponistennamen entfernen."""
+    c = str(c or "")
+    c = re.sub(r"<!--.*?-->", "", c, flags=re.S)
+    if "plainlist" in c:
+        parts = [p.strip(" *\t") for p in re.findall(r"\*\s*([^*}{]+)", c)]
+        c = ", ".join(p for p in parts if p)
+    c = re.sub(r"\{\{.*?\}\}", "", c, flags=re.S)
+    c = re.sub(r"^Erste Vertonung von\s+", "", c)
+    c = re.sub(r"\s+", " ", c).strip(" ,;·")
+    return c
+
+TITLE_NEG = re.compile(r"\((film|movie|tv|television|video|aufnahme|recording|album|series|serie|miniseries|play|drama|komödie|komodie|comedy|tragödie|tragedy|musical|ballet)\b", re.I)
 
 
 def main():
@@ -127,12 +147,13 @@ def main():
             why = None
             if not text:
                 why = "kein Artikeltext"
+            elif (lambda words: (not any(w.startswith("oper") for w in words[:4]))
+                  and any(w in NEG_NOUNS or w.startswith("ballet") for w in words[:4]))(
+                    re.findall(r"[a-zà-ÿäöüß-]+", (HEAD_NOUN.search(first).group(1).lower()
+                                                   if HEAD_NOUN.search(first) else ""))):
+                why = "Artikel ist kein Opernwerk (Roman/Ballett/Schauspiel)"
             elif OPERA_POS.search(first):
                 pass
-            elif re.search(r"\b(novel|play|film|book|poem|short story|tragicomedy|comedy|"
-                           r"tragedy|roman|schauspiel|lustspiel|trauerspiel|gedicht|"
-                           r"erzählung|erzaehlung)\b", first, re.I):
-                why = "Artikel ist kein Opernwerk (Roman/Schauspiel)"
             elif not OPERA_POS.search(intro):
                 why = "Artikel nennt kein Operngenre"
             if why:
@@ -171,11 +192,20 @@ def main():
                 rejects.append({"id": cid, "opera": op["opera"], "figure": fig,
                                 "reason": "Duplikat (Altbestand)"})
                 continue
+            if TITLE_NEG.search(op["opera"]):
+                rejects.append({"id": cid, "opera": op["opera"], "figure": fig,
+                                "reason": "kein Opernwerk (Film/Serie)"})
+                continue
+            _cc = clean_composer(op.get("composer"))
+            if not _cc or len(_cc) > 60 or any(ch in _cc for ch in "{}|<>*"):
+                rejects.append({"id": cid, "opera": op["opera"], "figure": fig,
+                                "reason": "Komponist unbrauchbar"})
+                continue
             age = str(c.get("age", "?")).strip()
             id_counts[cid] = id_counts.get(cid, 0) + 1
             rec = {
                 "id": "res-" + cid + ("" if id_counts[cid] == 1 else "-n%d" % id_counts[cid]),
-                "opera": op["opera"], "composer": op["composer"], "premiere": year,
+                "opera": op["opera"], "composer": clean_composer(op["composer"]), "premiere": year,
                 "figure": fig, "sex": sex, "cause": cause,
                 "detail": re.sub(r"\s+", " ", str(c.get("detail", ""))).strip()[:180] or quote[:120],
                 "age": age if age in AGES else "?",

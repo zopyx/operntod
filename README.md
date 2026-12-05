@@ -1,7 +1,7 @@
 # Operntod – interaktiver Explorer
 
 Wer stirbt in der Oper, woran – und wie verschiebt sich das über die Epochen?
-Dieser Explorer zählt namentliche Todesfälle aus 1.275 Opern, filtert und vergleicht
+Dieser Explorer zählt namentliche Todesfälle aus 1.245 Opern, filtert und vergleicht
 sie nach Epoche, Todesart, Geschlecht und Altersgruppe und belegt **jeden Fall
 mit einem Quellensatz**.
 
@@ -9,17 +9,17 @@ mit einem Quellensatz**.
 
 ## Was drin ist
 
-1.462 Todesfälle aus 1.275 Opern von 720 Komponisten (Uraufführungen 1597–2025).
+1.434 Todesfälle aus 1.245 Opern von 704 Komponisten (Uraufführungen 1597–2025).
 
 | Todesart | Fälle |
 |---|---|
-| Mord / Tötung | 693 |
-| Suizid | 244 |
+| Mord / Tötung | 679 |
+| Suizid | 241 |
 | Unklar / strittig | 197 |
-| Natürlicher Tod | 129 |
-| Hinrichtung | 93 |
+| Natürlicher Tod | 123 |
+| Hinrichtung | 91 |
 | Unfall / Katastrophe | 66 |
-| Übernatürlich | 40 |
+| Übernatürlich | 39 |
 
 Der Datensatz hat **drei Schichten**:
 
@@ -37,21 +37,21 @@ Der Datensatz hat **drei Schichten**:
    englische Opernartikel wurden nach Todesstellen durchsucht, die Fundstellen
    von Subagenten klassifiziert und jedes Zitat maschinell gegen den Artikeltext
    geprüft. 466 Fälle belegen deutschsprachige Artikel, 521 englischsprachige.
-4. **241 Fälle aus 241 weiteren Werken** stammen aus 40 weiteren
+4. **221 Fälle aus 221 weiteren Werken** stammen aus 40 weiteren
    Sprachversionen (it, fr, es, pt, nl, ru, cs, sv, ro, sr, sl, vi, ar, fa …).
    5.525 Werke wurden dort gesichtet, 604 hatten eine belegbare Todesstelle,
-   241 bestanden die Prüfung. Die Zitate stehen in der Originalsprache, die
+   231 bestanden die Prüfung. Die Zitate stehen in der Originalsprache, die
    Beschreibung auf Deutsch.
 
 Von den 154 geprüften Wikipedia-Kandidaten der ersten Schicht wurden 50
 verworfen, weil die Quelle den Tod der Figur nicht belegt. In der dritten
 Schicht wurden 581 der 1.568 eingereichten Fälle verworfen (darunter 311
 Nicht-Opern, 106 Artikel ohne Operngenre, 58 Dubletten, 53 Zitate ohne
-Todes-Stichwort), in der vierten 107 von 348 (63 Dubletten, 33 Zitate ohne
+Todes-Stichwort), in der vierten 127 von 348 (63 Dubletten, 33 Zitate ohne
 Todes-Stichwort). Diese Verwerfungen sind Teil der Methode, nicht ein
 Schönheitsfehler: lieber weniger Fälle als erfundene Belege.
 
-235 Fälle sind als **vor der Handlung** markiert (Figur stirbt in der
+232 Fälle sind als **vor der Handlung** markiert (Figur stirbt in der
 Vorgeschichte, etwa Gianni Schicchis Buoso Donati oder Orfeos Euridice). Sie
 sind in Tabelle und Filter sichtbar gekennzeichnet, weil sie für Fragen nach
 Todesarten auf offener Bühne nicht dasselbe Gewicht haben.
@@ -78,13 +78,13 @@ Todesarten auf offener Bühne nicht dasselbe Gewicht haben.
   Artikeltexts geprüft; Abweichungen fallen raus.
 - **Altersgruppen** werden nur gesetzt, wenn der Text sie hergibt (z. B.
   „fünfzehn Jahre“ bei Cio-Cio-San, die „alte Gräfin“ in *Pique Dame*).
-  Bei 1.440 von 1.462 Fällen ist das Alter nicht bestimmbar – das steht so in
+  Bei 1.412 von 1.434 Fällen ist das Alter nicht bestimmbar – das steht so in
   der Auswertung, statt eine Zahl zu schätzen.
 - **20 Fälle ohne Geschlechtszuordnung** (Gruppenereignisse wie das Massaker
   der Sizilianischen Vesper oder ein Säugling) werden als „ohne Zuordnung“
   geführt und nicht in die Geschlechteranteile eingerechnet.
 - **Der Korpus ist kuratiert, keine Zufallsstichprobe.** Die Epochen sind
-  ungleich besetzt (Romantik 501, Gegenwart 460, Moderne 275, Barock 139, Klassik 87)
+  ungleich besetzt (Romantik 493, Gegenwart 445, Moderne 272, Barock 139, Klassik 85)
   – ein Artefakt der Quellenlage. Epochenvergleiche zeigen Tendenzen innerhalb
   dieses Korpus.
 - **Ein Fall je Werk, höchstens zwei.** Die Volltext-Recherche erfasst pro Oper
@@ -142,12 +142,12 @@ Schicht geht über 40 Sprachversionen:
    (inklusive flektierter Formen), Todes-Stichwort in der Zitatsprache.
 
 Von 5.525 gesichteten Werken blieben 604 mit belegbarer Todesstelle; 348 wurden
-eingereicht, 241 bestanden. Die übrigen scheiterten an fehlendem Operngenre,
+eingereicht, 221 bestanden. Die übrigen scheiterten an fehlendem Operngenre,
 fehlender Todesstelle oder fehlenden Metadaten — nicht an der Prüfung.
 
 ## Was weiter fehlt
 
-Der Korpus steht bei 1.275 Opern. Das Ziel „noch 1.000“ ist aus Wikipedia nicht
+Der Korpus steht bei 1.245 Opern. Das Ziel „noch 1.000“ ist aus Wikipedia nicht
 erreichbar: Nach 2.633 deutschen, 5.655 englischen und 5.525 anderssprachigen
 Artikeln ist der Bestand mit belegbaren Todesstellen ausgeschöpft. Die
 verbleibenden Kandidaten scheitern an der Quelle, nicht an der Prüfung: 2.491

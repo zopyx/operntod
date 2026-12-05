@@ -32,6 +32,14 @@
 "reason": "Figur nicht im Zitat"
 },
 {
+"id": "Q4454177",
+"reason": "kein Operngenre im Artikel"
+},
+{
+"id": "Q3792913",
+"reason": "kein Operngenre im Artikel"
+},
+{
 "id": "Q131010133",
 "reason": "Dublette zum Bestand"
 },
@@ -45,7 +53,11 @@
 },
 {
 "id": "Q16551237",
-"reason": "Dublette zum Bestand"
+"reason": "kein Operngenre im Artikel"
+},
+{
+"id": "Q16551237",
+"reason": "kein Operngenre im Artikel"
 },
 {
 "id": "Q30896982",
@@ -93,7 +105,11 @@
 },
 {
 "id": "Q25409475",
-"reason": "Dublette zum Bestand"
+"reason": "kein Operngenre im Artikel"
+},
+{
+"id": "Q25409475",
+"reason": "kein Operngenre im Artikel"
 },
 {
 "id": "Q3647137",
@@ -137,7 +153,11 @@
 },
 {
 "id": "Q1303004",
-"reason": "Dublette zum Bestand"
+"reason": "kein Operngenre im Artikel"
+},
+{
+"id": "Q1303004",
+"reason": "kein Operngenre im Artikel"
 },
 {
 "id": "Q47012742",
@@ -154,6 +174,10 @@
 {
 "id": "Q16564336",
 "reason": "Dublette zum Bestand"
+},
+{
+"id": "Q738771",
+"reason": "kein Operngenre im Artikel"
 },
 {
 "id": "Q10577514",
@@ -214,6 +238,10 @@
 {
 "id": "Q104518687",
 "reason": "kein Todes-Stichwort im Zitat"
+},
+{
+"id": "Q3820845",
+"reason": "kein Operngenre im Artikel"
 },
 {
 "id": "Q104523360",
@@ -280,24 +308,48 @@
 "reason": "kein Todes-Stichwort im Zitat"
 },
 {
+"id": "Q47487713",
+"reason": "kein Operngenre im Artikel"
+},
+{
+"id": "Q48470548",
+"reason": "kein Operngenre im Artikel"
+},
+{
 "id": "Q15360498",
 "reason": "kein Todes-Stichwort im Zitat"
 },
 {
 "id": "Q3888952",
-"reason": "Dublette zum Bestand"
+"reason": "kein Operngenre im Artikel"
+},
+{
+"id": "Q3888952",
+"reason": "kein Operngenre im Artikel"
 },
 {
 "id": "Q3148551",
-"reason": "Dublette zum Bestand"
+"reason": "kein Operngenre im Artikel"
 },
 {
 "id": "Q3148551",
-"reason": "Dublette zum Bestand"
+"reason": "kein Operngenre im Artikel"
 },
 {
 "id": "Q2249349",
-"reason": "Dublette zum Bestand"
+"reason": "kein Operngenre im Artikel"
+},
+{
+"id": "Q2249349",
+"reason": "kein Operngenre im Artikel"
+},
+{
+"id": "Q25341238",
+"reason": "kein Operngenre im Artikel"
+},
+{
+"id": "Q640054",
+"reason": "kein Operngenre im Artikel"
 },
 {
 "id": "Q7357698",
@@ -325,11 +377,19 @@
 },
 {
 "id": "Q20058223",
-"reason": "Dublette zum Bestand"
+"reason": "kein Operngenre im Artikel"
+},
+{
+"id": "Q20058223",
+"reason": "kein Operngenre im Artikel"
 },
 {
 "id": "Q11276111",
 "reason": "kein Todes-Stichwort im Zitat"
+},
+{
+"id": "Q1056781",
+"reason": "kein Operngenre im Artikel"
 },
 {
 "id": "Q1056781",
@@ -344,6 +404,18 @@
 "reason": "Figur nicht im Zitat"
 },
 {
+"id": "Q1056912",
+"reason": "kein Operngenre im Artikel"
+},
+{
+"id": "Q1056376",
+"reason": "kein Opernwerk (Film/Serie)"
+},
+{
+"id": "Q3887056",
+"reason": "kein Operngenre im Artikel"
+},
+{
 "id": "Q3887056",
 "reason": "kein Todes-Stichwort im Zitat"
 },
@@ -354,6 +426,10 @@
 {
 "id": "Q25393779",
 "reason": "Figur nicht im Zitat"
+},
+{
+"id": "Q3821473",
+"reason": "kein Operngenre im Artikel"
 },
 {
 "id": "Q107226402",
@@ -374,6 +450,10 @@
 {
 "id": "Q5696101",
 "reason": "Dublette zum Bestand"
+},
+{
+"id": "Q348210",
+"reason": "kein Opernwerk (Film/Serie)"
 },
 {
 "id": "Q348210",
