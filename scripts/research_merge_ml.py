@@ -3,7 +3,7 @@ import glob, json, os, re, sys, collections
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from research_merge import norm, fold, opnorm  # noqa: E402
-from research_ml_lang import DEATH as ML_DEATH, GENRE, is_opera  # noqa: E402
+from research_ml_lang import DEATH as ML_DEATH, GENRE, is_opera, genre_of  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ML = os.path.join(ROOT, "data", "research", "ml")
@@ -106,7 +106,7 @@ def main():
             if not pat or not re.search(pat, quote + " " + (quote2 or ""), re.I):
                 rej.append({"id": cid, "reason": "kein Todes-Stichwort im Zitat"})
                 continue
-            if not is_opera(body[:1200]):
+            if not (is_opera(body[:1200]) or genre_of(body[:1200])):
                 rej.append({"id": cid, "reason": "kein Operngenre im Artikel"})
                 continue
             y = it.get("premiere")
@@ -133,7 +133,7 @@ def main():
             id_counts[cid] += 1
             cases.append({
                 "id": "ml-" + cid + ("" if id_counts[cid] == 1 else "-n%d" % id_counts[cid]), "opera": it["opera"], "composer": composer, "premiere": y,
-                "figure": figure, "sex": sex, "cause": cause,
+                "figure": figure, "sex": sex, "cause": cause, "genre": it.get("genre") or genre_of(body[:1200]) or "oper",
                 "detail": (c.get("detail") or "")[:160], "age": age,
                 "vorgeschichte": bool(c.get("vorgeschichte")), "certainty": "belegt",
                 "source": it["source"], "sourceTitle": it["opera"],

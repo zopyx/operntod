@@ -349,7 +349,7 @@
 },
 {
 "id": "Q640054",
-"reason": "kein Operngenre im Artikel"
+"reason": "kein Opernwerk (Film/Serie)"
 },
 {
 "id": "Q7357698",
@@ -533,6 +533,42 @@
 },
 {
 "id": "Q64980307",
+"reason": "kein Todes-Stichwort im Zitat"
+},
+{
+"id": "Q11772535",
+"reason": "kein Todes-Stichwort im Zitat"
+},
+{
+"id": "Q11772535",
+"reason": "Dublette zum Bestand"
+},
+{
+"id": "Q1137065",
+"reason": "Zitat nicht woertlich"
+},
+{
+"id": "Q3208882",
+"reason": "Zitat nicht woertlich"
+},
+{
+"id": "Q5350925",
+"reason": "Dublette zum Bestand"
+},
+{
+"id": "Q2001175",
+"reason": "Zitat nicht woertlich"
+},
+{
+"id": "Q806331",
+"reason": "Zitat nicht woertlich"
+},
+{
+"id": "Q2414478",
+"reason": "kein Todes-Stichwort im Zitat"
+},
+{
+"id": "Q2414478",
 "reason": "kein Todes-Stichwort im Zitat"
 }
 ]

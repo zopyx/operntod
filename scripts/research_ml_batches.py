@@ -37,7 +37,8 @@ def main():
         items.sort(key=lambda r: (r["premiere"], r["id"]))
         json.dump({"batch": n, "items": [
             {"id": r["id"], "opera": r["opera"], "composer": r["composer"], "premiere": r["premiere"],
-             "source": r["source"], "lang": r["sourceLang"], "text": r["text"]} for r in items]},
+             "source": r["source"], "lang": r["sourceLang"], "text": r["text"],
+             "genre": r.get("genre", "oper")} for r in items]},
             open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     man = {"assignments": assign,
            "batches": [{"batch": n, "items": len(v), "first": min(x["id"] for x in v)} for n, v in sorted(by_batch.items())]}

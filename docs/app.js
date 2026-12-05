@@ -5,6 +5,11 @@
   const CASES = D.cases;
   const CAUSES = D.causes;
   const EPOCHS = D.epochs;
+  const GENRES = [
+    { key: "oper", label: "Oper" }, { key: "operette", label: "Operette" },
+    { key: "zarzuela", label: "Zarzuela" }, { key: "singspiel", label: "Singspiel" },
+    { key: "musical", label: "Musical" },
+  ];
   const AGES = D.ages;
 
   /* Eigene Palette: Theaterblut statt Corporate-Blau */
@@ -27,7 +32,7 @@
   const nf = new Intl.NumberFormat("de-DE");
 
   const state = {
-    causes: new Set(), epochs: new Set(), sexes: new Set(), ages: new Set(),
+    causes: new Set(), epochs: new Set(), genres: new Set(), sexes: new Set(), ages: new Set(),
     q: "", composerQ: "", titleQ: "", worksGroup: "alpha", allWorks: false,
     onlySolid: false, sort: "year", dir: 1,
     toYear: null, playing: false, sound: false,
@@ -56,6 +61,7 @@
     if (state.onlySolid && c.certainty !== "belegt") return false;
     if (!o.ignoreYear && state.toYear != null && c.year > state.toYear) return false;
     if (!o.ignoreEpoch && state.epochs.size && !state.epochs.has(c.epoch)) return false;
+    if (state.genres.size && !state.genres.has(c.genre || "oper")) return false;
     if (!o.ignoreCause && state.causes.size && !state.causes.has(c.cause)) return false;
     if (!o.ignoreSex && state.sexes.size && !state.sexes.has(c.sex)) return false;
     if (!o.ignoreAge && state.ages.size && !state.ages.has(c.age)) return false;
@@ -93,6 +99,14 @@
     const ce = counts("epoch");
     const ebox = $("#f-epoch"); ebox.innerHTML = "";
     EPOCHS.forEach((e) => ebox.appendChild(mark(e.label, ce[e.key] || 0, null, state.epochs.has(e.key), () => { toggle(state.epochs, e.key); render(); })));
+
+    const cg = counts("genre");
+    const gbox = $("#f-genre");
+    if (gbox) {
+      gbox.innerHTML = "";
+      GENRES.forEach((g) => gbox.appendChild(mark(g.label, cg[g.key] || 0, null,
+        state.genres.has(g.key), () => { toggle(state.genres, g.key); render(); })));
+    }
 
     const cc = counts("cause");
     const cbox = $("#f-cause"); cbox.innerHTML = "";
@@ -619,6 +633,7 @@
   function syncHash() {
     const p = new URLSearchParams();
     if (state.epochs.size) p.set("e", [...state.epochs].join(","));
+    if (state.genres.size) p.set("g", [...state.genres].join(","));
     if (state.causes.size) p.set("c", [...state.causes].join(","));
     if (state.sexes.size) p.set("s", [...state.sexes].join(","));
     if (state.ages.size) p.set("a", [...state.ages].join(","));
@@ -631,6 +646,7 @@
     if (!location.hash) return;
     const p = new URLSearchParams(location.hash.slice(1));
     (p.get("e") || "").split(",").filter(Boolean).forEach((k) => state.epochs.add(k));
+    (p.get("g") || "").split(",").filter(Boolean).forEach((k) => state.genres.add(k));
     (p.get("c") || "").split(",").filter(Boolean).forEach((k) => state.causes.add(k));
     (p.get("s") || "").split(",").filter(Boolean).forEach((k) => state.sexes.add(k));
     (p.get("a") || "").split(",").filter(Boolean).forEach((k) => state.ages.add(k));
@@ -941,7 +957,7 @@
   }));
   $("#only-solid").addEventListener("change", (e) => { state.onlySolid = e.target.checked; render(); });
   $("#reset").addEventListener("click", () => {
-    state.causes.clear(); state.epochs.clear(); state.sexes.clear(); state.ages.clear();
+    state.causes.clear(); state.epochs.clear(); state.genres.clear(); state.sexes.clear(); state.ages.clear();
     state.q = ""; state.composerQ = ""; state.titleQ = ""; state.onlySolid = false;
     $("#q").value = ""; $("#composer").value = ""; $("#title").value = ""; $("#only-solid").checked = false;
     render();

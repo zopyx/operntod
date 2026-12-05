@@ -85,7 +85,8 @@ DEATH = {
 GENRE = re.compile(
     r"(oper(a|e|y|n|u|ą|ę|ă|ë|s|ní|na|ni|ne)|opéra|ópera|opera|опер|опер[аиуы]|опера|"
     r"オペラ|歌剧|歌劇|오페라|אופרה|اپرا|ओपेरा|օպերա|ოპერა|οπερα|όπερα|operett|opereta|"
-    r"zarzuela|singspiel|muziektheater|أوبرا|اوبرا|اپرا|اوپرا|nhạc kịch|ओपेरा|اوپیرا)", re.I)
+    r"zarzuela|singspiel|muziektheater|musical comedy|musical play|أوبرا|اوبرا|اپرا|اوپرا|"
+    r"nhạc kịch|ओपेरा|اوپیرا)", re.I)
 
 NEG = re.compile(r"^(the |a |an )?(novel|play|film|movie|book|roman|drama|dramma|commedia|"
                  r"tragedia|piece|tv|television|series|serie|serie tv|miniseries)\b", re.I)
@@ -104,6 +105,33 @@ def first_sentence(text):
     t = re.sub(r"\s+", " ", text).strip()
     m = re.search(r"(.{30,320}?[.!?])\s", t)
     return m.group(1) if m else t[:300]
+
+
+GENRE_WORDS = (("operette", r"operett"), ("zarzuela", r"zarzuela"),
+               ("singspiel", r"singspiel"), ("musical", r"musical"))
+
+
+def genre_of(text):
+    """Gattung aus dem Kopfsubstantiv: oper, operette, zarzuela, singspiel, musical."""
+    fs = first_sentence(text)
+    m = HEAD_NOUN.search(fs)
+    head = (m.group(1) if m else fs)[:200].lower()
+    words = re.findall(r"[\wÀ-ÿĀ-ž\u0400-\u04FF-]+", head)
+    head_words = [w for w in words[:3] if w not in ("a", "an", "the", "eine", "ein", "une", "un")]
+    for name, pat in GENRE_WORDS:
+        if name == "musical":
+            if head_words and head_words[0] == "musical":
+                return "musical"
+            continue
+        if any(re.match(pat, w) for w in head_words):
+            return name
+    if is_opera(text):
+        return "oper"
+    low = fs.lower()
+    for name, pat in GENRE_WORDS:
+        if re.search(r"\b" + pat, low):
+            return name
+    return None
 
 
 def is_opera(text):

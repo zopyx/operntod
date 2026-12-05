@@ -1,7 +1,7 @@
 # Operntod – interaktiver Explorer
 
 Wer stirbt in der Oper, woran – und wie verschiebt sich das über die Epochen?
-Dieser Explorer zählt namentliche Todesfälle aus 1.258 Opern, filtert und vergleicht
+Dieser Explorer zählt namentliche Todesfälle aus 1.260 Opern, filtert und vergleicht
 sie nach Epoche, Todesart, Geschlecht und Altersgruppe und belegt **jeden Fall
 mit einem Quellensatz**.
 
@@ -9,7 +9,7 @@ mit einem Quellensatz**.
 
 ## Was drin ist
 
-1.447 Todesfälle aus 1.258 Opern von 713 Komponisten (Uraufführungen 1597–2025).
+1.449 Todesfälle aus 1.260 Opern von 714 Komponisten (Uraufführungen 1597–2025).
 
 | Todesart | Fälle |
 |---|---|
@@ -37,7 +37,7 @@ Der Datensatz hat **drei Schichten**:
    englische Opernartikel wurden nach Todesstellen durchsucht, die Fundstellen
    von Subagenten klassifiziert und jedes Zitat maschinell gegen den Artikeltext
    geprüft. 466 Fälle belegen deutschsprachige Artikel, 521 englischsprachige.
-4. **234 Fälle aus 234 weiteren Werken** stammen aus 40 weiteren
+4. **236 Fälle aus 236 weiteren Werken** stammen aus 40 weiteren
    Sprachversionen (it, fr, es, pt, nl, ru, cs, sv, ro, sr, sl, vi, ar, fa …).
    5.525 Werke wurden dort gesichtet, 604 hatten eine belegbare Todesstelle,
    231 bestanden die Prüfung. Die Zitate stehen in der Originalsprache, die
@@ -47,7 +47,7 @@ Von den 154 geprüften Wikipedia-Kandidaten der ersten Schicht wurden 50
 verworfen, weil die Quelle den Tod der Figur nicht belegt. In der dritten
 Schicht wurden 581 der 1.568 eingereichten Fälle verworfen (darunter 311
 Nicht-Opern, 106 Artikel ohne Operngenre, 58 Dubletten, 53 Zitate ohne
-Todes-Stichwort), in der vierten 134 von 361 (63 Dubletten, 33 Zitate ohne
+Todes-Stichwort), in der vierten 143 von 379 (63 Dubletten, 33 Zitate ohne
 Todes-Stichwort). Diese Verwerfungen sind Teil der Methode, nicht ein
 Schönheitsfehler: lieber weniger Fälle als erfundene Belege.
 
@@ -82,7 +82,7 @@ Todesarten auf offener Bühne nicht dasselbe Gewicht haben.
   Artikeltexts geprüft; Abweichungen fallen raus.
 - **Altersgruppen** werden nur gesetzt, wenn der Text sie hergibt (z. B.
   „fünfzehn Jahre“ bei Cio-Cio-San, die „alte Gräfin“ in *Pique Dame*).
-  Bei 1.425 von 1.447 Fällen ist das Alter nicht bestimmbar – das steht so in
+  Bei 1.427 von 1.449 Fällen ist das Alter nicht bestimmbar – das steht so in
   der Auswertung, statt eine Zahl zu schätzen.
 - **20 Fälle ohne Geschlechtszuordnung** (Gruppenereignisse wie das Massaker
   der Sizilianischen Vesper oder ein Säugling) werden als „ohne Zuordnung“
@@ -146,12 +146,12 @@ Schicht geht über 40 Sprachversionen:
    (inklusive flektierter Formen), Todes-Stichwort in der Zitatsprache.
 
 Von 5.525 gesichteten Werken blieben 604 mit belegbarer Todesstelle; 348 wurden
-eingereicht, 234 bestanden. Die übrigen scheiterten an fehlendem Operngenre,
+eingereicht, 236 bestanden. Die übrigen scheiterten an fehlendem Operngenre,
 fehlender Todesstelle oder fehlenden Metadaten — nicht an der Prüfung.
 
 ## Was weiter fehlt
 
-Der Korpus steht bei 1.258 Opern mit belegtem Tod; das vollständige
+Der Korpus steht bei 1.260 Opern mit belegtem Tod; das vollständige
 Werkverzeichnis umfasst 12.742 Artikel-Werke, davon 5.550 mit Jahr und
 Komponist. Das Ziel „noch 1.000“ ist aus Wikipedia nicht
 erreichbar: Nach 2.633 deutschen, 5.655 englischen und 5.525 anderssprachigen
