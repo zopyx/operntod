@@ -96,6 +96,7 @@ def main():
 
     cases, rejects = [], []
     seen = set()
+    id_counts = {}
     for path in sorted(glob.glob(os.path.join(R, "results", "*.json"))):
         try:
             batch = json.load(open(path, encoding="utf-8"))
@@ -171,8 +172,9 @@ def main():
                                 "reason": "Duplikat (Altbestand)"})
                 continue
             age = str(c.get("age", "?")).strip()
+            id_counts[cid] = id_counts.get(cid, 0) + 1
             rec = {
-                "id": "res-" + cid,
+                "id": "res-" + cid + ("" if id_counts[cid] == 1 else "-n%d" % id_counts[cid]),
                 "opera": op["opera"], "composer": op["composer"], "premiere": year,
                 "figure": fig, "sex": sex, "cause": cause,
                 "detail": re.sub(r"\s+", " ", str(c.get("detail", ""))).strip()[:180] or quote[:120],

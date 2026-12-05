@@ -155,7 +155,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-didone",
+"id": "res-didone-n2",
 "opera": "La Didone",
 "composer": "Francesco Cavalli",
 "year": 1641,
@@ -250,7 +250,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-erismena",
+"id": "res-erismena-n2",
 "opera": "Erismena",
 "composer": "Francesco Cavalli",
 "year": 1655,
@@ -440,7 +440,7 @@ window.OPERNTOD = {
 "evidence2": "Um zumindest im Tode mit Sangaride vereint zu sein, hat Atys sich selbst erstochen"
 },
 {
-"id": "res-atys-lully",
+"id": "res-atys-lully-n2",
 "opera": "Atys (Lully)",
 "composer": "Jean-Baptiste Lully",
 "year": 1676,
@@ -763,7 +763,7 @@ window.OPERNTOD = {
 "evidence2": "Als Anfione erscheint, findet er seine Kinder nur noch tot vor. Vor Schmerz stürzt er sich in seinen Degen."
 },
 {
-"id": "res-niobe-regina-di-tebe",
+"id": "res-niobe-regina-di-tebe-n2",
 "opera": "Niobe, regina di Tebe",
 "composer": "Agostino Steffani",
 "year": 1688,
@@ -934,7 +934,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-en-v-nus-et-adonis",
+"id": "res-en-v-nus-et-adonis-n2",
 "opera": "Vénus et Adonis",
 "composer": "Henri Desmarets",
 "year": 1697,
@@ -1105,7 +1105,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-alcione",
+"id": "res-alcione-n2",
 "opera": "Alcione (Oper)",
 "composer": "Marin Marais",
 "year": 1706,
@@ -1181,7 +1181,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-en-mitridate-eupatore",
+"id": "res-en-mitridate-eupatore-n2",
 "opera": "Mitridate Eupatore",
 "composer": "Girolamo Frigimelica Roberti",
 "year": 1707,
@@ -1561,7 +1561,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-en-polydore",
+"id": "res-en-polydore-n2",
 "opera": "Polydore",
 "composer": "Simon-Joseph Pellegrin",
 "year": 1720,
@@ -2739,7 +2739,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-en-les-f-tes-de-paphos",
+"id": "res-en-les-f-tes-de-paphos-n2",
 "opera": "Les fêtes de Paphos",
 "composer": "Christophe Rousset",
 "year": 1758,
@@ -2777,7 +2777,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-en-hercule-mourant",
+"id": "res-en-hercule-mourant-n2",
 "opera": "Hercule mourant",
 "composer": "Jean-François Marmontel",
 "year": 1761,
@@ -2815,7 +2815,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-en-artaxerxes-opera",
+"id": "res-en-artaxerxes-opera-n2",
 "opera": "Artaxerxes (opera)",
 "composer": "Thomas Arne",
 "year": 1762,
@@ -2986,7 +2986,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-motezuma-de-majo",
+"id": "res-motezuma-de-majo-n2",
 "opera": "Motezuma (de Majo)",
 "composer": "Gian Francesco de Majo",
 "year": 1765,
@@ -3233,7 +3233,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-antigona-traetta",
+"id": "res-antigona-traetta-n2",
 "opera": "Antigona (Traetta)",
 "composer": "Tommaso Traetta",
 "year": 1772,
@@ -3385,7 +3385,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-en-artaserse-myslive-ek",
+"id": "res-en-artaserse-myslive-ek-n2",
 "opera": "Artaserse (Mysliveček)",
 "composer": "Metastasio",
 "year": 1774,
@@ -3442,7 +3442,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-creonte-bortnjanski",
+"id": "res-creonte-bortnjanski-n2",
 "opera": "Creonte (Bortnjanski)",
 "composer": "Dmitri Stepanowitsch Bortnjanski",
 "year": 1776,
@@ -3518,7 +3518,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-en-romeo-und-julie",
+"id": "res-en-romeo-und-julie-n2",
 "opera": "Romeo und Julie",
 "composer": "Georg Benda",
 "year": 1776,
@@ -3670,7 +3670,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-andromaque",
+"id": "res-andromaque-n2",
 "opera": "Andromaque (Oper)",
 "composer": "André-Ernest-Modeste Grétry",
 "year": 1780,
@@ -3708,7 +3708,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-en-atys-piccinni",
+"id": "res-en-atys-piccinni-n2",
 "opera": "Atys (Piccinni)",
 "composer": "Niccolò Piccinni",
 "year": 1780,
@@ -3993,7 +3993,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-en-don-giovanni-tenorio",
+"id": "res-en-don-giovanni-tenorio-n2",
 "opera": "Don Giovanni Tenorio",
 "composer": "Giovanni Bertati",
 "year": 1787,
@@ -4829,7 +4829,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-otello-rossini",
+"id": "res-otello-rossini-n2",
 "opera": "Otello (Rossini)",
 "composer": "Gioachino Rossini",
 "year": 1816,
@@ -5779,7 +5779,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-en-die-r-uberbraut-opera",
+"id": "res-en-die-r-uberbraut-opera-n2",
 "opera": "Die Räuberbraut (opera)",
 "composer": "Ferdinand Ries",
 "year": 1828,
@@ -6045,7 +6045,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-imelda-de-lambertazzi",
+"id": "res-imelda-de-lambertazzi-n2",
 "opera": "Imelda de’ Lambertazzi",
 "composer": "Gaetano Donizetti",
 "year": 1830,
@@ -6064,7 +6064,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-en-la-muette-de-portici",
+"id": "res-en-la-muette-de-portici-n2",
 "opera": "La muette de Portici",
 "composer": "Daniel Auber",
 "year": 1830,
@@ -6140,7 +6140,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-francesca-da-rimini-mercadante",
+"id": "res-francesca-da-rimini-mercadante-n2",
 "opera": "Francesca da Rimini (Mercadante)",
 "composer": "Saverio Mercadante",
 "year": 1831,
@@ -6349,7 +6349,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-ugo-conte-di-parigi",
+"id": "res-ugo-conte-di-parigi-n2",
 "opera": "Ugo, conte di Parigi",
 "composer": "Gaetano Donizetti",
 "year": 1832,
@@ -6368,7 +6368,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-en-caterina-di-guisa",
+"id": "res-en-caterina-di-guisa-n2",
 "opera": "Caterina di Guisa",
 "composer": "Carlo Coccia",
 "year": 1833,
@@ -6919,7 +6919,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-en-giovanna-gray",
+"id": "res-en-giovanna-gray-n2",
 "opera": "Giovanna Gray",
 "composer": "Nicola Vaccai",
 "year": 1836,
@@ -7242,7 +7242,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-maria-de-rudenz",
+"id": "res-maria-de-rudenz-n2",
 "opera": "Maria de Rudenz",
 "composer": "Gaetano Donizetti",
 "year": 1838,
@@ -7299,7 +7299,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-bravo",
+"id": "res-bravo-n2",
 "opera": "Il bravo",
 "composer": "Saverio Mercadante",
 "year": 1839,
@@ -7565,7 +7565,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-en-rienzi",
+"id": "res-en-rienzi-n2",
 "opera": "Rienzi",
 "composer": "Richard Wagner",
 "year": 1842,
@@ -8078,7 +8078,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-hayde-ou-le-secret",
+"id": "res-hayde-ou-le-secret-n2",
 "opera": "Haydée, ou Le secret",
 "composer": "Daniel François Esprit Auber",
 "year": 1847,
@@ -8211,7 +8211,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-macbeth-verdi",
+"id": "res-macbeth-verdi-n2",
 "opera": "Macbeth (Verdi)",
 "composer": "Giuseppe Verdi",
 "year": 1847,
@@ -8781,7 +8781,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-santa-chiara",
+"id": "res-santa-chiara-n2",
 "opera": "Santa Chiara (Oper)",
 "composer": "Herzog Ernst II.",
 "year": 1854,
@@ -9883,7 +9883,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-romo-et-juliette-gounod",
+"id": "res-romo-et-juliette-gounod-n2",
 "opera": "Roméo et Juliette (Gounod)",
 "composer": "Charles Gounod",
 "year": 1867,
@@ -9959,7 +9959,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-en-arshak-ii-opera",
+"id": "res-en-arshak-ii-opera-n2",
 "opera": "Arshak II (opera)",
 "composer": "Tigran Chukhajian",
 "year": 1868,
@@ -10054,7 +10054,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-hamlet-thomas",
+"id": "res-hamlet-thomas-n2",
 "opera": "Hamlet (Thomas)",
 "composer": "Ambroise Thomas",
 "year": 1868,
@@ -10225,7 +10225,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-en-william-ratcliff-cui",
+"id": "res-en-william-ratcliff-cui-n2",
 "opera": "William Ratcliff (Cui)",
 "composer": "César Cui",
 "year": 1869,
@@ -10453,7 +10453,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-steinerne-gast",
+"id": "res-steinerne-gast-n2",
 "opera": "Der steinerne Gast (Oper)",
 "composer": "Alexander Sergejewitsch Dargomyschski",
 "year": 1872,
@@ -10776,7 +10776,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-en-die-maccab-er",
+"id": "res-en-die-maccab-er-n2",
 "opera": "Die Maccabäer",
 "composer": "Anton Rubinstein",
 "year": 1875,
@@ -11118,7 +11118,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-en-drot-og-marsk",
+"id": "res-en-drot-og-marsk-n2",
 "opera": "Drot og marsk",
 "composer": "Christian Richardt",
 "year": 1878,
@@ -11859,7 +11859,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-en-the-bride-of-messina-opera",
+"id": "res-en-the-bride-of-messina-opera-n2",
 "opera": "The Bride of Messina (opera)",
 "composer": "Otakar Hostinský",
 "year": 1884,
@@ -11992,7 +11992,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-en-gwendoline-opera",
+"id": "res-en-gwendoline-opera-n2",
 "opera": "Gwendoline (opera)",
 "composer": "Catulle Mendès",
 "year": 1886,
@@ -12220,7 +12220,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-roi-dys",
+"id": "res-roi-dys-n2",
 "opera": "Le roi d’Ys",
 "composer": "Édouard Lalo",
 "year": 1888,
@@ -12448,7 +12448,7 @@ window.OPERNTOD = {
 "evidence2": "As the funeral of Anna takes place, the grief-stricken Walter falls into a faint on the shores of the river."
 },
 {
-"id": "res-en-loreley-opera",
+"id": "res-en-loreley-opera-n2",
 "opera": "Loreley (opera)",
 "composer": "Alfredo Catalani",
 "year": 1890,
@@ -12676,7 +12676,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-en-la-wally",
+"id": "res-en-la-wally-n2",
 "opera": "La Wally",
 "composer": "Alfredo Catalani",
 "year": 1892,
@@ -12828,7 +12828,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-en-i-medici",
+"id": "res-en-i-medici-n2",
 "opera": "I Medici",
 "composer": "Ruggero Leoncavallo",
 "year": 1893,
@@ -13056,7 +13056,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-en-thora-paa-rimol",
+"id": "res-en-thora-paa-rimol-n2",
 "opera": "Thora paa Rimol",
 "composer": "Hjalmar Borgstrøm",
 "year": 1894,
@@ -13113,7 +13113,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-ghismonda",
+"id": "res-ghismonda-n2",
 "opera": "Ghismonda",
 "composer": "Eugen d’Albert",
 "year": 1895,
@@ -13227,7 +13227,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-montagne-noire",
+"id": "res-montagne-noire-n2",
 "opera": "La montagne noire",
 "composer": "Augusta Holmès",
 "year": 1895,
@@ -13379,7 +13379,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-goplana",
+"id": "res-goplana-n2",
 "opera": "Goplana",
 "composer": "Władysław Żeleński",
 "year": 1896,
@@ -14709,7 +14709,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-en-gloria-opera",
+"id": "res-en-gloria-opera-n2",
 "opera": "Gloria (opera)",
 "composer": "Francesco Cilea",
 "year": 1907,
@@ -14804,7 +14804,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-leyli-va-madschnun",
+"id": "res-leyli-va-madschnun-n2",
 "opera": "Leyli va Madschnun",
 "composer": "Üzeyir Hacıbəyov",
 "year": 1908,
@@ -14899,7 +14899,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-izel",
+"id": "res-izel-n2",
 "opera": "Izeÿl",
 "composer": "Eugen d’Albert",
 "year": 1909,
@@ -15203,7 +15203,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-en-oberst-chabert",
+"id": "res-en-oberst-chabert-n2",
 "opera": "Oberst Chabert",
 "composer": "Hermann Wolfgang von Waltershausen",
 "year": 1912,
@@ -15393,7 +15393,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-en-l-amore-dei-tre-re",
+"id": "res-en-l-amore-dei-tre-re-n2",
 "opera": "L’amore dei tre re",
 "composer": "Italo Montemezzi",
 "year": 1913,
@@ -15412,7 +15412,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-ulenspiegel",
+"id": "res-ulenspiegel-n2",
 "opera": "Ulenspiegel (Oper)",
 "composer": "Walter Braunfels",
 "year": 1913,
@@ -15545,7 +15545,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "csv-francesca-da-rimini",
+"id": "csv-francesca-da-rimini-2",
 "opera": "Francesca da Rimini",
 "composer": "Sergei Rachmaninow",
 "year": 1914,
@@ -15583,7 +15583,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-francesca-da-rimini-zandonai",
+"id": "res-francesca-da-rimini-zandonai-n2",
 "opera": "Francesca da Rimini (Zandonai)",
 "composer": "Riccardo Zandonai",
 "year": 1914,
@@ -15982,7 +15982,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-revolutionshochzeit",
+"id": "res-revolutionshochzeit-n2",
 "opera": "Revolutionshochzeit (Oper)",
 "composer": "Eugen d’Albert",
 "year": 1919,
@@ -16837,7 +16837,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-rka-janek",
+"id": "res-rka-janek-n2",
 "opera": "Šárka (Janáček)",
 "composer": "Leoš Janáček",
 "year": 1925,
@@ -16894,7 +16894,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-golem",
+"id": "res-golem-n2",
 "opera": "Der Golem (Oper)",
 "composer": "Eugen d’Albert",
 "year": 1926,
@@ -17597,7 +17597,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-en-rise-and-fall-of-the-city-of-mahagonny",
+"id": "res-en-rise-and-fall-of-the-city-of-mahagonny-n2",
 "opera": "Rise and Fall of the City of Mahagonny",
 "composer": "Kurt Weill",
 "year": 1930,
@@ -18053,7 +18053,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-en-horia-bretan",
+"id": "res-en-horia-bretan-n2",
 "opera": "Horia (Bretan)",
 "composer": "Nicolae Bretan",
 "year": 1937,
@@ -18091,7 +18091,7 @@ window.OPERNTOD = {
 "evidence2": "Horia and Cloșca are taken to be executed and the curtain falls."
 },
 {
-"id": "res-en-koroghlu-opera",
+"id": "res-en-koroghlu-opera-n2",
 "opera": "Koroghlu (opera)",
 "composer": "Uzeyir Hajibeyov",
 "year": 1937,
@@ -18205,7 +18205,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-en-riders-to-the-sea-opera",
+"id": "res-en-riders-to-the-sea-opera-n2",
 "opera": "Riders to the Sea (opera)",
 "composer": "Ralph Vaughan Williams",
 "year": 1937,
@@ -18870,7 +18870,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-down-in-the-valley",
+"id": "res-down-in-the-valley-n2",
 "opera": "Down in the Valley (Oper)",
 "composer": "Kurt Weill",
 "year": 1948,
@@ -19421,7 +19421,7 @@ window.OPERNTOD = {
 "evidence2": "Hardy brings the news of Nelson's death to Emma."
 },
 {
-"id": "res-en-the-saint-of-bleecker-street",
+"id": "res-en-the-saint-of-bleecker-street-n2",
 "opera": "The Saint of Bleecker Street",
 "composer": "Gian Carlo Menotti",
 "year": 1954,
@@ -19535,7 +19535,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-en-troilus-and-cressida-opera",
+"id": "res-en-troilus-and-cressida-opera-n2",
 "opera": "Troilus and Cressida (opera)",
 "composer": "William Walton",
 "year": 1954,
@@ -20219,7 +20219,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-en-english-eccentrics-opera",
+"id": "res-en-english-eccentrics-opera-n2",
 "opera": "English Eccentrics (opera)",
 "composer": "Malcolm Williamson",
 "year": 1964,
@@ -20333,7 +20333,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-en-clitennestra",
+"id": "res-en-clitennestra-n2",
 "opera": "Clitennestra",
 "composer": "Ildebrando Pizzetti",
 "year": 1965,
@@ -20390,7 +20390,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-en-inside-the-forbidden-city",
+"id": "res-en-inside-the-forbidden-city-n2",
 "opera": "Inside the Forbidden City",
 "composer": "Joseph Koo",
 "year": 1965,
@@ -20979,7 +20979,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-en-the-duchess-of-malfi-opera",
+"id": "res-en-the-duchess-of-malfi-opera-n2",
 "opera": "The Duchess of Malfi (opera)",
 "composer": "John Webster",
 "year": 1971,
@@ -21131,7 +21131,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-en-beatrix-cenci",
+"id": "res-en-beatrix-cenci-n2",
 "opera": "Beatrix Cenci",
 "composer": "Alberto Ginastera",
 "year": 1973,
@@ -21283,7 +21283,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-en-the-last-temptations",
+"id": "res-en-the-last-temptations-n2",
 "opera": "The Last Temptations",
 "composer": "Joonas Kokkonen",
 "year": 1975,
@@ -21397,7 +21397,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-splju-dancoju",
+"id": "res-splju-dancoju-n2",
 "opera": "Spēlēju, dancoju",
 "composer": "Imants Kalniņš",
 "year": 1977,
@@ -21416,7 +21416,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-ice-break",
+"id": "res-ice-break-n2",
 "opera": "The Ice Break",
 "composer": "Michael Tippett",
 "year": 1977,
@@ -21834,7 +21834,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-en-juno-and-avos-opera",
+"id": "res-en-juno-and-avos-opera-n2",
 "opera": "Juno and Avos (opera)",
 "composer": "Alexey Rybnikov",
 "year": 1981,
@@ -22119,7 +22119,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-en-la-loba-negra",
+"id": "res-en-la-loba-negra-n2",
 "opera": "La Loba Negra",
 "composer": "Felix Hidalgo",
 "year": 1984,
@@ -22404,7 +22404,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-en-the-mask-of-orpheus",
+"id": "res-en-the-mask-of-orpheus-n2",
 "opera": "The Mask of Orpheus",
 "composer": "Harrison Birtwistle",
 "year": 1986,
@@ -22575,7 +22575,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-bremer-freiheit",
+"id": "res-bremer-freiheit-n2",
 "opera": "Bremer Freiheit (Oper)",
 "composer": "Adriana Hölszky",
 "year": 1988,
@@ -22708,7 +22708,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-en-miss-saigon",
+"id": "res-en-miss-saigon-n2",
 "opera": "Miss Saigon",
 "composer": "Giacomo Puccini",
 "year": 1989,
@@ -22936,7 +22936,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-ubu-rex",
+"id": "res-ubu-rex-n2",
 "opera": "Ubu Rex",
 "composer": "Krzysztof Penderecki",
 "year": 1991,
@@ -23069,7 +23069,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-argenore",
+"id": "res-argenore-n2",
 "opera": "Argenore",
 "composer": "Wilhelmine von Bayreuth",
 "year": 1993,
@@ -23088,7 +23088,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-en-blond-eckbert",
+"id": "res-en-blond-eckbert-n2",
 "opera": "Blond Eckbert",
 "composer": "Judith Weir",
 "year": 1993,
@@ -23202,7 +23202,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-cyrano-beeson",
+"id": "res-cyrano-beeson-n2",
 "opera": "Cyrano (Beeson)",
 "composer": "Jack Beeson",
 "year": 1994,
@@ -23240,7 +23240,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-en-lolita-opera",
+"id": "res-en-lolita-opera-n2",
 "opera": "Lolita (opera)",
 "composer": "Rodion Shchedrin",
 "year": 1994,
@@ -23506,7 +23506,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-en-the-picture-of-dorian-gray-opera",
+"id": "res-en-the-picture-of-dorian-gray-opera-n2",
 "opera": "The Picture of Dorian Gray (opera)",
 "composer": "Lowell Liebermann",
 "year": 1996,
@@ -23620,7 +23620,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-en-clara-opera",
+"id": "res-en-clara-opera-n2",
 "opera": "Clara (opera)",
 "composer": "Hans Gefors",
 "year": 1998,
@@ -23905,7 +23905,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-kuningas-lear",
+"id": "res-kuningas-lear-n2",
 "opera": "Kuningas Lear",
 "composer": "Aulis Sallinen",
 "year": 2000,
@@ -24038,7 +24038,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-en-iron-road-opera",
+"id": "res-en-iron-road-opera-n2",
 "opera": "Iron Road (opera)",
 "composer": "Mark Brownell",
 "year": 2001,
@@ -24266,7 +24266,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-ainadamar",
+"id": "res-ainadamar-n2",
 "opera": "Ainadamar",
 "composer": "Osvaldo Golijov",
 "year": 2003,
@@ -24285,7 +24285,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-jour-de-gloire",
+"id": "res-jour-de-gloire-n2",
 "opera": "Jour de gloire",
 "composer": "",
 "year": 2003,
@@ -24722,7 +24722,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-en-cyrano-dichiera",
+"id": "res-en-cyrano-dichiera-n2",
 "opera": "Cyrano (DiChiera)",
 "composer": "David DiChiera",
 "year": 2007,
@@ -24798,7 +24798,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-en-karabakhname",
+"id": "res-en-karabakhname-n2",
 "opera": "Karabakhname",
 "composer": "Franghiz Ali-Zadeh",
 "year": 2007,
@@ -24931,7 +24931,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-richter-und-sein-henker",
+"id": "res-richter-und-sein-henker-n2",
 "opera": "Der Richter und sein Henker (Oper)",
 "composer": "Franz Hummel",
 "year": 2008,
@@ -25026,7 +25026,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-hamlet-jost",
+"id": "res-hamlet-jost-n2",
 "opera": "Hamlet (Jost)",
 "composer": "Christian Jost",
 "year": 2009,
@@ -25254,7 +25254,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-medea-reimann",
+"id": "res-medea-reimann-n2",
 "opera": "Medea (Reimann)",
 "composer": "Aribert Reimann",
 "year": 2010,
@@ -25558,7 +25558,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-solaris-glanert",
+"id": "res-solaris-glanert-n2",
 "opera": "Solaris (Glanert)",
 "composer": "Detlev Glanert",
 "year": 2012,
@@ -25596,7 +25596,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-orphan",
+"id": "res-orphan-n2",
 "opera": "The Orphan",
 "composer": "Jeffrey Ching",
 "year": 2012,
@@ -25900,7 +25900,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-lutuo-xingzi",
+"id": "res-lutuo-xingzi-n2",
 "opera": "Luòtuo Xiángzi (Oper)",
 "composer": "Guo Wenjing",
 "year": 2014,
@@ -26261,7 +26261,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-lombre-de-venceslao",
+"id": "res-lombre-de-venceslao-n2",
 "opera": "L’ombre de Venceslao",
 "composer": "Martin Matalon",
 "year": 2016,
@@ -26356,7 +26356,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-south-pole",
+"id": "res-south-pole-n2",
 "opera": "South Pole (Oper)",
 "composer": "Miroslav Srnka",
 "year": 2016,
@@ -26451,7 +26451,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-hamlet-dean",
+"id": "res-hamlet-dean-n2",
 "opera": "Hamlet (Dean)",
 "composer": "Brett Dean",
 "year": 2017,
@@ -26793,7 +26793,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-en-troy-opera",
+"id": "res-en-troy-opera-n2",
 "opera": "Troy (opera)",
 "composer": "Bujor Hoinic",
 "year": 2018,
@@ -26888,7 +26888,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-frankenstein-grey",
+"id": "res-frankenstein-grey-n2",
 "opera": "Frankenstein (Grey)",
 "composer": "Mark Grey",
 "year": 2019,
@@ -26964,7 +26964,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-schade-dass-sie-eine-hure-war",
+"id": "res-schade-dass-sie-eine-hure-war-n2",
 "opera": "Schade, dass sie eine Hure war (Oper)",
 "composer": "Anno Schreier",
 "year": 2019,
@@ -27249,7 +27249,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-lgende-de-tristan",
+"id": "res-lgende-de-tristan-n2",
 "opera": "La légende de Tristan",
 "composer": "Charles Tournemire",
 "year": 2022,
@@ -27382,7 +27382,7 @@ window.OPERNTOD = {
 "evidence2": null
 },
 {
-"id": "res-en-a-thousand-splendid-suns-opera",
+"id": "res-en-a-thousand-splendid-suns-opera-n2",
 "opera": "A Thousand Splendid Suns (opera)",
 "composer": "Khaled Hosseini",
 "year": 2023,

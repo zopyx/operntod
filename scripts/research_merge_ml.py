@@ -34,6 +34,7 @@ def main():
 
     cases, rej = [], []
     seen_ids = collections.Counter()
+    id_counts = collections.Counter()
     files = sorted(glob.glob(os.path.join(RESULTS, "ml_batch_*.json")))
     missing = {}
     for p in files:
@@ -110,8 +111,9 @@ def main():
             sex = c.get("sex") if c.get("sex") in ("m", "w", "x") else "x"
             old_names.add(key)
             seen_ids[cid] += 1
+            id_counts[cid] += 1
             cases.append({
-                "id": "ml-" + cid, "opera": it["opera"], "composer": composer, "premiere": y,
+                "id": "ml-" + cid + ("" if id_counts[cid] == 1 else "-n%d" % id_counts[cid]), "opera": it["opera"], "composer": composer, "premiere": y,
                 "figure": figure, "sex": sex, "cause": cause,
                 "detail": (c.get("detail") or "")[:160], "age": age,
                 "vorgeschichte": bool(c.get("vorgeschichte")), "certainty": "belegt",

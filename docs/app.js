@@ -8,26 +8,27 @@
   const AGES = D.ages;
 
   /* Eigene Palette: Theaterblut statt Corporate-Blau */
+  /* Farben kommen aus CSS-Variablen — so wechseln sie mit dem Theme. */
   const CC = {
-    mord: "#b3181f",
-    suizid: "#6b4a8f",
-    hinrichtung: "#b8863b",
-    natur: "#4e8c74",
-    unfall: "#3f7fa8",
-    uebernatuerlich: "#7d6f58",
-    unklar: "#5d564c",
+    mord: "var(--c-mord)",
+    suizid: "var(--c-suizid)",
+    hinrichtung: "var(--c-hinrichtung)",
+    natur: "var(--c-natur)",
+    unfall: "var(--c-unfall)",
+    uebernatuerlich: "var(--c-uebernatuerlich)",
+    unklar: "var(--c-unklar)",
   };
   const color = (k) => CC[k] || CAUSES[k] && CAUSES[k].color || "#666";
   const SEXES = [
-    { key: "w", label: "weiblich", color: "#b4657a", skull: "☠" },
-    { key: "m", label: "männlich", color: "#6d88ab", skull: "☠" },
-    { key: "x", label: "ohne Zuordnung", color: "#6f6555", skull: "☠" },
+    { key: "w", label: "weiblich", color: "var(--s-w)", skull: "☠" },
+    { key: "m", label: "männlich", color: "var(--s-m)", skull: "☠" },
+    { key: "x", label: "ohne Zuordnung", color: "var(--s-x)", skull: "☠" },
   ];
   const nf = new Intl.NumberFormat("de-DE");
 
   const state = {
     causes: new Set(), epochs: new Set(), sexes: new Set(), ages: new Set(),
-    q: "", composerQ: "", worksGroup: "alpha",
+    q: "", composerQ: "", titleQ: "", worksGroup: "alpha",
     onlySolid: false, sort: "year", dir: 1,
     toYear: null, playing: false, sound: false,
   };
@@ -63,6 +64,7 @@
       if (!hay.includes(state.q)) return false;
     }
     if (!o.ignoreComposer && state.composerQ && !c.composer.toLowerCase().includes(state.composerQ)) return false;
+    if (!o.ignoreTitle && state.titleQ && !c.opera.toLowerCase().includes(state.titleQ)) return false;
     return true;
   }
   const filtered = (o) => CASES.filter((c) => match(c, o));
@@ -111,8 +113,9 @@
   }
 
   function buildComposerList() {
+    const base = filtered({ ignoreComposer: true, ignoreTitle: true });
     const cnt = new Map(), ops = new Map();
-    filtered({ ignoreComposer: true }).forEach((c) => {
+    base.forEach((c) => {
       cnt.set(c.composer, (cnt.get(c.composer) || 0) + 1);
       if (!ops.has(c.composer)) ops.set(c.composer, new Set());
       ops.get(c.composer).add(c.opera);
@@ -129,10 +132,35 @@
     list.innerHTML = "";
     list.appendChild(frag);
     $("#composer-clear").hidden = !state.composerQ;
-    const hit = names.filter((n) => n.toLowerCase().includes(state.composerQ));
-    $("#composer-hint").textContent = state.composerQ
-      ? (hit.length ? hit.length + " Komponist" + (hit.length === 1 ? "" : "en") + " in der Auswahl" : "kein Komponist passt")
-      : "Tippen filtert, die Vorschläge zählen die Fälle.";
+
+    /* Titel-Vorschläge: Operntitel mit Komponist und Jahr als Zusatz */
+    const byTitle = new Map();
+    filtered({ ignoreTitle: true }).forEach((c) => {
+      if (!byTitle.has(c.opera)) byTitle.set(c.opera, { composer: c.composer, year: c.year, n: 0 });
+      byTitle.get(c.opera).n += 1;
+    });
+    const titles = Array.from(byTitle.keys()).sort((a, b) => a.localeCompare(b, "de"));
+    const tfrag = document.createDocumentFragment();
+    titles.forEach((t) => {
+      const v = byTitle.get(t);
+      const o = document.createElement("option");
+      o.value = t;
+      o.label = v.composer + " · " + v.year;
+      tfrag.appendChild(o);
+    });
+    const tlist = $("#title-list");
+    tlist.innerHTML = "";
+    tlist.appendChild(tfrag);
+    $("#title-clear").hidden = !state.titleQ;
+
+    const hitC = names.filter((n) => n.toLowerCase().includes(state.composerQ));
+    const hitT = titles.filter((n) => n.toLowerCase().includes(state.titleQ));
+    const parts = [];
+    if (state.composerQ) parts.push(hitC.length + " Komponist" + (hitC.length === 1 ? "" : "en"));
+    if (state.titleQ) parts.push(hitT.length + " Titel");
+    $("#composer-hint").textContent = parts.length
+      ? parts.join(" · ") + " in der Auswahl"
+      : "Titel und Komponist filtern Register und Werke. Vorschläge zählen die Fälle.";
   }
 
   /* ---------- Werke-Übersicht ---------- */
@@ -784,6 +812,25 @@
     syncHash();
   }
 
+  /* ---------- Hell/Dunkel ---------- */
+  const themeBtn = $("#theme");
+  const themeNow = () => document.documentElement.getAttribute("data-theme") === "light" ? "light" : "dark";
+  function paintTheme() {
+    if (!themeBtn) return;
+    const t = themeNow();
+    themeBtn.setAttribute("aria-pressed", t === "light" ? "true" : "false");
+    themeBtn.setAttribute("aria-label", t === "light" ? "Zu dunkel wechseln" : "Zu hell wechseln");
+    const lbl = themeBtn.querySelector(".lbl");
+    if (lbl) lbl.textContent = t === "light" ? "Dunkel" : "Hell";
+  }
+  paintTheme();
+  if (themeBtn) themeBtn.addEventListener("click", () => {
+    const next = themeNow() === "light" ? "dark" : "light";
+    document.documentElement.setAttribute("data-theme", next);
+    try { localStorage.setItem("operntod-theme", next); } catch (e) {}
+    paintTheme();
+  });
+
   /* ---------- Events ---------- */
   let qt;
   $("#q").addEventListener("input", (e) => {
@@ -801,6 +848,16 @@
     $("#composer").value = ""; state.composerQ = ""; render();
     $("#composer").focus();
   });
+  let tt;
+  $("#title").addEventListener("input", (e) => {
+    clearTimeout(tt);
+    const v = e.target.value.trim().toLowerCase();
+    tt = setTimeout(() => { state.titleQ = v; render(); }, 140);
+  });
+  $("#title-clear").addEventListener("click", () => {
+    $("#title").value = ""; state.titleQ = ""; render();
+    $("#title").focus();
+  });
   $$("#works-group button").forEach((b) => b.addEventListener("click", () => {
     state.worksGroup = b.dataset.g;
     $$("#works-group button").forEach((o) => o.classList.toggle("on", o === b));
@@ -809,8 +866,8 @@
   $("#only-solid").addEventListener("change", (e) => { state.onlySolid = e.target.checked; render(); });
   $("#reset").addEventListener("click", () => {
     state.causes.clear(); state.epochs.clear(); state.sexes.clear(); state.ages.clear();
-    state.q = ""; state.composerQ = ""; state.onlySolid = false;
-    $("#q").value = ""; $("#composer").value = ""; $("#only-solid").checked = false;
+    state.q = ""; state.composerQ = ""; state.titleQ = ""; state.onlySolid = false;
+    $("#q").value = ""; $("#composer").value = ""; $("#title").value = ""; $("#only-solid").checked = false;
     render();
   });
   $$("#sortbar button").forEach((b) => b.addEventListener("click", () => {

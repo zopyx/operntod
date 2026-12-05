@@ -115,6 +115,16 @@ for c in ml_cases:
         "evidence": c["evidence"], "evidence2": c.get("evidence2"),
     })
 
+# IDs eindeutig machen (gleiche Titel in verschiedenen Schichten)
+_id_seen = {}
+for c in out:
+    i = c["id"]
+    if i in _id_seen:
+        _id_seen[i] += 1
+        c["id"] = "%s-%d" % (i, _id_seen[i])
+    else:
+        _id_seen[i] = 1
+
 out.sort(key=lambda c: (c["year"], c["opera"]))
 research_rejects = 0
 rej_path = os.path.join(ROOT, "data", "research", "rejects.json")

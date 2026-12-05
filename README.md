@@ -56,6 +56,18 @@ Vorgeschichte, etwa Gianni Schicchis Buoso Donati oder Orfeos Euridice). Sie
 sind in Tabelle und Filter sichtbar gekennzeichnet, weil sie für Fragen nach
 Todesarten auf offener Bühne nicht dasselbe Gewicht haben.
 
+## Oberfläche
+
+- **Hell/Dunkel** über den Schalter in der Kopfzeile. Die Wahl liegt in
+  `localStorage`, ohne Wahl entscheidet `prefers-color-scheme`; die Farben sind
+  CSS-Variablen, damit auch die Grafiken mitwechseln.
+- **Suche nach Titel und Komponist** im Filterband: beide Felder filtern
+  Register und Werke-Verzeichnis gleichzeitig, die Vorschlagslisten zeigen
+  Fallzahlen bzw. Komponist und Uraufführungsjahr.
+- **Werke-Verzeichnis** unterhalb der Statistik: jede Oper mit Jahr, Komponist,
+  Zahl der Toten und farbigen Todesarten, sortierbar alphabetisch, nach
+  Komponist oder Jahrzehnt; ein Klick öffnet den Fall.
+
 ## Belastbarkeit und Grenzen
 
 - **Jeder Fall hat einen Belegsatz plus Quellen-URL.** In der Wikipedia-Schicht

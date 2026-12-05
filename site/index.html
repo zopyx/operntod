@@ -6,7 +6,10 @@
 <title>OPERNTOD — Register der Ableben auf der Bühne</title>
 <meta name="description" content="1.462 Todesfälle aus 1.275 Opern, mit Quelle. Ein morbides Register: wer stirbt, woran, wann — und wie belastbar das ist.">
 <meta name="robots" content="noindex,nofollow">
-<meta name="color-scheme" content="dark">
+<meta name="color-scheme" content="dark light">
+<script>(function(){try{var t=localStorage.getItem("operntod-theme");
+if(t!=="light"&&t!=="dark"){t=window.matchMedia&&matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";}
+document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
 <link rel="canonical" href="https://www.operntod.de/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -27,6 +30,10 @@
       <span>Nr. 1 · Einzelstück</span>
       <span id="gen">—</span>
       <span>Preis: ein Leben</span>
+      <button id="theme" class="theme-btn" type="button" aria-pressed="false"
+              title="Zwischen hell und dunkel wechseln">
+        <span class="ic" aria-hidden="true">◐</span><span class="lbl">Hell</span>
+      </button>
     </div>
     <p class="kicker">Register der Ableben auf der Bühne</p>
     <h1>Operntod</h1>
@@ -65,14 +72,20 @@
           <div class="marks" id="f-age"></div>
         </div>
         <div class="fcell">
-          <h3>Komponist</h3>
+          <h3>Werk</h3>
           <div class="cbox">
-            <input id="composer" type="search" list="composer-list" placeholder="Name tippen …"
+            <input id="title" type="search" list="title-list" placeholder="Titel …"
+                   autocomplete="off" aria-label="Nach Operntitel filtern">
+            <datalist id="title-list"></datalist>
+            <button id="title-clear" class="ghost" type="button" aria-label="Titelfilter löschen" hidden>×</button>
+          </div>
+          <div class="cbox tight">
+            <input id="composer" type="search" list="composer-list" placeholder="Komponist …"
                    autocomplete="off" aria-label="Nach Komponist filtern">
             <datalist id="composer-list"></datalist>
             <button id="composer-clear" class="ghost" type="button" aria-label="Komponistfilter löschen" hidden>×</button>
           </div>
-          <p class="hint" id="composer-hint">Tippen filtert, die Vorschläge zählen die Fälle.</p>
+          <p class="hint" id="composer-hint">Titel und Komponist filtern Register und Werke. Vorschläge zählen die Fälle.</p>
         </div>
         <div class="fcell wide">
           <h3>Suche im Register</h3>
