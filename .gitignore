@@ -22,3 +22,6 @@ data/research/ml/batches.json
 data/research/ml/results/
 data/research/ml/excerpts_ml.jsonl
 data/research/ml/wd_meta.json
+
+data/research/catalog_wd.json
+data/research/catalog_composers.json
