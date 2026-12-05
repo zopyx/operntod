@@ -67,6 +67,10 @@ Todesarten auf offener Bühne nicht dasselbe Gewicht haben.
 - **Werke-Verzeichnis** unterhalb der Statistik: jede Oper mit Jahr, Komponist,
   Zahl der Toten und farbigen Todesarten, sortierbar alphabetisch, nach
   Komponist oder Jahrzehnt; ein Klick öffnet den Fall.
+- **Vollständiges Verzeichnis**: Umschalter „alle Werke“ lädt `catalog.js` nach
+  und zeigt alle 12.742 Opern, die in den 40 Sprachversionen einen Artikel
+  haben — auch die 11.491 ohne belegten Todesfall. Sie sind blass und nicht
+  klickbar; die Zahl der Fälle bleibt an die Belegprüfung gebunden.
 
 ## Belastbarkeit und Grenzen
 
@@ -147,7 +151,9 @@ fehlender Todesstelle oder fehlenden Metadaten — nicht an der Prüfung.
 
 ## Was weiter fehlt
 
-Der Korpus steht bei 1.258 Opern. Das Ziel „noch 1.000“ ist aus Wikipedia nicht
+Der Korpus steht bei 1.258 Opern mit belegtem Tod; das vollständige
+Werkverzeichnis umfasst 12.742 Artikel-Werke, davon 5.550 mit Jahr und
+Komponist. Das Ziel „noch 1.000“ ist aus Wikipedia nicht
 erreichbar: Nach 2.633 deutschen, 5.655 englischen und 5.525 anderssprachigen
 Artikeln ist der Bestand mit belegbaren Todesstellen ausgeschöpft. Die
 verbleibenden Kandidaten scheitern an der Quelle, nicht an der Prüfung: 2.491
@@ -196,9 +202,11 @@ scripts/research_ml_lang.py     Todesvokabular und Genre-Muster je Sprache
 scripts/research_ml_screen.py   Screening + Excerpts der Sprachschicht
 scripts/research_ml_batches.py  Batches der Sprachschicht
 scripts/research_merge_ml.py    Prüfung -> cases_ml.json
+scripts/build_catalog.py        baut site/catalog.js (alle Werke, Wikidata-Metadaten)
 scripts/build_data.py           baut site/data.js + docs/ und gibt den Qualitätsreport aus
 scripts/serve.py                lokaler Server (127.0.0.1:8787)
 site/                           Quelle: index.html, style.css, app.js
+site/catalog.js                 vollständiges Werkverzeichnis (12.742 Werke, ~1,8 MB, lazy)
 docs/                           veröffentlichter Build (GitHub Pages)
 ```
 
@@ -207,6 +215,8 @@ docs/                           veröffentlichter Build (GitHub Pages)
 ```bash
 python3 scripts/resolve_manual.py
 python3 scripts/research_merge.py
+python3 scripts/research_merge_ml.py
+python3 scripts/build_catalog.py
 python3 scripts/build_data.py
 python3 scripts/serve.py        # http://127.0.0.1:8787/
 ```

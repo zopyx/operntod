@@ -162,8 +162,10 @@ with open(os.path.join(ROOT, "site", "data.js"), "w", encoding="utf-8") as f:
 import shutil
 docs = os.path.join(ROOT, "docs")
 os.makedirs(docs, exist_ok=True)
-for f in ("index.html", "style.css", "app.js", "data.js"):
-    shutil.copy2(os.path.join(ROOT, "site", f), os.path.join(docs, f))
+for f in ("index.html", "style.css", "app.js", "data.js", "catalog.js"):
+    src = os.path.join(ROOT, "site", f)
+    if os.path.exists(src):
+        shutil.copy2(src, os.path.join(docs, f))
 print("docs/ aktualisiert")
 
 print(f"Fälle: {len(out)} | Opern: {payload['stats']['operas']} | Komponisten: {payload['stats']['composers']}")

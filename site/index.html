@@ -173,9 +173,13 @@ document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
     <div class="wrap">
       <div class="band-head">
         <h2>Die Werke</h2>
-        <p>Jede Oper der Auswahl mit ihren Toten — alphabetisch, nach Komponist oder nach Jahrzehnt. Ein Klick auf die Zeile öffnet den ersten Fall.</p>
+        <p>Jede Oper mit ihren Toten — alphabetisch, nach Komponist oder nach Jahrzehnt. Umschaltbar auf das vollständige Verzeichnis aller Werke mit Artikel; ein Klick auf eine Zeile mit Todesfall öffnet den Fall.</p>
       </div>
       <div class="works-bar">
+        <div class="seg" id="works-scope" role="group" aria-label="Umfang des Verzeichnisses">
+          <button type="button" data-s="cases" class="on">nur mit Todesfall</button>
+          <button type="button" data-s="all">alle Werke</button>
+        </div>
         <div class="seg" id="works-group" role="group" aria-label="Gruppierung der Werke">
           <button type="button" data-g="composer">nach Komponist</button>
           <button type="button" data-g="decade">nach Jahrzehnt</button>

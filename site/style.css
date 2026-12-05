@@ -479,3 +479,7 @@ footer .links a:hover{color:var(--blood2)}
 .cbox.tight{margin-top:6px}
 
 .fcell.wide .cbox{max-width:560px}
+
+.wrow.bare{cursor:default}
+.wrow.bare:hover,.wrow.bare:focus-visible{background:none;color:var(--bone2)}
+.wrow.bare .wt em{color:var(--bone3)}

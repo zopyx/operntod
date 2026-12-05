@@ -28,7 +28,7 @@
 
   const state = {
     causes: new Set(), epochs: new Set(), sexes: new Set(), ages: new Set(),
-    q: "", composerQ: "", titleQ: "", worksGroup: "alpha",
+    q: "", composerQ: "", titleQ: "", worksGroup: "alpha", allWorks: false,
     onlySolid: false, sort: "year", dir: 1,
     toYear: null, playing: false, sound: false,
   };
@@ -164,20 +164,64 @@
   }
 
   /* ---------- Werke-Übersicht ---------- */
-  function renderWorks() {
-    const f = filtered();
+  const EPOCH_BOUNDS = [[1750, "barock"], [1800, "klassik"], [1900, "romantik"], [1950, "moderne"], [9999, "gegenwart"]];
+  function epochOf(y) {
+    for (let i = 0; i < EPOCH_BOUNDS.length; i++) if (y < EPOCH_BOUNDS[i][0]) return EPOCH_BOUNDS[i][1];
+    return "gegenwart";
+  }
+  let caseByOpera = null;
+  function caseIndex() {
+    if (!caseByOpera) {
+      caseByOpera = new Map();
+      CASES.forEach((c) => { if (!caseByOpera.has(c.opera)) caseByOpera.set(c.opera, c); });
+    }
+    return caseByOpera;
+  }
+
+  function worksFromCases() {
     const byOpera = new Map();
-    f.forEach((c) => {
+    filtered().forEach((c) => {
       let w = byOpera.get(c.opera);
-      if (!w) { w = { opera: c.opera, composer: c.composer, year: c.year, cases: [] }; byOpera.set(c.opera, w); }
-      w.cases.push(c);
+      if (!w) { w = { opera: c.opera, composer: c.composer, year: c.year, n: 0, ids: [], causes: [] }; byOpera.set(c.opera, w); }
+      w.n += 1;
+      w.ids.push(c.id);
+      w.causes.push(c.cause);
     });
-    const works = Array.from(byOpera.values());
+    return Array.from(byOpera.values());
+  }
+
+  function worksFromCatalog() {
+    const W = (window.OPERNTOD_CATALOG && window.OPERNTOD_CATALOG.works) || [];
+    const idx = caseIndex();
+    const out = [];
+    for (let i = 0; i < W.length; i++) {
+      const w = W[i];
+      if (state.q) {
+        const hay = (w.t + " " + (w.c || "")).toLowerCase();
+        if (!hay.includes(state.q)) continue;
+      }
+      if (state.titleQ && !w.t.toLowerCase().includes(state.titleQ)) continue;
+      if (state.composerQ && !(w.c || "").toLowerCase().includes(state.composerQ)) continue;
+      if (state.epochs.size) {
+        if (!w.y || !state.epochs.has(epochOf(w.y))) continue;
+      }
+      if (state.toYear != null && w.y && w.y > state.toYear) continue;
+      if (state.onlySolid && !w.d) continue;
+      const c = w.d ? idx.get(w.t) : null;
+      out.push({ opera: w.t, composer: w.c || "", year: w.y || 0, n: w.d || 0,
+                 ids: [], causes: c ? [c.cause] : [] });
+    }
+    return out;
+  }
+
+  function renderWorks() {
+    const works = state.allWorks ? worksFromCatalog() : worksFromCases();
+    const total = state.allWorks ? (((window.OPERNTOD_CATALOG || {}).works || []).length) : 0;
     const g = state.worksGroup;
     const strip = (t) => t.replace(/^(la|le|il|lo|gli|i|the|das|die|der|les|l’|l')\s+/i, "");
-    const groupOf = (w) => g === "composer" ? w.composer
-      : g === "decade" ? (Math.floor(w.year / 10) * 10) + "er"
-      : (strip(w.opera).replace(/^[^\p{L}]+/u, "")[0] || "?").toUpperCase();
+    const groupOf = (w) => g === "composer" ? (w.composer || "ohne Zuordnung")
+      : g === "decade" ? (w.year ? (Math.floor(w.year / 10) * 10) + "er" : "ohne Jahr")
+      : ((strip(w.opera).replace(/^[^\p{L}]+/u, "")[0] || "?").toUpperCase());
 
     const groups = new Map();
     works.forEach((w) => {
@@ -187,7 +231,12 @@
     });
     const keys = Array.from(groups.keys());
     if (g === "composer") keys.sort((a, b) => sortName(a).localeCompare(sortName(b), "de") || a.localeCompare(b, "de"));
-    else if (g === "decade") keys.sort((a, b) => parseInt(a, 10) - parseInt(b, 10));
+    else if (g === "decade") keys.sort((a, b) => {
+      const na = parseInt(a, 10), nb = parseInt(b, 10);
+      if (isNaN(na)) return 1;
+      if (isNaN(nb)) return -1;
+      return na - nb;
+    });
     else keys.sort((a, b) => a.localeCompare(b, "de"));
 
     const box = $("#works");
@@ -195,36 +244,42 @@
     keys.forEach((k) => {
       const cmp = g === "alpha"
         ? (a, b) => a.opera.localeCompare(b.opera, "de")
-        : (a, b) => a.year - b.year || a.opera.localeCompare(b.opera, "de");
+        : (a, b) => (a.year || 9999) - (b.year || 9999) || a.opera.localeCompare(b.opera, "de");
       const list = groups.get(k).sort(cmp);
       const sec = el("section", "wgroup");
       const h = el("h3");
       h.appendChild(document.createTextNode(k));
-      const deaths = list.reduce((n, w) => n + w.cases.length, 0);
-      h.appendChild(el("span", null, list.length + (list.length === 1 ? " Werk" : " Werke") + " · " + deaths + (deaths === 1 ? " Toter" : " Tote")));
+      const deaths = list.reduce((n, w) => n + w.n, 0);
+      h.appendChild(el("span", null, list.length + (list.length === 1 ? " Werk" : " Werke") +
+        (deaths ? " · " + deaths + (deaths === 1 ? " Toter" : " Tote") : "")));
       sec.appendChild(h);
 
       const ul = el("ul", "wlist");
       list.forEach((w) => {
         const li = el("li");
-        const row = el("button", "wrow");
-        row.type = "button";
-        row.setAttribute("aria-label", w.opera + " von " + w.composer + " — Fall öffnen");
-        row.appendChild(el("span", "wy", String(w.year)));
+        const clickable = w.n > 0;
+        const row = el(clickable ? "button" : "div", "wrow" + (clickable ? "" : " bare"));
+        if (clickable) {
+          row.type = "button";
+          row.setAttribute("aria-label", w.opera + (w.composer ? " von " + w.composer : "") + " — Fall öffnen");
+        }
+        row.appendChild(el("span", "wy", w.year ? String(w.year) : "–"));
         const t = el("span", "wt");
         t.appendChild(el("em", null, w.opera));
         row.appendChild(t);
         row.appendChild(el("span", "wcomp", w.composer));
-        row.appendChild(el("span", "wcnt", String(w.cases.length)));
+        row.appendChild(el("span", "wcnt", clickable ? String(w.n) : "·"));
         const dots = el("span", "wdots");
-        w.cases.forEach((c) => {
+        w.causes.forEach((k2) => {
           const d = el("i");
-          d.style.background = color(c.cause);
-          d.title = c.figure + " — " + ((CAUSES[c.cause] && (CAUSES[c.cause].short || CAUSES[c.cause].label)) || c.cause);
+          d.style.background = color(k2);
           dots.appendChild(d);
         });
         row.appendChild(dots);
-        row.addEventListener("click", () => openCase(w.cases[0].id));
+        if (clickable) row.addEventListener("click", () => {
+          const cid = w.ids[0] || ((caseIndex().get(w.opera) || {}).id);
+          if (cid) openCase(cid);
+        });
         li.appendChild(row);
         ul.appendChild(li);
       });
@@ -234,8 +289,14 @@
     box.className = "works by-" + g;
     box.innerHTML = "";
     box.appendChild(frag);
-    $("#works-sub").textContent = nf.format(works.length) + " Opern · " + nf.format(f.length) +
-      " Fälle · " + nf.format(groups.size) + " Gruppen";
+    if (state.allWorks) {
+      const withD = works.reduce((n, w) => n + (w.n ? 1 : 0), 0);
+      $("#works-sub").textContent = nf.format(works.length) + " von " + nf.format(total) +
+        " Werken · " + nf.format(withD) + " mit Todesfall";
+    } else {
+      $("#works-sub").textContent = nf.format(works.length) + " Opern · " + nf.format(filtered().length) +
+        " Fälle · " + nf.format(groups.size) + " Gruppen";
+    }
   }
 
   /* ---------- Kennzahlen ---------- */
@@ -858,6 +919,21 @@
     $("#title").value = ""; state.titleQ = ""; render();
     $("#title").focus();
   });
+  function ensureCatalog(cb) {
+    if (window.OPERNTOD_CATALOG) return cb();
+    const st = $("#works-sub");
+    if (st) st.textContent = "Werkverzeichnis wird geladen …";
+    const sc = document.createElement("script");
+    sc.src = "catalog.js";
+    sc.onload = () => cb();
+    sc.onerror = () => { if (st) st.textContent = "Werkverzeichnis konnte nicht geladen werden."; };
+    document.head.appendChild(sc);
+  }
+  $$("#works-scope button").forEach((b) => b.addEventListener("click", () => {
+    $$("#works-scope button").forEach((o) => o.classList.toggle("on", o === b));
+    if (b.dataset.s === "all") { state.allWorks = true; ensureCatalog(() => renderWorks()); }
+    else { state.allWorks = false; renderWorks(); }
+  }));
   $$("#works-group button").forEach((b) => b.addEventListener("click", () => {
     state.worksGroup = b.dataset.g;
     $$("#works-group button").forEach((o) => o.classList.toggle("on", o === b));
