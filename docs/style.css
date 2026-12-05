@@ -477,3 +477,5 @@ footer .links a:hover{color:var(--blood2)}
 .topline{gap:16px}
 @media (max-width:520px){.theme-btn span.lbl{display:none}}
 .cbox.tight{margin-top:6px}
+
+.fcell.wide .cbox{max-width:560px}
