@@ -123,6 +123,13 @@ def composer_labels(cqs, claims):
     return labels
 
 
+TITLE_SUFFIX = re.compile(r"\s*\((oper|opera|opéra|ópera|opera lirica|lirica|opern)\)\s*$", re.I)
+
+
+def clean_title(t):
+    return TITLE_SUFFIX.sub("", str(t or "")).strip()
+
+
 def norm(s):
     s = re.sub(r"\s*\((oper|opera|opern|opéra|opera lirica)\)\s*$", "", s or "", flags=re.I)
     s = s.replace("’", "'").replace("‘", "'").replace("´", "'")
@@ -249,7 +256,7 @@ def main():
 
     rows = []
     for q, w in works.items():
-        rows.append({"q": q, "t": w["t"], "c": w["c"], "y": w["y"], "l": w["l"], "u": w["u"],
+        rows.append({"q": q, "t": clean_title(w["t"]), "c": w["c"], "y": w["y"], "l": w["l"], "u": w["u"],
                      "d": deaths.get(q, 0)})
     rows.sort(key=lambda r: (r["t"].lower(), r["y"]))
     json.dump(rows, open(os.path.join(R, "catalog.json"), "w", encoding="utf-8"), ensure_ascii=False)

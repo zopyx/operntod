@@ -4,6 +4,13 @@ from collections import Counter
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
+TITLE_SUFFIX = re.compile(r"\s*\((oper|opera|opéra|ópera|opera lirica|lirica|opern)\)\s*$", re.I)
+
+
+def clean_title(t):
+    return TITLE_SUFFIX.sub("", str(t or "")).strip()
+
+
 CAUSES = {
     "mord": {"label": "Mord / Tötung", "short": "Mord", "color": "#c2503f"},
     "suizid": {"label": "Suizid", "short": "Suizid", "color": "#9a6fb0"},
@@ -57,7 +64,7 @@ for cid, ev in man.items():
         continue
     y = int(c["premiere"])
     out.append({
-        "id": cid, "opera": c["opera"], "composer": c["composer"], "year": y,
+        "id": cid, "opera": clean_title(c["opera"]), "composer": c["composer"], "year": y,
         "epoch": epoch_of(y), "figure": c["figure"], "sex": c["sex"],
         "cause": c["cause"] if c["cause"] in CAUSES else "unklar",
         "detail": c["detail"], "age": c["age"] if dict(AGES).get(c["age"]) else "?",
@@ -73,7 +80,7 @@ csv_rows = json.load(open(os.path.join(ROOT, "data", "cases_csv.json"), encoding
 for c in csv_rows:
     y = int(c["premiere"])
     out.append({
-        "id": c["id"], "opera": c["opera"], "composer": c["composer"], "year": y,
+        "id": c["id"], "opera": clean_title(c["opera"]), "composer": c["composer"], "year": y,
         "epoch": epoch_of(y), "figure": c["figure"], "sex": c["sex"],
         "cause": c["cause"] if c["cause"] in CAUSES else "unklar",
         "detail": c["detail"], "age": "?", "certainty": c["certainty"],
@@ -89,7 +96,7 @@ research = json.load(open(research_path, encoding="utf-8")) if os.path.exists(re
 for c in research:
     y = int(c["premiere"])
     out.append({
-        "id": c["id"], "opera": c["opera"], "composer": c["composer"], "year": y,
+        "id": c["id"], "opera": clean_title(c["opera"]), "composer": c["composer"], "year": y,
         "epoch": epoch_of(y), "figure": c["figure"], "sex": c["sex"],
         "cause": c["cause"] if c["cause"] in CAUSES else "unklar",
         "detail": c["detail"], "age": c["age"] if dict(AGES).get(c["age"]) else "?",
@@ -106,7 +113,7 @@ ml_cases = json.load(open(ml_path, encoding="utf-8")) if os.path.exists(ml_path)
 for c in ml_cases:
     y = int(c["premiere"])
     out.append({
-        "id": c["id"], "opera": c["opera"], "composer": c["composer"], "year": y,
+        "id": c["id"], "opera": clean_title(c["opera"]), "composer": c["composer"], "year": y,
         "epoch": epoch_of(y), "figure": c["figure"], "sex": c["sex"],
         "cause": c["cause"] if c["cause"] in CAUSES else "unklar",
         "detail": c["detail"], "age": c["age"] if dict(AGES).get(c["age"]) else "?",
