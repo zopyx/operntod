@@ -8,6 +8,10 @@ PLOT_EXTRA = (r"intrigue|argument|argumento|sinopse|resumen|sipnosis|historia|st
               r"storyline|нәфис|plot")
 
 DEATH = {
+    "en": r"\b(dies|died|dying|death|dead|kill(s|ed)?|murder(s|ed)?|stab(s|bed)?|poison(s|ed)?|"
+          r"drown(s|ed)?|suicide|hang(s|ed)?|slain|slays|corpse|perish(es|ed)?|"
+          r"takes his own life|takes her own life|ends her life|ends his life|"
+          r"shot|executed|beheaded|buried alive|funeral pyre)\b",
     "it": r"muore|muoiono|mor[ìi]|morte|uccide|ucciso|uccisa|assassin\w*|suicid\w*|avvelena\w*|"
           r"giustiziat\w*|impiccat\w*|anneg\w*|trapass\w*|perisce|per[ìi]|cade morto|si toglie la vita|"
           r"colpito a morte|ferito mortalmente",

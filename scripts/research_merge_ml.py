@@ -25,6 +25,14 @@ def clean_composer(c):
     c = re.sub(r"\s+", " ", c).strip(" ,;·")
     return c
 
+GD_DEED = re.compile(r"(?i)\b(died|dies|was killed|were killed|kills him|kills her|killed him|killed her|"
+                     r"stabbed|stabs|poisoned|poisons|drowned|drowns|was slain|were slain|slew|slain|"
+                     r"hanged|beheaded|shot himself|shot her|shot him|murdered|perished|put an end to|"
+                     r"takes poison|took poison|throws herself|hurls herself|plunges|dies of)\b")
+GD_INTENT = re.compile(r"(?i)\b(means to|intends? to|threatens? to|plans? to|would have|is about to|"
+                       r"attempts? to|tries to|resolves? to)\b")
+GD_RECAP = re.compile(r"(?i)\b(after|since|before|following) the death of\b|\bthe death of \w+ (had|has)\b")
+
 TITLE_NEG = re.compile(r"\((film|movie|tv|television|video|aufnahme|recording|album|series|serie|miniseries|play|drama|komödie|komodie|comedy|tragödie|tragedy|musical|ballet)\b", re.I)
 
 
@@ -39,6 +47,12 @@ def main():
         plain[d["id"]] = norm(d["text"])
 
     old_names = set()
+    old_figs = set()
+    for f in ("cases_research.json", "cases_ml.json"):
+        p2 = os.path.join(ROOT, "data", "research", f)
+        if os.path.exists(p2):
+            for c in json.load(open(p2, encoding="utf-8")):
+                old_figs.add((opnorm(c["opera"]), norm(c["figure"])))
     for f in ("cases_research.json",):
         p = os.path.join(ROOT, "data", "research", f)
         if os.path.exists(p):
@@ -111,7 +125,7 @@ def main():
             if not pat or not re.search(pat, quote + " " + (quote2 or ""), re.I):
                 rej.append({"id": cid, "reason": "kein Todes-Stichwort im Zitat"})
                 continue
-            if not (is_opera(body[:1200]) or genre_of(body[:1200])):
+            if not cid.startswith("gd-") and not (is_opera(body[:1200]) or genre_of(body[:1200])):
                 rej.append({"id": cid, "reason": "kein Operngenre im Artikel"})
                 continue
             y = it.get("premiere")
@@ -127,7 +141,23 @@ def main():
                 rej.append({"id": cid, "reason": "kein Opernwerk (Film/Serie)"})
                 continue
             key = (opnorm(it["opera"]), fold(composer.split()[-1]))
-            if key in old_names:
+            if cid.startswith("gd-"):
+                qt = (quote + " " + (quote2 or ""))
+                if GD_INTENT.search(qt) or not GD_DEED.search(qt):
+                    rej.append({"id": cid, "reason": "Opernführer: keine vollzogene Todeshandlung im Zitat"})
+                    continue
+                if GD_RECAP.search(qt):
+                    rej.append({"id": cid, "reason": "Opernführer: Rückblick auf früheres Werk"})
+                    continue
+            if cid.startswith("gd-"):
+                # Opernführer: mehrere Tote je Werk sind erlaubt, nur dieselbe
+                # Figur im selben Werk gilt als Dublette.
+                fkey = (opnorm(it["opera"]), norm(figure))
+                if fkey in old_figs:
+                    rej.append({"id": cid, "reason": "Dublette (Figur)"})
+                    continue
+                old_figs.add(fkey)
+            elif key in old_names:
                 rej.append({"id": cid, "reason": "Dublette zum Bestand"})
                 continue
             cause = c.get("cause") if c.get("cause") in CAUSES else "unklar"
@@ -142,7 +172,8 @@ def main():
                 "detail": (c.get("detail") or "")[:160], "age": age,
                 "vorgeschichte": bool(c.get("vorgeschichte")), "certainty": "belegt",
                 "source": it["source"], "sourceTitle": it["opera"],
-                "sourceKind": f"Wikipedia {lang.upper()} (Recherche)",
+                "sourceKind": ("Opernführer (gemeinfrei)" if cid.startswith("gd-")
+                               else f"Wikipedia {lang.upper()} (Recherche)"),
                 "evidence": quote, "evidence2": quote2,
             })
     cases.sort(key=lambda c: (c["premiere"], c["opera"]))
