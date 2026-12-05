@@ -2,7 +2,7 @@
 
 Wer stirbt in der Oper, woran – und wie verschiebt sich das über die Epochen?
 Dieser Explorer zählt namentliche Todesfälle aus 1.260 Opern, filtert und vergleicht
-sie nach Epoche, Todesart, Geschlecht und Altersgruppe und belegt **jeden Fall
+sie nach Epoche, Todesart, Gattung, Geschlecht und Altersgruppe und belegt **jeden Fall
 mit einem Quellensatz**.
 
 **Live:** https://zopyx.github.io/operntod/
@@ -64,6 +64,10 @@ Todesarten auf offener Bühne nicht dasselbe Gewicht haben.
 - **Suche nach Titel und Komponist** im Filterband: beide Felder filtern
   Register und Werke-Verzeichnis gleichzeitig, die Vorschlagslisten zeigen
   Fallzahlen bzw. Komponist und Uraufführungsjahr.
+- **Gattungsfilter**: Oper, Operette, Zarzuela, Singspiel, Musical. Bislang
+  ist genau ein Operettenfall belegt — Operetten und Musicals lassen selten
+  namentliche Figuren sterben; die Gattungserweiterung (1.800 Artikel aus
+  Operetten- und Musical-Kategorien) brachte nur zwei Fälle.
 - **Werke-Verzeichnis** unterhalb der Statistik: jede Oper mit Jahr, Komponist,
   Zahl der Toten und farbigen Todesarten, sortierbar alphabetisch, nach
   Komponist oder Jahrzehnt; ein Klick öffnet den Fall.
