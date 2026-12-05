@@ -99,6 +99,22 @@ for c in research:
         "evidence": c["evidence"], "evidence2": c.get("evidence2"),
     })
 
+# Vierte Schicht: mehrsprachige Volltext-Recherche (it/fr/es/nl/ru/cs/…)
+ml_path = os.path.join(ROOT, "data", "research", "cases_ml.json")
+ml_cases = json.load(open(ml_path, encoding="utf-8")) if os.path.exists(ml_path) else []
+for c in ml_cases:
+    y = int(c["premiere"])
+    out.append({
+        "id": c["id"], "opera": c["opera"], "composer": c["composer"], "year": y,
+        "epoch": epoch_of(y), "figure": c["figure"], "sex": c["sex"],
+        "cause": c["cause"] if c["cause"] in CAUSES else "unklar",
+        "detail": c["detail"], "age": c["age"] if dict(AGES).get(c["age"]) else "?",
+        "certainty": c["certainty"], "vorgeschichte": c.get("vorgeschichte", False),
+        "source": c["source"], "sourceTitle": c["sourceTitle"],
+        "sourceKind": c.get("sourceKind", "Wikipedia (Recherche)"),
+        "evidence": c["evidence"], "evidence2": c.get("evidence2"),
+    })
+
 out.sort(key=lambda c: (c["year"], c["opera"]))
 research_rejects = 0
 rej_path = os.path.join(ROOT, "data", "research", "rejects.json")
@@ -111,13 +127,18 @@ payload = {
     "stats": {"cases": len(out), "operas": len({c["opera"] for c in out}),
               "composers": len({c["composer"] for c in out}),
               "first": min(c["year"] for c in out), "last": max(c["year"] for c in out),
-              "screened": len(raw) + len(csv_rows) + len(research),
+              "screened": len(raw) + len(csv_rows) + len(research) + len(ml_cases),
+              "articlesScreened": 2633 + 5655 + 5525,
               "dropped": (len(raw) - sum(1 for cid in man if cid in raw and man[cid]["sentences"])),
               "vorgeschichte": sum(1 for c in out if c["vorgeschichte"]),
               "csvCases": len(csv_rows),
               "researchCases": len(research),
               "researchOperas": len({c["opera"] for c in research}),
               "researchDropped": research_rejects,
+              "mlCases": len(ml_cases),
+              "mlOperas": len({c["opera"] for c in ml_cases}),
+              "mlDropped": (len(json.load(open(os.path.join(ROOT, "data", "research", "rejects_ml.json"), encoding="utf-8")))
+                            if os.path.exists(os.path.join(ROOT, "data", "research", "rejects_ml.json")) else 0),
               "ageUnknown": sum(1 for c in out if c["age"] == "?"),
               "certainty_flagged": sum(1 for c in out if c["certainty"] != "belegt"),
               "epochCounts": dict(Counter(c["epoch"] for c in out))},

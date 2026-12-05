@@ -19,7 +19,11 @@ DEATH = re.compile(
     r"leblos|sterbend|ums leben|bringt sich um|geht in den tod|stürzt sich|"
     r"sinkt tot|bricht tot|fällt tot)\b", re.I)
 PLOT = re.compile(r"(handlung|plot|synopsis|inhalt|story|dramma|azione|trama|"
-                  r"zusammenfassung|beschreibung|libretto|vorgeschichte)", re.I)
+                  r"zusammenfassung|beschreibung|libretto|vorgeschichte|"
+                  r"intrigue|argument|argumento|sinopse|resumen|sipnosis|historia|storia|"
+                  r"intreccio|soggetto|argomento|inhoud|verhaal|samenvatting|сюжет|фабула|"
+                  r"fabuła|děj|obsah|handling|juoni|onella|עלילה|konu|özet|resumo|sinossi|"
+                  r"storyline|synops|saram|peripezie)", re.I)
 
 
 def load_wikitext(path):

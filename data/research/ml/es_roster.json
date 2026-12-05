@@ -1,0 +1,962 @@
+[
+{
+"title": "Abufar (Carafa)",
+"qid": "Q123562020",
+"url": "https://es.wikipedia.org/wiki/Abufar_(Carafa)"
+},
+{
+"title": "Actéon (Auber)",
+"qid": "Q2823795",
+"url": "https://es.wikipedia.org/wiki/Act%C3%A9on_(Auber)"
+},
+{
+"title": "Alberich",
+"qid": "Q1257886",
+"url": "https://es.wikipedia.org/wiki/Alberich"
+},
+{
+"title": "Alicia (ópera)",
+"qid": "Q5668708",
+"url": "https://es.wikipedia.org/wiki/Alicia_(%C3%B3pera)"
+},
+{
+"title": "Alzira (Manfroce)",
+"qid": "Q118347483",
+"url": "https://es.wikipedia.org/wiki/Alzira_(Manfroce)"
+},
+{
+"title": "Amaya (ópera)",
+"qid": "Q5695546",
+"url": "https://es.wikipedia.org/wiki/Amaya_(%C3%B3pera)"
+},
+{
+"title": "Anacleto Morones",
+"qid": "Q2838448",
+"url": "https://es.wikipedia.org/wiki/Anacleto_Morones"
+},
+{
+"title": "Andrómaca (Martín y Soler)",
+"qid": "Q5676285",
+"url": "https://es.wikipedia.org/wiki/Andr%C3%B3maca_(Mart%C3%ADn_y_Soler)"
+},
+{
+"title": "Anita (ópera)",
+"qid": "Q5696101",
+"url": "https://es.wikipedia.org/wiki/Anita_(%C3%B3pera)"
+},
+{
+"title": "Antonieta, un ángel caído",
+"qid": "Q5697617",
+"url": "https://es.wikipedia.org/wiki/Antonieta,_un_%C3%A1ngel_ca%C3%ADdo"
+},
+{
+"title": "Artajerjes (Bishop)",
+"qid": "Q5706499",
+"url": "https://es.wikipedia.org/wiki/Artajerjes_(Bishop)"
+},
+{
+"title": "Artajerjes (Broschi)",
+"qid": "Q5706508",
+"url": "https://es.wikipedia.org/wiki/Artajerjes_(Broschi)"
+},
+{
+"title": "Artajerjes (Giordani)",
+"qid": "Q5706525",
+"url": "https://es.wikipedia.org/wiki/Artajerjes_(Giordani)"
+},
+{
+"title": "Artajerjes (Maggiore)",
+"qid": "Q5706547",
+"url": "https://es.wikipedia.org/wiki/Artajerjes_(Maggiore)"
+},
+{
+"title": "Artajerjes (Vento)",
+"qid": "Q5645467",
+"url": "https://es.wikipedia.org/wiki/Artajerjes_(Vento)"
+},
+{
+"title": "Artajerjes (Zannetti)",
+"qid": "Q5645485",
+"url": "https://es.wikipedia.org/wiki/Artajerjes_(Zannetti)"
+},
+{
+"title": "Aréthuse",
+"qid": "Q2866196",
+"url": "https://es.wikipedia.org/wiki/Ar%C3%A9thuse"
+},
+{
+"title": "Atilio Régulo (Cimarosa)",
+"qid": "Q5710831",
+"url": "https://es.wikipedia.org/wiki/Atilio_R%C3%A9gulo_(Cimarosa)"
+},
+{
+"title": "Banditenstreiche",
+"qid": "Q269041",
+"url": "https://es.wikipedia.org/wiki/Banditenstreiche"
+},
+{
+"title": "Caribe (ópera)",
+"qid": "Q20948815",
+"url": "https://es.wikipedia.org/wiki/Caribe_(%C3%B3pera)"
+},
+{
+"title": "Catón en Útica (Antonelli)",
+"qid": "Q5758851",
+"url": "https://es.wikipedia.org/wiki/Cat%C3%B3n_en_%C3%9Atica_(Antonelli)"
+},
+{
+"title": "Catón en Útica (Ottani)",
+"qid": "Q5758866",
+"url": "https://es.wikipedia.org/wiki/Cat%C3%B3n_en_%C3%9Atica_(Ottani)"
+},
+{
+"title": "Chiara di Rosemberg",
+"qid": "Q47518948",
+"url": "https://es.wikipedia.org/wiki/Chiara_di_Rosemberg"
+},
+{
+"title": "Citlali",
+"qid": "Q5770478",
+"url": "https://es.wikipedia.org/wiki/Citlali"
+},
+{
+"title": "Colombo (ópera)",
+"qid": "Q3683439",
+"url": "https://es.wikipedia.org/wiki/Colombo_(%C3%B3pera)"
+},
+{
+"title": "Corrado d'Altamura",
+"qid": "Q11915716",
+"url": "https://es.wikipedia.org/wiki/Corrado_d'Altamura"
+},
+{
+"title": "Cristóforo Colombo (obra musical)",
+"qid": "Q20105522",
+"url": "https://es.wikipedia.org/wiki/Crist%C3%B3foro_Colombo_(obra_musical)"
+},
+{
+"title": "Cumandá (ópera de Luis Humberto Salgado)",
+"qid": "Q5794662",
+"url": "https://es.wikipedia.org/wiki/Cumand%C3%A1_(%C3%B3pera_de_Luis_Humberto_Salgado)"
+},
+{
+"title": "Cumandá (ópera de Sixto María Durán Cárdenas)",
+"qid": "Q5794664",
+"url": "https://es.wikipedia.org/wiki/Cumand%C3%A1_(%C3%B3pera_de_Sixto_Mar%C3%ADa_Dur%C3%A1n_C%C3%A1rdenas)"
+},
+{
+"title": "Demetrio (Bertoni)",
+"qid": "Q5802108",
+"url": "https://es.wikipedia.org/wiki/Demetrio_(Bertoni)"
+},
+{
+"title": "Demetrio (Broschi)",
+"qid": "Q5802115",
+"url": "https://es.wikipedia.org/wiki/Demetrio_(Broschi)"
+},
+{
+"title": "Demetrio (Coppola, R)",
+"qid": "Q5802128",
+"url": "https://es.wikipedia.org/wiki/Demetrio_(Coppola,_R)"
+},
+{
+"title": "Demetrio (Costantini)",
+"qid": "Q5802130",
+"url": "https://es.wikipedia.org/wiki/Demetrio_(Costantini)"
+},
+{
+"title": "Demetrio (Giardini)",
+"qid": "Q5802137",
+"url": "https://es.wikipedia.org/wiki/Demetrio_(Giardini)"
+},
+{
+"title": "Demetrio (Lasnel)",
+"qid": "Q5802148",
+"url": "https://es.wikipedia.org/wiki/Demetrio_(Lasnel)"
+},
+{
+"title": "Demofonte (Arnold)",
+"qid": "Q8354621",
+"url": "https://es.wikipedia.org/wiki/Demofonte_(Arnold)"
+},
+{
+"title": "Demofonte (Chiocchetti)",
+"qid": "Q5802283",
+"url": "https://es.wikipedia.org/wiki/Demofonte_(Chiocchetti)"
+},
+{
+"title": "Demofonte (Federico II)",
+"qid": "Q5802294",
+"url": "https://es.wikipedia.org/wiki/Demofonte_(Federico_II)"
+},
+{
+"title": "Demofonte (Ferradini)",
+"qid": "Q5802296",
+"url": "https://es.wikipedia.org/wiki/Demofonte_(Ferradini)"
+},
+{
+"title": "Demofonte (Leo)",
+"qid": "Q5802311",
+"url": "https://es.wikipedia.org/wiki/Demofonte_(Leo)"
+},
+{
+"title": "Demofonte (Mancini)",
+"qid": "Q5802315",
+"url": "https://es.wikipedia.org/wiki/Demofonte_(Mancini)"
+},
+{
+"title": "Demofonte (Sellitto)",
+"qid": "Q5802337",
+"url": "https://es.wikipedia.org/wiki/Demofonte_(Sellitto)"
+},
+{
+"title": "Demofonte (Vento)",
+"qid": "Q5802339",
+"url": "https://es.wikipedia.org/wiki/Demofonte_(Vento)"
+},
+{
+"title": "Dido abandonada (Colla)",
+"qid": "Q5805740",
+"url": "https://es.wikipedia.org/wiki/Dido_abandonada_(Colla)"
+},
+{
+"title": "Dido abandonada (Insanguine)",
+"qid": "Q5805746",
+"url": "https://es.wikipedia.org/wiki/Dido_abandonada_(Insanguine)"
+},
+{
+"title": "Dido abandonada (Marino)",
+"qid": "Q5805752",
+"url": "https://es.wikipedia.org/wiki/Dido_abandonada_(Marino)"
+},
+{
+"title": "Dido abandonada (Portugal)",
+"qid": "Q5660096",
+"url": "https://es.wikipedia.org/wiki/Dido_abandonada_(Portugal)"
+},
+{
+"title": "Don Chisciotte",
+"qid": "Q5813167",
+"url": "https://es.wikipedia.org/wiki/Don_Chisciotte"
+},
+{
+"title": "Don Fernando, el Emplazado",
+"qid": "Q106888481",
+"url": "https://es.wikipedia.org/wiki/Don_Fernando,_el_Emplazado"
+},
+{
+"title": "Don Gil de Alcalá",
+"qid": "Q5813186",
+"url": "https://es.wikipedia.org/wiki/Don_Gil_de_Alcal%C3%A1"
+},
+{
+"title": "Don Giovanni Tenorio (Carnicer)",
+"qid": "Q8561661",
+"url": "https://es.wikipedia.org/wiki/Don_Giovanni_Tenorio_(Carnicer)"
+},
+{
+"title": "Don Juan de Mañara",
+"qid": "Q3035813",
+"url": "https://es.wikipedia.org/wiki/Don_Juan_de_Ma%C3%B1ara"
+},
+{
+"title": "Don Perlimplín",
+"qid": "Q3035880",
+"url": "https://es.wikipedia.org/wiki/Don_Perlimpl%C3%ADn"
+},
+{
+"title": "Don Quijote (ópera de Halffter)",
+"qid": "Q5813245",
+"url": "https://es.wikipedia.org/wiki/Don_Quijote_(%C3%B3pera_de_Halffter)"
+},
+{
+"title": "El Gato con Botas (Montsalvatge)",
+"qid": "Q5825065",
+"url": "https://es.wikipedia.org/wiki/El_Gato_con_Botas_(Montsalvatge)"
+},
+{
+"title": "El Matrero",
+"qid": "Q5822416",
+"url": "https://es.wikipedia.org/wiki/El_Matrero"
+},
+{
+"title": "El Rajah",
+"qid": "Q123705102",
+"url": "https://es.wikipedia.org/wiki/El_Rajah"
+},
+{
+"title": "El alquimista (Händel)",
+"qid": "Q6550124",
+"url": "https://es.wikipedia.org/wiki/El_alquimista_(H%C3%A4ndel)"
+},
+{
+"title": "El centurión",
+"qid": "Q5824303",
+"url": "https://es.wikipedia.org/wiki/El_centuri%C3%B3n"
+},
+{
+"title": "El encuentramiento",
+"qid": "Q5824875",
+"url": "https://es.wikipedia.org/wiki/El_encuentramiento"
+},
+{
+"title": "El giravolt de maig",
+"qid": "Q8773773",
+"url": "https://es.wikipedia.org/wiki/El_giravolt_de_maig"
+},
+{
+"title": "El juego de los insectos",
+"qid": "Q5825450",
+"url": "https://es.wikipedia.org/wiki/El_juego_de_los_insectos"
+},
+{
+"title": "El juicio de Paris (Arne)",
+"qid": "Q5825479",
+"url": "https://es.wikipedia.org/wiki/El_juicio_de_Paris_(Arne)"
+},
+{
+"title": "El juicio de Paris (Eccles)",
+"qid": "Q5825482",
+"url": "https://es.wikipedia.org/wiki/El_juicio_de_Paris_(Eccles)"
+},
+{
+"title": "El mandarín (ópera)",
+"qid": "Q5825641",
+"url": "https://es.wikipedia.org/wiki/El_mandar%C3%ADn_(%C3%B3pera)"
+},
+{
+"title": "El marido sonriente",
+"qid": "Q1199310",
+"url": "https://es.wikipedia.org/wiki/El_marido_sonriente"
+},
+{
+"title": "El mozo de mulas",
+"qid": "Q61827069",
+"url": "https://es.wikipedia.org/wiki/El_mozo_de_mulas"
+},
+{
+"title": "El palacio imaginado",
+"qid": "Q5826026",
+"url": "https://es.wikipedia.org/wiki/El_palacio_imaginado"
+},
+{
+"title": "El patio florido",
+"qid": "Q5826071",
+"url": "https://es.wikipedia.org/wiki/El_patio_florido"
+},
+{
+"title": "El poeta calculista",
+"qid": "Q5826185",
+"url": "https://es.wikipedia.org/wiki/El_poeta_calculista"
+},
+{
+"title": "El regreso de Orestes",
+"qid": "Q5826400",
+"url": "https://es.wikipedia.org/wiki/El_regreso_de_Orestes"
+},
+{
+"title": "El retablo del rey pobre",
+"qid": "Q5826439",
+"url": "https://es.wikipedia.org/wiki/El_retablo_del_rey_pobre"
+},
+{
+"title": "El triomf de Tirant",
+"qid": "Q3227829",
+"url": "https://es.wikipedia.org/wiki/El_triomf_de_Tirant"
+},
+{
+"title": "El árbol de los pájaros",
+"qid": "Q5827194",
+"url": "https://es.wikipedia.org/wiki/El_%C3%A1rbol_de_los_p%C3%A1jaros"
+},
+{
+"title": "El último sueño",
+"qid": "Q5827264",
+"url": "https://es.wikipedia.org/wiki/El_%C3%BAltimo_sue%C3%B1o"
+},
+{
+"title": "Escenas del Corpus",
+"qid": "Q5837605",
+"url": "https://es.wikipedia.org/wiki/Escenas_del_Corpus"
+},
+{
+"title": "Eunice (ópera)",
+"qid": "Q5850853",
+"url": "https://es.wikipedia.org/wiki/Eunice_(%C3%B3pera)"
+},
+{
+"title": "Fafner",
+"qid": "Q745315",
+"url": "https://es.wikipedia.org/wiki/Fafner"
+},
+{
+"title": "Farinelli (zarzuela)",
+"qid": "Q109311464",
+"url": "https://es.wikipedia.org/wiki/Farinelli_(zarzuela)"
+},
+{
+"title": "Fassolt",
+"qid": "Q18644152",
+"url": "https://es.wikipedia.org/wiki/Fassolt"
+},
+{
+"title": "Flavio Anicio Olibrio (ópera)",
+"qid": "Q5862481",
+"url": "https://es.wikipedia.org/wiki/Flavio_Anicio_Olibrio_(%C3%B3pera)"
+},
+{
+"title": "Frau Luna",
+"qid": "Q1291969",
+"url": "https://es.wikipedia.org/wiki/Frau_Luna"
+},
+{
+"title": "Fuego fatuo (ópera)",
+"qid": "Q130101344",
+"url": "https://es.wikipedia.org/wiki/Fuego_fatuo_(%C3%B3pera)"
+},
+{
+"title": "Fígaro",
+"qid": "Q2368973",
+"url": "https://es.wikipedia.org/wiki/F%C3%ADgaro"
+},
+{
+"title": "Gabriella di Vergy (Carafa)",
+"qid": "Q109001504",
+"url": "https://es.wikipedia.org/wiki/Gabriella_di_Vergy_(Carafa)"
+},
+{
+"title": "Gaudí (Guinjoan)",
+"qid": "Q25433649",
+"url": "https://es.wikipedia.org/wiki/Gaud%C3%AD_(Guinjoan)"
+},
+{
+"title": "Gino Corsini",
+"qid": "Q142228680",
+"url": "https://es.wikipedia.org/wiki/Gino_Corsini"
+},
+{
+"title": "Gli affetti più grandi vinti dal più giusto",
+"qid": "Q20006794",
+"url": "https://es.wikipedia.org/wiki/Gli_affetti_pi%C3%B9_grandi_vinti_dal_pi%C3%B9_giusto"
+},
+{
+"title": "Ifigenia Cruel (ópera de Leandro Espinosa)",
+"qid": "Q2835385",
+"url": "https://es.wikipedia.org/wiki/Ifigenia_Cruel_(%C3%B3pera_de_Leandro_Espinosa)"
+},
+{
+"title": "Ifigenia Cruel (ópera de Roberto Téllez Oropeza)",
+"qid": "Q5908932",
+"url": "https://es.wikipedia.org/wiki/Ifigenia_Cruel_(%C3%B3pera_de_Roberto_T%C3%A9llez_Oropeza)"
+},
+{
+"title": "Ifigenia en Táuride (Scarlatti)",
+"qid": "Q6446371",
+"url": "https://es.wikipedia.org/wiki/Ifigenia_en_T%C3%A1uride_(Scarlatti)"
+},
+{
+"title": "Ifigenia en Áulide (Scarlatti)",
+"qid": "Q6446373",
+"url": "https://es.wikipedia.org/wiki/Ifigenia_en_%C3%81ulide_(Scarlatti)"
+},
+{
+"title": "Il Califfo di Bagdad",
+"qid": "Q5913820",
+"url": "https://es.wikipedia.org/wiki/Il_Califfo_di_Bagdad"
+},
+{
+"title": "Il finto pazzo per amore",
+"qid": "Q11026384",
+"url": "https://es.wikipedia.org/wiki/Il_finto_pazzo_per_amore"
+},
+{
+"title": "Il était un petit navire",
+"qid": "Q3148572",
+"url": "https://es.wikipedia.org/wiki/Il_%C3%A9tait_un_petit_navire"
+},
+{
+"title": "Ildegonda (Morales)",
+"qid": "Q5913934",
+"url": "https://es.wikipedia.org/wiki/Ildegonda_(Morales)"
+},
+{
+"title": "Inmigrante ilegal (ópera)",
+"qid": "Q5486424",
+"url": "https://es.wikipedia.org/wiki/Inmigrante_ilegal_(%C3%B3pera)"
+},
+{
+"title": "Inés e Bianca",
+"qid": "Q22712844",
+"url": "https://es.wikipedia.org/wiki/In%C3%A9s_e_Bianca"
+},
+{
+"title": "Issipile (Errichelli)",
+"qid": "Q6450015",
+"url": "https://es.wikipedia.org/wiki/Issipile_(Errichelli)"
+},
+{
+"title": "Issipile (Marinelli)",
+"qid": "Q5676837",
+"url": "https://es.wikipedia.org/wiki/Issipile_(Marinelli)"
+},
+{
+"title": "Joana de Flandres",
+"qid": "Q10307028",
+"url": "https://es.wikipedia.org/wiki/Joana_de_Flandres"
+},
+{
+"title": "Khadoudja",
+"qid": "Q3195933",
+"url": "https://es.wikipedia.org/wiki/Khadoudja"
+},
+{
+"title": "Kwasi & Kwame",
+"qid": "Q5961064",
+"url": "https://es.wikipedia.org/wiki/Kwasi_%26_Kwame"
+},
+{
+"title": "L'isola d'amore",
+"qid": "Q9018204",
+"url": "https://es.wikipedia.org/wiki/L'isola_d'amore"
+},
+{
+"title": "L'ultimo abenzerraggio",
+"qid": "Q11930210",
+"url": "https://es.wikipedia.org/wiki/L'ultimo_abenzerraggio"
+},
+{
+"title": "L'Étranger",
+"qid": "Q3205545",
+"url": "https://es.wikipedia.org/wiki/L'%C3%89tranger"
+},
+{
+"title": "La Boulangère a des écus",
+"qid": "Q3214013",
+"url": "https://es.wikipedia.org/wiki/La_Boulang%C3%A8re_a_des_%C3%A9cus"
+},
+{
+"title": "La Celestina (ópera)",
+"qid": "Q9018397",
+"url": "https://es.wikipedia.org/wiki/La_Celestina_(%C3%B3pera)"
+},
+{
+"title": "La Disperazione di Fileno",
+"qid": "Q16587449",
+"url": "https://es.wikipedia.org/wiki/La_Disperazione_di_Fileno"
+},
+{
+"title": "La Peau de chagrin (Levadé)",
+"qid": "Q3211425",
+"url": "https://es.wikipedia.org/wiki/La_Peau_de_chagrin_(Levad%C3%A9)"
+},
+{
+"title": "La Regenta (ópera)",
+"qid": "Q134954178",
+"url": "https://es.wikipedia.org/wiki/La_Regenta_(%C3%B3pera)"
+},
+{
+"title": "La Reina de la Noche",
+"qid": "Q11687745",
+"url": "https://es.wikipedia.org/wiki/La_Reina_de_la_Noche"
+},
+{
+"title": "La Samaritaine (ópera)",
+"qid": "Q507174",
+"url": "https://es.wikipedia.org/wiki/La_Samaritaine_(%C3%B3pera)"
+},
+{
+"title": "La Sunamita",
+"qid": "Q5965279",
+"url": "https://es.wikipedia.org/wiki/La_Sunamita"
+},
+{
+"title": "La clemencia de Tito (Ottani)",
+"qid": "Q5966241",
+"url": "https://es.wikipedia.org/wiki/La_clemencia_de_Tito_(Ottani)"
+},
+{
+"title": "La emperatriz de la mentira",
+"qid": "Q5966545",
+"url": "https://es.wikipedia.org/wiki/La_emperatriz_de_la_mentira"
+},
+{
+"title": "La festa in villaggio",
+"qid": "Q5966691",
+"url": "https://es.wikipedia.org/wiki/La_festa_in_villaggio"
+},
+{
+"title": "La finta ammalata",
+"qid": "Q3822419",
+"url": "https://es.wikipedia.org/wiki/La_finta_ammalata"
+},
+{
+"title": "La forza della virtù",
+"qid": "Q16588224",
+"url": "https://es.wikipedia.org/wiki/La_forza_della_virt%C3%B9"
+},
+{
+"title": "La guerra de los gigantes",
+"qid": "Q5966870",
+"url": "https://es.wikipedia.org/wiki/La_guerra_de_los_gigantes"
+},
+{
+"title": "La isla deshabitada (Astarita)",
+"qid": "Q5967081",
+"url": "https://es.wikipedia.org/wiki/La_isla_deshabitada_(Astarita)"
+},
+{
+"title": "La isla deshabitada (Paisiello)",
+"qid": "Q6461513",
+"url": "https://es.wikipedia.org/wiki/La_isla_deshabitada_(Paisiello)"
+},
+{
+"title": "La isla deshabitada (Scarlatti, G.)",
+"qid": "Q9019363",
+"url": "https://es.wikipedia.org/wiki/La_isla_deshabitada_(Scarlatti,_G.)"
+},
+{
+"title": "La marescialla d'Ancre",
+"qid": "Q109242028",
+"url": "https://es.wikipedia.org/wiki/La_marescialla_d'Ancre"
+},
+{
+"title": "La mascherata",
+"qid": "Q2834860",
+"url": "https://es.wikipedia.org/wiki/La_mascherata"
+},
+{
+"title": "La mort du Tasse",
+"qid": "Q5967393",
+"url": "https://es.wikipedia.org/wiki/La_mort_du_Tasse"
+},
+{
+"title": "La muerte de Agamenón",
+"qid": "Q5967418",
+"url": "https://es.wikipedia.org/wiki/La_muerte_de_Agamen%C3%B3n"
+},
+{
+"title": "La mujer y su sombra",
+"qid": "Q5937385",
+"url": "https://es.wikipedia.org/wiki/La_mujer_y_su_sombra"
+},
+{
+"title": "La mulata de Córdoba",
+"qid": "Q5967475",
+"url": "https://es.wikipedia.org/wiki/La_mulata_de_C%C3%B3rdoba"
+},
+{
+"title": "La olimpiada (Brusa)",
+"qid": "Q5967636",
+"url": "https://es.wikipedia.org/wiki/La_olimpiada_(Brusa)"
+},
+{
+"title": "La peregrina",
+"qid": "Q3211445",
+"url": "https://es.wikipedia.org/wiki/La_peregrina"
+},
+{
+"title": "La prigione di Edimburgo",
+"qid": "Q117824314",
+"url": "https://es.wikipedia.org/wiki/La_prigione_di_Edimburgo"
+},
+{
+"title": "La página en blanco",
+"qid": "Q5967945",
+"url": "https://es.wikipedia.org/wiki/La_p%C3%A1gina_en_blanco"
+},
+{
+"title": "La selva sin amor",
+"qid": "Q5968084",
+"url": "https://es.wikipedia.org/wiki/La_selva_sin_amor"
+},
+{
+"title": "La señora en su balcón (ópera)",
+"qid": "Q109312927",
+"url": "https://es.wikipedia.org/wiki/La_se%C3%B1ora_en_su_balc%C3%B3n_(%C3%B3pera)"
+},
+{
+"title": "La sposa di Messina (Vaccai)",
+"qid": "Q12040845",
+"url": "https://es.wikipedia.org/wiki/La_sposa_di_Messina_(Vaccai)"
+},
+{
+"title": "La séptima semilla",
+"qid": "Q5968184",
+"url": "https://es.wikipedia.org/wiki/La_s%C3%A9ptima_semilla"
+},
+{
+"title": "La tentación de San Antonio (ópera)",
+"qid": "Q5412041",
+"url": "https://es.wikipedia.org/wiki/La_tentaci%C3%B3n_de_San_Antonio_(%C3%B3pera)"
+},
+{
+"title": "Las cartas de Frida",
+"qid": "Q5970968",
+"url": "https://es.wikipedia.org/wiki/Las_cartas_de_Frida"
+},
+{
+"title": "Le Fou",
+"qid": "Q3222914",
+"url": "https://es.wikipedia.org/wiki/Le_Fou"
+},
+{
+"title": "Le nozze",
+"qid": "Q9020966",
+"url": "https://es.wikipedia.org/wiki/Le_nozze"
+},
+{
+"title": "Life is a Dream",
+"qid": "Q5935227",
+"url": "https://es.wikipedia.org/wiki/Life_is_a_Dream"
+},
+{
+"title": "Liropeya",
+"qid": "Q5976909",
+"url": "https://es.wikipedia.org/wiki/Liropeya"
+},
+{
+"title": "Los Enemigos (mini-ópera)",
+"qid": "Q5857100",
+"url": "https://es.wikipedia.org/wiki/Los_Enemigos_(mini-%C3%B3pera)"
+},
+{
+"title": "Los amantes de Teruel (ópera)",
+"qid": "Q105883570",
+"url": "https://es.wikipedia.org/wiki/Los_amantes_de_Teruel_(%C3%B3pera)"
+},
+{
+"title": "Los funerales del sol",
+"qid": "Q5980879",
+"url": "https://es.wikipedia.org/wiki/Los_funerales_del_sol"
+},
+{
+"title": "Lucerna (ópera)",
+"qid": "Q3265120",
+"url": "https://es.wikipedia.org/wiki/Lucerna_(%C3%B3pera)"
+},
+{
+"title": "Lucio Papirio (ópera)",
+"qid": "Q5982312",
+"url": "https://es.wikipedia.org/wiki/Lucio_Papirio_(%C3%B3pera)"
+},
+{
+"title": "Luigi Rolla (Ricci)",
+"qid": "Q117280922",
+"url": "https://es.wikipedia.org/wiki/Luigi_Rolla_(Ricci)"
+},
+{
+"title": "Manfredi di Svevia",
+"qid": "Q5991389",
+"url": "https://es.wikipedia.org/wiki/Manfredi_di_Svevia"
+},
+{
+"title": "Manuela y Bolívar",
+"qid": "Q5994922",
+"url": "https://es.wikipedia.org/wiki/Manuela_y_Bol%C3%ADvar"
+},
+{
+"title": "Manzana dorada",
+"qid": "Q20894779",
+"url": "https://es.wikipedia.org/wiki/Manzana_dorada"
+},
+{
+"title": "Marianela (ópera)",
+"qid": "Q109316202",
+"url": "https://es.wikipedia.org/wiki/Marianela_(%C3%B3pera)"
+},
+{
+"title": "Marina (ópera)",
+"qid": "Q9029060",
+"url": "https://es.wikipedia.org/wiki/Marina_(%C3%B3pera)"
+},
+{
+"title": "Maruxa",
+"qid": "Q608422",
+"url": "https://es.wikipedia.org/wiki/Maruxa"
+},
+{
+"title": "Matilde o México en 1810",
+"qid": "Q2888744",
+"url": "https://es.wikipedia.org/wiki/Matilde_o_M%C3%A9xico_en_1810"
+},
+{
+"title": "Mi tía Aurora",
+"qid": "Q6012579",
+"url": "https://es.wikipedia.org/wiki/Mi_t%C3%ADa_Aurora"
+},
+{
+"title": "Mirentxu",
+"qid": "Q2330018",
+"url": "https://es.wikipedia.org/wiki/Mirentxu"
+},
+{
+"title": "Nitteti (Cocchi)",
+"qid": "Q6043376",
+"url": "https://es.wikipedia.org/wiki/Nitteti_(Cocchi)"
+},
+{
+"title": "Nitteti (Rispoli)",
+"qid": "Q10973656",
+"url": "https://es.wikipedia.org/wiki/Nitteti_(Rispoli)"
+},
+{
+"title": "Nunatak Fígaro",
+"qid": "Q5447688",
+"url": "https://es.wikipedia.org/wiki/Nunatak_F%C3%ADgaro"
+},
+{
+"title": "O arame",
+"qid": "Q12396206",
+"url": "https://es.wikipedia.org/wiki/O_arame"
+},
+{
+"title": "Orestes Parte",
+"qid": "Q6052333",
+"url": "https://es.wikipedia.org/wiki/Orestes_Parte"
+},
+{
+"title": "Orlando furioso (Ristori)",
+"qid": "Q3886025",
+"url": "https://es.wikipedia.org/wiki/Orlando_furioso_(Ristori)"
+},
+{
+"title": "Patagonia (ópera)",
+"qid": "Q117000960",
+"url": "https://es.wikipedia.org/wiki/Patagonia_(%C3%B3pera)"
+},
+{
+"title": "Penthée",
+"qid": "Q6071519",
+"url": "https://es.wikipedia.org/wiki/Penth%C3%A9e"
+},
+{
+"title": "Putzi",
+"qid": "Q62018493",
+"url": "https://es.wikipedia.org/wiki/Putzi"
+},
+{
+"title": "Quiché Vinak",
+"qid": "Q6094667",
+"url": "https://es.wikipedia.org/wiki/Quich%C3%A9_Vinak"
+},
+{
+"title": "Raoul di Crequy (Morlacchi)",
+"qid": "Q123464832",
+"url": "https://es.wikipedia.org/wiki/Raoul_di_Crequy_(Morlacchi)"
+},
+{
+"title": "Rodolphe",
+"qid": "Q3438284",
+"url": "https://es.wikipedia.org/wiki/Rodolphe"
+},
+{
+"title": "Saisons",
+"qid": "Q6117008",
+"url": "https://es.wikipedia.org/wiki/Saisons"
+},
+{
+"title": "Sarastro",
+"qid": "Q9074573",
+"url": "https://es.wikipedia.org/wiki/Sarastro"
+},
+{
+"title": "Schön ist die Welt",
+"qid": "Q2258691",
+"url": "https://es.wikipedia.org/wiki/Sch%C3%B6n_ist_die_Welt"
+},
+{
+"title": "Semíramis reconocida (Feo)",
+"qid": "Q6124845",
+"url": "https://es.wikipedia.org/wiki/Sem%C3%ADramis_reconocida_(Feo)"
+},
+{
+"title": "Serafina y Arcángela",
+"qid": "Q6125186",
+"url": "https://es.wikipedia.org/wiki/Serafina_y_Arc%C3%A1ngela"
+},
+{
+"title": "Siren Song",
+"qid": "Q6129459",
+"url": "https://es.wikipedia.org/wiki/Siren_Song"
+},
+{
+"title": "Sonata de primavera (ópera)",
+"qid": "Q5553096",
+"url": "https://es.wikipedia.org/wiki/Sonata_de_primavera_(%C3%B3pera)"
+},
+{
+"title": "Sordello (ópera)",
+"qid": "Q6283278",
+"url": "https://es.wikipedia.org/wiki/Sordello_(%C3%B3pera)"
+},
+{
+"title": "Swanhunter",
+"qid": "Q6136618",
+"url": "https://es.wikipedia.org/wiki/Swanhunter"
+},
+{
+"title": "Séneca o Todo nos es ajeno",
+"qid": "Q6137051",
+"url": "https://es.wikipedia.org/wiki/S%C3%A9neca_o_Todo_nos_es_ajeno"
+},
+{
+"title": "Ta bouche",
+"qid": "Q97188664",
+"url": "https://es.wikipedia.org/wiki/Ta_bouche"
+},
+{
+"title": "The Christmas Rose",
+"qid": "Q2313773",
+"url": "https://es.wikipedia.org/wiki/The_Christmas_Rose"
+},
+{
+"title": "Trilogía Tudor",
+"qid": "Q2278129",
+"url": "https://es.wikipedia.org/wiki/Trilog%C3%ADa_Tudor"
+},
+{
+"title": "Un duello sotto Richelieu",
+"qid": "Q55168369",
+"url": "https://es.wikipedia.org/wiki/Un_duello_sotto_Richelieu"
+},
+{
+"title": "Un'avventura di Scaramuccia",
+"qid": "Q47517196",
+"url": "https://es.wikipedia.org/wiki/Un'avventura_di_Scaramuccia"
+},
+{
+"title": "Viento blanco (ópera)",
+"qid": "Q6161835",
+"url": "https://es.wikipedia.org/wiki/Viento_blanco_(%C3%B3pera)"
+},
+{
+"title": "Viriato (ópera)",
+"qid": "Q6163764",
+"url": "https://es.wikipedia.org/wiki/Viriato_(%C3%B3pera)"
+},
+{
+"title": "Viudas (ópera)",
+"qid": "Q6164120",
+"url": "https://es.wikipedia.org/wiki/Viudas_(%C3%B3pera)"
+},
+{
+"title": "When She Died",
+"qid": "Q6167112",
+"url": "https://es.wikipedia.org/wiki/When_She_Died"
+},
+{
+"title": "Zaubernacht",
+"qid": "Q6171025",
+"url": "https://es.wikipedia.org/wiki/Zaubernacht"
+},
+{
+"title": "Zulema (ópera)",
+"qid": "Q6171883",
+"url": "https://es.wikipedia.org/wiki/Zulema_(%C3%B3pera)"
+},
+{
+"title": "Únicamente la verdad",
+"qid": "Q6175063",
+"url": "https://es.wikipedia.org/wiki/%C3%9Anicamente_la_verdad"
+}
+]

@@ -27,7 +27,8 @@
 
   const state = {
     causes: new Set(), epochs: new Set(), sexes: new Set(), ages: new Set(),
-    q: "", onlySolid: false, sort: "year", dir: 1,
+    q: "", composerQ: "", worksGroup: "alpha",
+    onlySolid: false, sort: "year", dir: 1,
     toYear: null, playing: false, sound: false,
   };
   const Y_MIN = Math.min.apply(null, CASES.map((c) => c.year));
@@ -61,6 +62,7 @@
       const hay = (c.figure + " " + c.opera + " " + c.composer + " " + c.detail + " " + c.year).toLowerCase();
       if (!hay.includes(state.q)) return false;
     }
+    if (!o.ignoreComposer && state.composerQ && !c.composer.toLowerCase().includes(state.composerQ)) return false;
     return true;
   }
   const filtered = (o) => CASES.filter((c) => match(c, o));
@@ -101,6 +103,111 @@
     const ca = counts("age");
     const abox = $("#f-age"); abox.innerHTML = "";
     AGES.forEach((a) => abox.appendChild(mark(a.label, ca[a.key] || 0, null, state.ages.has(a.key), () => { toggle(state.ages, a.key); render(); })));
+  }
+
+  /* ---------- Komponistenliste ---------- */
+  function sortName(n) {
+    return String(n).replace(/\s*\(.*\)\s*$/, "").split(/\s+/).pop().toLowerCase();
+  }
+
+  function buildComposerList() {
+    const cnt = new Map(), ops = new Map();
+    filtered({ ignoreComposer: true }).forEach((c) => {
+      cnt.set(c.composer, (cnt.get(c.composer) || 0) + 1);
+      if (!ops.has(c.composer)) ops.set(c.composer, new Set());
+      ops.get(c.composer).add(c.opera);
+    });
+    const names = Array.from(cnt.keys()).sort((a, b) => sortName(a).localeCompare(sortName(b), "de"));
+    const frag = document.createDocumentFragment();
+    names.forEach((n) => {
+      const o = document.createElement("option");
+      o.value = n;
+      o.label = cnt.get(n) + " Fälle · " + ops.get(n).size + " Opern";
+      frag.appendChild(o);
+    });
+    const list = $("#composer-list");
+    list.innerHTML = "";
+    list.appendChild(frag);
+    $("#composer-clear").hidden = !state.composerQ;
+    const hit = names.filter((n) => n.toLowerCase().includes(state.composerQ));
+    $("#composer-hint").textContent = state.composerQ
+      ? (hit.length ? hit.length + " Komponist" + (hit.length === 1 ? "" : "en") + " in der Auswahl" : "kein Komponist passt")
+      : "Tippen filtert, die Vorschläge zählen die Fälle.";
+  }
+
+  /* ---------- Werke-Übersicht ---------- */
+  function renderWorks() {
+    const f = filtered();
+    const byOpera = new Map();
+    f.forEach((c) => {
+      let w = byOpera.get(c.opera);
+      if (!w) { w = { opera: c.opera, composer: c.composer, year: c.year, cases: [] }; byOpera.set(c.opera, w); }
+      w.cases.push(c);
+    });
+    const works = Array.from(byOpera.values());
+    const g = state.worksGroup;
+    const strip = (t) => t.replace(/^(la|le|il|lo|gli|i|the|das|die|der|les|l’|l')\s+/i, "");
+    const groupOf = (w) => g === "composer" ? w.composer
+      : g === "decade" ? (Math.floor(w.year / 10) * 10) + "er"
+      : (strip(w.opera).replace(/^[^\p{L}]+/u, "")[0] || "?").toUpperCase();
+
+    const groups = new Map();
+    works.forEach((w) => {
+      const k = groupOf(w);
+      if (!groups.has(k)) groups.set(k, []);
+      groups.get(k).push(w);
+    });
+    const keys = Array.from(groups.keys());
+    if (g === "composer") keys.sort((a, b) => sortName(a).localeCompare(sortName(b), "de") || a.localeCompare(b, "de"));
+    else if (g === "decade") keys.sort((a, b) => parseInt(a, 10) - parseInt(b, 10));
+    else keys.sort((a, b) => a.localeCompare(b, "de"));
+
+    const box = $("#works");
+    const frag = document.createDocumentFragment();
+    keys.forEach((k) => {
+      const cmp = g === "alpha"
+        ? (a, b) => a.opera.localeCompare(b.opera, "de")
+        : (a, b) => a.year - b.year || a.opera.localeCompare(b.opera, "de");
+      const list = groups.get(k).sort(cmp);
+      const sec = el("section", "wgroup");
+      const h = el("h3");
+      h.appendChild(document.createTextNode(k));
+      const deaths = list.reduce((n, w) => n + w.cases.length, 0);
+      h.appendChild(el("span", null, list.length + (list.length === 1 ? " Werk" : " Werke") + " · " + deaths + (deaths === 1 ? " Toter" : " Tote")));
+      sec.appendChild(h);
+
+      const ul = el("ul", "wlist");
+      list.forEach((w) => {
+        const li = el("li");
+        const row = el("button", "wrow");
+        row.type = "button";
+        row.setAttribute("aria-label", w.opera + " von " + w.composer + " — Fall öffnen");
+        row.appendChild(el("span", "wy", String(w.year)));
+        const t = el("span", "wt");
+        t.appendChild(el("em", null, w.opera));
+        row.appendChild(t);
+        row.appendChild(el("span", "wcomp", w.composer));
+        row.appendChild(el("span", "wcnt", String(w.cases.length)));
+        const dots = el("span", "wdots");
+        w.cases.forEach((c) => {
+          const d = el("i");
+          d.style.background = color(c.cause);
+          d.title = c.figure + " — " + ((CAUSES[c.cause] && (CAUSES[c.cause].short || CAUSES[c.cause].label)) || c.cause);
+          dots.appendChild(d);
+        });
+        row.appendChild(dots);
+        row.addEventListener("click", () => openCase(w.cases[0].id));
+        li.appendChild(row);
+        ul.appendChild(li);
+      });
+      sec.appendChild(ul);
+      frag.appendChild(sec);
+    });
+    box.className = "works by-" + g;
+    box.innerHTML = "";
+    box.appendChild(frag);
+    $("#works-sub").textContent = nf.format(works.length) + " Opern · " + nf.format(f.length) +
+      " Fälle · " + nf.format(groups.size) + " Gruppen";
   }
 
   /* ---------- Kennzahlen ---------- */
@@ -283,7 +390,20 @@
     left.appendChild(el("p", "fig", c.figure));
     const op = el("p", "op");
     op.appendChild(el("em", null, c.opera));
-    op.appendChild(document.createTextNode(" · " + c.composer + " · " + c.year));
+    op.appendChild(document.createTextNode(" · "));
+    const cbtn = el("button", "clink", c.composer);
+    cbtn.type = "button";
+    cbtn.title = "Nach diesem Komponisten filtern";
+    cbtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      state.composerQ = c.composer.toLowerCase();
+      $("#composer").value = c.composer;
+      render();
+      const w = document.getElementById("werke");
+      if (w) w.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+    op.appendChild(cbtn);
+    op.appendChild(document.createTextNode(" · " + c.year));
     left.appendChild(op);
     head.appendChild(left);
 
@@ -650,12 +770,14 @@
   /* ---------- Render ---------- */
   function render() {
     buildMarks();
+    buildComposerList();
     renderKPIs();
     renderTimeline();
     renderCauses();
     renderSex();
     renderAges();
     renderStack();
+    renderWorks();
     renderRegister();
     bindHover();
     renderCompare();
@@ -669,11 +791,26 @@
     const v = e.target.value.trim().toLowerCase();
     qt = setTimeout(() => { state.q = v; render(); }, 130);
   });
+  let ct;
+  $("#composer").addEventListener("input", (e) => {
+    clearTimeout(ct);
+    const v = e.target.value.trim().toLowerCase();
+    ct = setTimeout(() => { state.composerQ = v; render(); }, 140);
+  });
+  $("#composer-clear").addEventListener("click", () => {
+    $("#composer").value = ""; state.composerQ = ""; render();
+    $("#composer").focus();
+  });
+  $$("#works-group button").forEach((b) => b.addEventListener("click", () => {
+    state.worksGroup = b.dataset.g;
+    $$("#works-group button").forEach((o) => o.classList.toggle("on", o === b));
+    renderWorks();
+  }));
   $("#only-solid").addEventListener("change", (e) => { state.onlySolid = e.target.checked; render(); });
   $("#reset").addEventListener("click", () => {
     state.causes.clear(); state.epochs.clear(); state.sexes.clear(); state.ages.clear();
-    state.q = ""; state.onlySolid = false;
-    $("#q").value = ""; $("#only-solid").checked = false;
+    state.q = ""; state.composerQ = ""; state.onlySolid = false;
+    $("#q").value = ""; $("#composer").value = ""; $("#only-solid").checked = false;
     render();
   });
   $$("#sortbar button").forEach((b) => b.addEventListener("click", () => {
@@ -742,6 +879,8 @@
   const vg = $("#vg-count"); if (vg) vg.textContent = nf.format(S.vorgeschichte || 0);
   const rc = $("#res-cases"); if (rc) rc.textContent = nf.format(S.researchCases || 0);
   const ro = $("#res-operas"); if (ro) ro.textContent = nf.format(S.researchOperas || 0);
+  const mc = $("#ml-cases"); if (mc) mc.textContent = nf.format(S.mlCases || 0);
+  const mo = $("#ml-operas"); if (mo) mo.textContent = nf.format(S.mlOperas || 0);
 
   (function corpus() {
     const box = $("#corpus");
@@ -751,10 +890,11 @@
       ["Opern", nf.format(S.operas)],
       ["Komponisten", nf.format(S.composers)],
       ["Uraufführungen", S.first + "–" + S.last],
-      ["geprüfte Kandidaten", nf.format(S.screened)],
+      ["gesichtete Artikel", nf.format(S.articlesScreened || 0)],
       ["verworfen (ohne Beleg)", nf.format(S.dropped)],
       ["davon aus Volltext-Recherche", nf.format(S.researchCases || 0)],
-      ["Recherche-Fälle verworfen", nf.format(S.researchDropped || 0)],
+      ["davon mehrsprachig", nf.format(S.mlCases || 0)],
+      ["Recherche-Fälle verworfen", nf.format((S.researchDropped || 0) + (S.mlDropped || 0))],
       ["als strittig geführt", nf.format(S.certainty_flagged)],
       ["vor der Handlung", nf.format(S.vorgeschichte || 0)],
       ["Alter unbekannt", nf.format(S.ageUnknown)],

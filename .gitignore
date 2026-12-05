@@ -15,3 +15,10 @@ data/research/operas.json
 data/research/operas_en.json
 .vercel
 .env*
+
+# Zwischenprodukte der mehrsprachigen Recherche
+data/research/ml/batches/
+data/research/ml/batches.json
+data/research/ml/results/
+data/research/ml/excerpts_ml.jsonl
+data/research/ml/wd_meta.json

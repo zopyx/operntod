@@ -346,3 +346,49 @@ footer .links a:hover{color:var(--blood2)}
 /* Ausgefilterte Karten bleiben im DOM, damit beim Filtern nichts neu gebaut wird */
 .tag.hide{display:none}
 @media (max-width:720px){.kpis{min-height:150px}}
+
+/* ============ Komponistfilter ============ */
+.cbox{display:flex;gap:6px;align-items:stretch}
+.cbox input{flex:1;min-width:0;background:#0a0908;border:1px solid var(--line2);color:var(--bone);
+  font-family:var(--mono);font-size:13px;padding:9px 11px;outline:none}
+.cbox input:focus{border-color:var(--blood);box-shadow:0 0 0 2px #a3121a33}
+.cbox input::placeholder{color:#5d564b}
+.cbox .ghost{padding:0 12px;font-size:15px;line-height:1}
+.clink{background:none;border:0;padding:0;color:inherit;font:inherit;cursor:pointer;
+  border-bottom:1px dotted #6b6355}
+.clink:hover,.clink:focus-visible{color:var(--brass);border-bottom-color:var(--brass);outline:none}
+
+/* ============ Werke-Übersicht ============ */
+.works-bar{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;margin:0 0 10px}
+.seg{display:flex;border:1px solid var(--line2)}
+.seg button{background:none;border:0;border-right:1px solid var(--line2);color:var(--bone3);
+  font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;
+  padding:8px 12px;cursor:pointer}
+.seg button:last-child{border-right:0}
+.seg button:hover{color:var(--bone)}
+.seg button.on{background:var(--bone);color:var(--soot)}
+.works-sub{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--bone3)}
+.works{margin-top:6px}
+.wgroup{content-visibility:auto;contain-intrinsic-size:auto 130px}
+.wgroup h3{position:sticky;top:0;z-index:3;margin:0;padding:12px 4px 8px;background:var(--soot);
+  font-family:var(--mono);font-size:10.5px;font-weight:400;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--brass);display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line2)}
+.wgroup h3 span{color:var(--bone3);letter-spacing:.04em;text-transform:none}
+.wlist{list-style:none;margin:0 0 20px;padding:0}
+.wrow{display:grid;grid-template-columns:52px minmax(0,1fr) auto auto auto;gap:12px;align-items:center;
+  width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);
+  padding:8px 4px;cursor:pointer;color:var(--bone2);font:inherit}
+.wrow:hover,.wrow:focus-visible{background:#12100d;color:var(--bone);outline:none}
+.wy{font-family:var(--mono);font-size:11.5px;color:var(--bone3)}
+.wt{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wt em{font-style:italic;font-size:15.5px}
+.wcomp{font-family:var(--mono);font-size:10.5px;color:var(--bone3);white-space:nowrap;
+  overflow:hidden;text-overflow:ellipsis;max-width:22ch}
+.by-composer .wcomp{display:none}
+.wcnt{font-family:var(--mono);font-size:10.5px;color:var(--bone3);text-align:right}
+.wdots{display:flex;gap:3px;justify-content:flex-end}
+.wdots i{width:7px;height:7px;transform:rotate(45deg);display:inline-block}
+@media (max-width:640px){
+  .wrow{grid-template-columns:42px minmax(0,1fr) auto auto;gap:8px}
+  .wcomp{display:none}
+}

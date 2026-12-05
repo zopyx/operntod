@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>OPERNTOD — Register der Ableben auf der Bühne</title>
-<meta name="description" content="1.221 Todesfälle aus 1.034 Opern, mit Quelle. Ein morbides Register: wer stirbt, woran, wann — und wie belastbar das ist.">
+<meta name="description" content="1.462 Todesfälle aus 1.275 Opern, mit Quelle. Ein morbides Register: wer stirbt, woran, wann — und wie belastbar das ist.">
 <meta name="robots" content="noindex,nofollow">
 <meta name="color-scheme" content="dark">
 <link rel="canonical" href="https://www.operntod.de/">
@@ -32,7 +32,7 @@
     <h1>Operntod</h1>
     <p class="standfirst">
       Wer in der Oper stirbt, stirbt selten an Altersschwäche. Dieses Register führt
-      <strong id="sf-cases">1.221</strong> Tote aus <strong id="sf-operas">1.034</strong> Werken,
+      <strong id="sf-cases">1.462</strong> Tote aus <strong id="sf-operas">1.275</strong> Werken,
       jeden mit Quellensatz. Es zählt nicht, was sich gut anfühlt, sondern was belegbar ist —
       und es sagt es dir ins Gesicht.
     </p>
@@ -64,6 +64,16 @@
           <h3>Alter</h3>
           <div class="marks" id="f-age"></div>
         </div>
+        <div class="fcell">
+          <h3>Komponist</h3>
+          <div class="cbox">
+            <input id="composer" type="search" list="composer-list" placeholder="Name tippen …"
+                   autocomplete="off" aria-label="Nach Komponist filtern">
+            <datalist id="composer-list"></datalist>
+            <button id="composer-clear" class="ghost" type="button" aria-label="Komponistfilter löschen" hidden>×</button>
+          </div>
+          <p class="hint" id="composer-hint">Tippen filtert, die Vorschläge zählen die Fälle.</p>
+        </div>
         <div class="fcell wide">
           <h3>Suche im Register</h3>
           <input id="q" type="search" placeholder="Figur, Oper, Komponist, Todesumstand …" autocomplete="off">
@@ -87,7 +97,7 @@
         <button id="tl-reset" class="tool">zurücksetzen</button>
         <button id="tl-random" class="tool">☠ Leiche ziehen</button>
         <button id="tl-sound" class="tool" aria-pressed="false">Ton: aus</button>
-        <span class="tl-readout" id="tl-readout">alle Jahre · 1.221 Fälle</span>
+        <span class="tl-readout" id="tl-readout">alle Jahre · 1.462 Fälle</span>
       </div>
       <div class="timeline" id="timeline" role="slider" tabindex="0"
            aria-label="Jahr bis zu dem Fälle gezeigt werden" aria-valuemin="1600" aria-valuemax="2024" aria-valuenow="2024">
@@ -146,6 +156,24 @@
     </div>
   </section>
 
+  <section id="werke" class="band">
+    <div class="wrap">
+      <div class="band-head">
+        <h2>Die Werke</h2>
+        <p>Jede Oper der Auswahl mit ihren Toten — alphabetisch, nach Komponist oder nach Jahrzehnt. Ein Klick auf die Zeile öffnet den ersten Fall.</p>
+      </div>
+      <div class="works-bar">
+        <div class="seg" id="works-group" role="group" aria-label="Gruppierung der Werke">
+          <button type="button" data-g="composer">nach Komponist</button>
+          <button type="button" data-g="decade">nach Jahrzehnt</button>
+          <button type="button" data-g="alpha" class="on">alphabetisch</button>
+        </div>
+        <span id="works-sub" class="works-sub">—</span>
+      </div>
+      <div id="works" class="works" aria-live="polite"></div>
+    </div>
+  </section>
+
   <section id="register" class="band alt">
     <div class="wrap">
       <div class="band-head">
@@ -183,11 +211,11 @@
              <span id="vg-count">—</span> Fälle sind als <em>vor der Handlung</em> markiert — sie stehen im Register, aber mit Warnschild,
              weil sie für Fragen nach Sterben auf offener Bühne nicht dasselbe Gewicht haben.</p>
           <p><strong>Alter</strong> ist die schwächste Dimension: Nur bei <span id="age-known">9</span> von
-             <span id="age-total">1.221</span> Fällen geben Text oder Libretto etwas her. Der Rest bleibt leer.
+             <span id="age-total">1.462</span> Fällen geben Text oder Libretto etwas her. Der Rest bleibt leer.
              Eine geschätzte Zahl wäre eine erfundene Zahl.</p>
         </div>
         <div class="card">
-          <h3>Drei Schichten, drei Belegniveaus</h3>
+          <h3>Vier Schichten, vier Belegniveaus</h3>
           <p><strong>104 Fälle</strong> wurden einzeln aus Wikipedia-Artikeln geschnitten: Der Belegsatz ist wörtlich,
              er kann nicht erfunden werden.</p>
           <p><strong>130 Werke</strong> stammen aus einer kuratierten Operntod-Liste mit Programmheften und Werkseiten
@@ -198,6 +226,9 @@
              und 5.655 englische Opernartikel wurden nach Todesstellen durchsucht, die Fundstellen von Subagenten
              klassifiziert und jedes Zitat maschinell gegen den Artikeltext geprüft — zeichengenau, sonst fällt der
              Fall raus. Auch hier gilt: kein Fall ohne wörtlichen Belegsatz.</p>
+          <p><strong><span id="ml-cases">—</span> Fälle aus <span id="ml-operas">—</span> weiteren Werken</strong>
+             kommen aus 40 weiteren Sprachversionen (it, fr, es, nl, ru, cs, vi, ar, fa …). 5.525 Werke wurden
+             gesichtet; die Zitate stehen in der Originalsprache und werden genauso zeichengenau geprüft.</p>
         </div>
         <div class="card">
           <h3>Was hier schiefgeht</h3>

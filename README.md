@@ -1,7 +1,7 @@
 # Operntod – interaktiver Explorer
 
 Wer stirbt in der Oper, woran – und wie verschiebt sich das über die Epochen?
-Dieser Explorer zählt namentliche Todesfälle aus 1.034 Opern, filtert und vergleicht
+Dieser Explorer zählt namentliche Todesfälle aus 1.275 Opern, filtert und vergleicht
 sie nach Epoche, Todesart, Geschlecht und Altersgruppe und belegt **jeden Fall
 mit einem Quellensatz**.
 
@@ -9,17 +9,17 @@ mit einem Quellensatz**.
 
 ## Was drin ist
 
-1.221 Todesfälle aus 1.034 Opern von 586 Komponisten (Uraufführungen 1607–2023).
+1.462 Todesfälle aus 1.275 Opern von 720 Komponisten (Uraufführungen 1597–2025).
 
 | Todesart | Fälle |
 |---|---|
-| Mord / Tötung | 565 |
-| Suizid | 213 |
-| Unklar / strittig | 155 |
-| Natürlicher Tod | 113 |
-| Hinrichtung | 76 |
-| Unfall / Katastrophe | 61 |
-| Übernatürlich | 38 |
+| Mord / Tötung | 693 |
+| Suizid | 244 |
+| Unklar / strittig | 197 |
+| Natürlicher Tod | 129 |
+| Hinrichtung | 93 |
+| Unfall / Katastrophe | 66 |
+| Übernatürlich | 40 |
 
 Der Datensatz hat **drei Schichten**:
 
@@ -37,15 +37,21 @@ Der Datensatz hat **drei Schichten**:
    englische Opernartikel wurden nach Todesstellen durchsucht, die Fundstellen
    von Subagenten klassifiziert und jedes Zitat maschinell gegen den Artikeltext
    geprüft. 466 Fälle belegen deutschsprachige Artikel, 521 englischsprachige.
+4. **241 Fälle aus 241 weiteren Werken** stammen aus 40 weiteren
+   Sprachversionen (it, fr, es, pt, nl, ru, cs, sv, ro, sr, sl, vi, ar, fa …).
+   5.525 Werke wurden dort gesichtet, 604 hatten eine belegbare Todesstelle,
+   241 bestanden die Prüfung. Die Zitate stehen in der Originalsprache, die
+   Beschreibung auf Deutsch.
 
 Von den 154 geprüften Wikipedia-Kandidaten der ersten Schicht wurden 50
 verworfen, weil die Quelle den Tod der Figur nicht belegt. In der dritten
 Schicht wurden 581 der 1.568 eingereichten Fälle verworfen (darunter 311
 Nicht-Opern, 106 Artikel ohne Operngenre, 58 Dubletten, 53 Zitate ohne
+Todes-Stichwort), in der vierten 107 von 348 (63 Dubletten, 33 Zitate ohne
 Todes-Stichwort). Diese Verwerfungen sind Teil der Methode, nicht ein
 Schönheitsfehler: lieber weniger Fälle als erfundene Belege.
 
-170 Fälle sind als **vor der Handlung** markiert (Figur stirbt in der
+235 Fälle sind als **vor der Handlung** markiert (Figur stirbt in der
 Vorgeschichte, etwa Gianni Schicchis Buoso Donati oder Orfeos Euridice). Sie
 sind in Tabelle und Filter sichtbar gekennzeichnet, weil sie für Fragen nach
 Todesarten auf offener Bühne nicht dasselbe Gewicht haben.
@@ -60,13 +66,13 @@ Todesarten auf offener Bühne nicht dasselbe Gewicht haben.
   Artikeltexts geprüft; Abweichungen fallen raus.
 - **Altersgruppen** werden nur gesetzt, wenn der Text sie hergibt (z. B.
   „fünfzehn Jahre“ bei Cio-Cio-San, die „alte Gräfin“ in *Pique Dame*).
-  Bei 1.202 von 1.221 Fällen ist das Alter nicht bestimmbar – das steht so in
+  Bei 1.440 von 1.462 Fällen ist das Alter nicht bestimmbar – das steht so in
   der Auswertung, statt eine Zahl zu schätzen.
-- **16 Fälle ohne Geschlechtszuordnung** (Gruppenereignisse wie das Massaker
+- **20 Fälle ohne Geschlechtszuordnung** (Gruppenereignisse wie das Massaker
   der Sizilianischen Vesper oder ein Säugling) werden als „ohne Zuordnung“
   geführt und nicht in die Geschlechteranteile eingerechnet.
 - **Der Korpus ist kuratiert, keine Zufallsstichprobe.** Die Epochen sind
-  ungleich besetzt (Romantik 388, Gegenwart 402, Barock 130, Klassik 70)
+  ungleich besetzt (Romantik 501, Gegenwart 460, Moderne 275, Barock 139, Klassik 87)
   – ein Artefakt der Quellenlage. Epochenvergleiche zeigen Tendenzen innerhalb
   dieses Korpus.
 - **Ein Fall je Werk, höchstens zwei.** Die Volltext-Recherche erfasst pro Oper
@@ -104,13 +110,41 @@ Wikipedia reproduzierbar und werden nicht versioniert; im Repo liegen Roster,
 Skripte, der geprüfte Datensatz (`data/research/cases_research.json`) und die
 Verwurfsliste (`data/research/rejects.json`).
 
+## Wie die vierte Schicht entstand
+
+Nach 880 neuen Werken aus de/en war die dortige Wikipedia erschöpft. Die vierte
+Schicht geht über 40 Sprachversionen:
+
+1. **Roster je Sprache.** Kategorienbaum der Opern-Kategorien in it, fr, es, pt,
+   nl, ru, cs, sv, ro, sr, sl, uk, bg, el, no, is, gl, eu, et, lt, lv, id, vi,
+   ar, fa, ka, az, hy, nn, ca, fi, da, he, hu, ja, ko, tr, zh (BFS, Tiefe 3).
+2. **QID-Abgleich.** Jede Seite wird über ihre Wikidata-ID gegen den bestehenden
+   Korpus geprüft. Dadurch zählt jede Oper genau einmal, auch wenn sie in
+   mehreren Sprachversionen steht.
+3. **Metadaten aus Wikidata.** Uraufführungsjahr (P1191, ersatzweise P571/P577)
+   und Komponist:in (P86). Fehlt das Jahr, wird es aus der Einleitung ergänzt.
+4. **Screening mit sprachspezifischem Todesvokabular** — 30 Regexe von
+   „muore/ucciso“ über „умирает/убит“ bis „یموت/قتل“ und „死ぬ/殺害“.
+5. **Klassifikation und Prüfung** wie in der dritten Schicht: 25 Artikel je
+   Batch, jedes Zitat zeichengenau gegen den Artikeltext, Figur im Zitat
+   (inklusive flektierter Formen), Todes-Stichwort in der Zitatsprache.
+
+Von 5.525 gesichteten Werken blieben 604 mit belegbarer Todesstelle; 348 wurden
+eingereicht, 241 bestanden. Die übrigen scheiterten an fehlendem Operngenre,
+fehlender Todesstelle oder fehlenden Metadaten — nicht an der Prüfung.
+
 ## Was weiter fehlt
 
-Die Wikipedia-Schicht ist mit 880 neuen Werken ausgeschöpft. Für die volle
-Tausend fehlen rund 120 Opern, für die es in de/en Wikipedia keinen Artikel mit
-belegbarer Todesstelle gibt. Der nächste Schritt ist ein anderer Textkorpus:
-Libretti (IMSLP, Wikisource) oder Opernführer-Synopsen. Die Prüfregel bleibt
-dieselbe — kein Fall ohne Belegsatz.
+Der Korpus steht bei 1.275 Opern. Das Ziel „noch 1.000“ ist aus Wikipedia nicht
+erreichbar: Nach 2.633 deutschen, 5.655 englischen und 5.525 anderssprachigen
+Artikeln ist der Bestand mit belegbaren Todesstellen ausgeschöpft. Die
+verbleibenden Kandidaten scheitern an der Quelle, nicht an der Prüfung: 2.491
+Artikel ohne Operngenre im Kopf, 1.775 ohne Todesstelle, rund 900 Opern mit
+Todesstelle, aber ohne Uraufführungsjahr oder Komponist:in in Wikidata.
+
+Der nächste Schritt ist ein anderer Textkorpus: Libretti (IMSLP, Wikisource)
+oder Opernführer-Synopsen mit ausformulierten Inhaltsangaben. Die Prüfregel
+bleibt dieselbe — kein Fall ohne Belegsatz.
 
 ## Aufbau
 
@@ -121,6 +155,9 @@ data/research/roster.json       Kandidaten aus Kategorie:Operntitel
 data/research/en_roster.json    Kandidaten aus Category:Operas
 data/research/cases_research.json  dritte Schicht: geprüfte Fälle mit Zitat
 data/research/rejects.json      Verwurfsliste der dritten Schicht mit Gründen
+data/research/cases_ml.json     vierte Schicht: mehrsprachige Fälle
+data/research/rejects_ml.json   Verwurfsliste der vierten Schicht
+data/research/ml/               Roster, Batches und Auftrag der Sprachschicht
 data/research/INSTRUCTIONS.md   Auftrag an die Subagenten
 scripts/import_csv.py           CSV -> cases_csv.json (Jahr, Geschlecht, Mapping)
 data/manual_evidence.json       je Fall ein Textfragment, aus dem der Belegsatz stammt
@@ -139,6 +176,14 @@ scripts/research_batches2.py    Nachzügler-Batches
 scripts/research_merge.py       Subagenten-Antworten prüfen -> cases_research.json
 scripts/research_rescreen.py    zweiter Screening-Durchgang (breiteres Vokabular)
 scripts/research_rescreen_full.py  Volltext-Screening ohne Handlungsabschnitt
+scripts/research_ml_roster.py   Roster je Sprachversion (17 Sprachen)
+scripts/research_ml_roster2.py  zweite Runde (weitere 23 Sprachen)
+scripts/research_ml_fetch.py    Wikitext je Sprache (Special:Export)
+scripts/research_ml_wd.py       Uraufführungsjahr + Komponist aus Wikidata
+scripts/research_ml_lang.py     Todesvokabular und Genre-Muster je Sprache
+scripts/research_ml_screen.py   Screening + Excerpts der Sprachschicht
+scripts/research_ml_batches.py  Batches der Sprachschicht
+scripts/research_merge_ml.py    Prüfung -> cases_ml.json
 scripts/build_data.py           baut site/data.js + docs/ und gibt den Qualitätsreport aus
 scripts/serve.py                lokaler Server (127.0.0.1:8787)
 site/                           Quelle: index.html, style.css, app.js
