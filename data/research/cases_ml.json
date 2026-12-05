@@ -1098,6 +1098,24 @@
 "evidence2": null
 },
 {
+"id": "ml-Q3265312",
+"opera": "Lucie de Lammermoor",
+"composer": "Gaetano Donizetti",
+"premiere": 1830,
+"figure": "Lucie",
+"sex": "w",
+"cause": "natur",
+"detail": "Stirbt im Wahnsinn; ihr Tod wird Edgard vom Chor gemeldet",
+"age": "?",
+"vorgeschichte": true,
+"certainty": "belegt",
+"source": "https://fr.wikipedia.org/wiki/Lucie_de_Lammermoor",
+"sourceTitle": "Lucie de Lammermoor",
+"sourceKind": "Wikipedia FR (Recherche)",
+"evidence": "Le chœur vient lui apprendre la folie et la mort de Lucie, et qu'elle n'a pas cessé de l'aimer.",
+"evidence2": null
+},
+{
 "id": "ml-Q109242205",
 "opera": "Il corsaro (Pacini)",
 "composer": "Giovanni Pacini",
@@ -1638,6 +1656,24 @@
 "evidence2": null
 },
 {
+"id": "ml-Q114791667",
+"opera": "Dívka ze zálivu",
+"composer": "Léo Delibes",
+"premiere": 1859,
+"figure": "Giuletta",
+"sex": "w",
+"cause": "unfall",
+"detail": "Ist ertrunken; ihr Tod wird der Gräfin per Brief gemeldet",
+"age": "?",
+"vorgeschichte": true,
+"certainty": "belegt",
+"source": "https://cs.wikipedia.org/wiki/D%C3%ADvka_ze_z%C3%A1livu",
+"sourceTitle": "Dívka ze zálivu",
+"sourceKind": "Wikipedia CS (Recherche)",
+"evidence": "Flora přináší hraběnce dopis od guvernantky oznamující, že Giuletta utonula.",
+"evidence2": null
+},
+{
 "id": "ml-Q111201667",
 "opera": "Křeslo mého strýce",
 "composer": "Clara Collinet",
@@ -1944,6 +1980,24 @@
 "evidence2": null
 },
 {
+"id": "ml-Q22712844",
+"opera": "Inés e Bianca",
+"composer": "Marcial del Adalid y Gurréa",
+"premiere": 1878,
+"figure": "Alfonso",
+"sex": "m",
+"cause": "mord",
+"detail": "Wird von Pedro besiegt und getötet",
+"age": "?",
+"vorgeschichte": false,
+"certainty": "belegt",
+"source": "https://es.wikipedia.org/wiki/In%C3%A9s_e_Bianca",
+"sourceTitle": "Inés e Bianca",
+"sourceKind": "Wikipedia ES (Recherche)",
+"evidence": "Alfonso ha sido vencido y murió a manos de Pedro.",
+"evidence2": null
+},
+{
 "id": "ml-Q11722278",
 "opera": "Jarmila (opera)",
 "composer": "Theodor Bradsky",
@@ -1995,6 +2049,24 @@
 "sourceTitle": "Blaník (Fibich)",
 "sourceKind": "Wikipedia CS (Recherche)",
 "evidence": "Při tomto pohledu Domovít umírá.",
+"evidence2": null
+},
+{
+"id": "ml-Q21402929",
+"opera": "Harald der Wiking",
+"composer": "Andreas Hallén",
+"premiere": 1881,
+"figure": "Erik",
+"sex": "m",
+"cause": "mord",
+"detail": "Wird von Harald im Duell getötet",
+"age": "?",
+"vorgeschichte": false,
+"certainty": "belegt",
+"source": "https://it.wikipedia.org/wiki/Harald_der_Wiking",
+"sourceTitle": "Harald der Wiking",
+"sourceKind": "Wikipedia IT (Recherche)",
+"evidence": "Erik, fratello di Siegrun, li scopre e sfida a duello Harald, che lo uccide.",
 "evidence2": null
 },
 {
@@ -2050,6 +2122,24 @@
 "sourceKind": "Wikipedia IT (Recherche)",
 "evidence": "Nell'abitazione di Dàrdano, Dejanice ha nascosto dei gigli avvelenati, e invoca la morte per sé e Dàrdano",
 "evidence2": "Poi mostra ad Admèto il cadavere di Dàrdano e si pugnala a morte."
+},
+{
+"id": "ml-Q49139243",
+"opera": "The Magic Fountain",
+"composer": "Frederick Delius",
+"premiere": 1884,
+"figure": "Watawa",
+"sex": "w",
+"cause": "suizid",
+"detail": "Trinkt trotz Warnung aus der todbringenden Quelle und stirbt",
+"age": "?",
+"vorgeschichte": false,
+"certainty": "belegt",
+"source": "https://sv.wikipedia.org/wiki/The_Magic_Fountain",
+"sourceTitle": "The Magic Fountain",
+"sourceKind": "Wikipedia SV (Recherche)",
+"evidence": "Framme vid källan uppmanar Watawa Solano att inte drick av den. Han förkastar legenden och hon dricker av vattnet varpå hon dör.",
+"evidence2": null
 },
 {
 "id": "ml-Q3817164",
@@ -2970,6 +3060,24 @@
 "evidence2": null
 },
 {
+"id": "ml-Q54975157",
+"opera": "There's a Boat Dat's Leavin' Soon for New York",
+"composer": "George Gershwin",
+"premiere": 1935,
+"figure": "Crown",
+"sex": "m",
+"cause": "mord",
+"detail": "Wird ermordet; die Polizei ermittelt, Porgy wird verhört",
+"age": "?",
+"vorgeschichte": true,
+"certainty": "belegt",
+"source": "https://nl.wikipedia.org/wiki/There's_a_Boat_Dat's_Leavin'_Soon_for_New_York",
+"sourceTitle": "There's a Boat Dat's Leavin' Soon for New York",
+"sourceKind": "Wikipedia NL (Recherche)",
+"evidence": "Crown is vermoord en de politie onderzoekt de zaak.",
+"evidence2": null
+},
+{
 "id": "ml-Q11214818",
 "opera": "Bloud",
 "composer": "Josef Bohuslav Foerster",
@@ -3096,6 +3204,24 @@
 "evidence2": null
 },
 {
+"id": "ml-Q7018858",
+"opera": "דן השומר",
+"composer": "Marc Lavry",
+"premiere": 1945,
+"figure": "ולולה",
+"sex": "m",
+"cause": "mord",
+"detail": "Wird beim Räuberüberfall von einer Kugel getötet",
+"age": "?",
+"vorgeschichte": false,
+"certainty": "belegt",
+"source": "https://he.wikipedia.org/wiki/%D7%93%D7%9F_%D7%94%D7%A9%D7%95%D7%9E%D7%A8",
+"sourceTitle": "דן השומר",
+"sourceKind": "Wikipedia HE (Recherche)",
+"evidence": "כדור פוגע והורג את ולולה.",
+"evidence2": null
+},
+{
 "id": "ml-Q5967475",
 "opera": "La mulata de Córdoba",
 "composer": "José Pablo Moncayo",
@@ -3165,6 +3291,24 @@
 "sourceTitle": "Maryla (Ambros)",
 "sourceKind": "Wikipedia CS (Recherche)",
 "evidence": "Ale tento záměr odsune Ondřej, jenž přináší zprávu o smrti krále Ladislava Pohrobka (arioso Mám novinu, smutnou novinu).",
+"evidence2": null
+},
+{
+"id": "ml-Q12317654",
+"opera": "Härvard Harpolekare",
+"composer": "Kurt Atterberg",
+"premiere": 1954,
+"figure": "Härdis",
+"sex": "w",
+"cause": "mord",
+"detail": "Wird getötet; Härvard muss danach zurück in die unsichere Welt",
+"age": "?",
+"vorgeschichte": false,
+"certainty": "belegt",
+"source": "https://sv.wikipedia.org/wiki/H%C3%A4rvard_Harpolekare",
+"sourceTitle": "Härvard Harpolekare",
+"sourceKind": "Wikipedia SV (Recherche)",
+"evidence": "Härdis dödas och Härvard tvingas åter ut i en osäker värld.",
 "evidence2": null
 },
 {
@@ -3256,6 +3400,24 @@
 "sourceKind": "Wikipedia CS (Recherche)",
 "evidence": "Mylaně hrozí smrtelně nebezpečí, ale ona zůstává pevná; předstupuje před Šybaka ne jako poražená, ale jako vítězící. Šybak ji zastřelí ranou do spánku.",
 "evidence2": null
+},
+{
+"id": "ml-Q48855895",
+"opera": "Izath",
+"composer": "Heitor Villa-Lobos",
+"premiere": 1958,
+"figure": "Izath",
+"sex": "w",
+"cause": "mord",
+"detail": "Wird von der Bande tödlich verwundet und stirbt in Gamarts Armen",
+"age": "?",
+"vorgeschichte": false,
+"certainty": "belegt",
+"source": "https://pt.wikipedia.org/wiki/Izath",
+"sourceTitle": "Izath",
+"sourceKind": "Wikipedia PT (Recherche)",
+"evidence": "Surge Gamart à procura de Enith; Izath clama por ele e morre em seus braços.",
+"evidence2": "Makian, emocionado, pede a sua filha Enith que socorra Izath, mortalmente ferida, não conseguindo, entretanto, demovê-la do ódio pela rival."
 },
 {
 "id": "ml-Q15059547",
@@ -3582,6 +3744,24 @@
 "evidence2": null
 },
 {
+"id": "ml-Q15885464",
+"opera": "Dorian Gray (opera)",
+"composer": "Hans Kox",
+"premiere": 1974,
+"figure": "Dorian Gray",
+"sex": "m",
+"cause": "uebernatuerlich",
+"detail": "Sticht auf sein Porträt ein; der Stich trifft ihn selbst, Messer im Herzen",
+"age": "?",
+"vorgeschichte": false,
+"certainty": "belegt",
+"source": "https://nl.wikipedia.org/wiki/Dorian_Gray_(opera)",
+"sourceTitle": "Dorian Gray (opera)",
+"sourceKind": "Wikipedia NL (Recherche)",
+"evidence": "Uiteindelijk wil hij het portret vernietigen en gaat het met een mes te lijf. Het portret krijgt zijn oorspronkelijke schoonheid weer terug, en Dorian ligt, verouderd en afzichtelijk om aan te zien, dood op de grond met een mes in zijn hart.",
+"evidence2": null
+},
+{
 "id": "ml-Q2928871",
 "opera": "Reigi õpetaja",
 "composer": "Eduard Tubin",
@@ -3654,6 +3834,24 @@
 "evidence2": null
 },
 {
+"id": "ml-Q110270664",
+"opera": "Píseň neumírá s Máriem",
+"composer": "Jiří Štěpánek",
+"premiere": 1985,
+"figure": "Mário",
+"sex": "m",
+"cause": "mord",
+"detail": "Wird bei der versuchten Gefängnisbefreiung von einer Polizeikugel getötet",
+"age": "?",
+"vorgeschichte": false,
+"certainty": "belegt",
+"source": "https://cs.wikipedia.org/wiki/P%C3%ADse%C5%88_neum%C3%ADr%C3%A1_s_M%C3%A1riem",
+"sourceTitle": "Píseň neumírá s Máriem",
+"sourceKind": "Wikipedia CS (Recherche)",
+"evidence": "Ale pokus se nezdaří a Mário – stejně jako v příběhu – i ve skutečnosti umírá, zasažen kulkou z policejního samopalu.",
+"evidence2": null
+},
+{
 "id": "ml-Q111133844",
 "opera": "Dorianův osud",
 "composer": "Karmella Zepkolenko",
@@ -3688,6 +3886,24 @@
 "sourceKind": "Wikipedia CS (Recherche)",
 "evidence": "Nakonec Sisinnius nařídí jednomu z vojáků, aby proklál Hirenu šípem. Hirena si na toto zacházení stěžuje, ale pak umírá s vírou, že ji čeká mučednický věnec, zatímco Sisinnius skončí v pekle.",
 "evidence2": null
+},
+{
+"id": "ml-Q25433649",
+"opera": "Gaudí (Guinjoan)",
+"composer": "Joan Guinjoan",
+"premiere": 1992,
+"figure": "Antoni Gaudí",
+"sex": "m",
+"cause": "unfall",
+"detail": "Stirbt am Ende an den Folgen des Überfahrens durch eine Straßenbahn",
+"age": "?",
+"vorgeschichte": false,
+"certainty": "belegt",
+"source": "https://es.wikipedia.org/wiki/Gaud%C3%AD_(Guinjoan)",
+"sourceTitle": "Gaudí (Guinjoan)",
+"sourceKind": "Wikipedia ES (Recherche)",
+"evidence": "Un golpe seco anuncia, al final, el accidente que costó la vida a Antoni Gaudí.",
+"evidence2": "año en que Gaudí murió atropellado por un tranvía–,"
 },
 {
 "id": "ml-Q3764343",
@@ -3957,6 +4173,24 @@
 "sourceTitle": "Легенда за тракийското съкровище",
 "sourceKind": "Wikipedia BG (Recherche)",
 "evidence": "Герои в операта са тракиецът Севт, загинал в битка, и жена му Лесескепра, обречена бъде изпратена след него на онзи свят, жреци и ваятелят.",
+"evidence2": null
+},
+{
+"id": "ml-Q64980307",
+"opera": "Charlotte: Tříbarevná hra se zpěvy",
+"composer": "Aleš Březina",
+"premiere": 2019,
+"figure": "Franciska",
+"sex": "w",
+"cause": "suizid",
+"detail": "Charlottes Mutter tötet sich selbst; dem Kind wird Grippe vorgelogen",
+"age": "?",
+"vorgeschichte": false,
+"certainty": "belegt",
+"source": "https://cs.wikipedia.org/wiki/Charlotte%3A_T%C5%99%C3%ADbarevn%C3%A1_hra_se_zp%C4%9Bvy",
+"sourceTitle": "Charlotte: Tříbarevná hra se zpěvy",
+"sourceKind": "Wikipedia CS (Recherche)",
+"evidence": "Charlottina matka Franciska spáchala sebevraždu, ale Charlottě, které je nyní 9 let řekli, že matka zemřela „na chřipku“.",
 "evidence2": null
 },
 {
