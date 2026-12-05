@@ -87,8 +87,13 @@ def main():
                 rej.append({"id": cid, "reason": "kein Artikeltext"})
                 continue
             if norm(quote) not in body:
-                rej.append({"id": cid, "reason": "Zitat nicht woertlich"})
-                continue
+                # gleiche QID, andere Sprachversion: gegen den Auszugstext prüfen
+                alt = norm(it.get("text", ""))
+                if norm(quote) in alt:
+                    body = alt
+                else:
+                    rej.append({"id": cid, "reason": "Zitat nicht woertlich"})
+                    continue
             hay = fold(quote + " " + (quote2 or ""))
             hit = fold(figure) in hay
             if not hit:
