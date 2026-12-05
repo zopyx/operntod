@@ -104,8 +104,12 @@
     const gbox = $("#f-genre");
     if (gbox) {
       gbox.innerHTML = "";
-      GENRES.forEach((g) => gbox.appendChild(mark(g.label, cg[g.key] || 0, null,
-        state.genres.has(g.key), () => { toggle(state.genres, g.key); render(); })));
+      GENRES.forEach((g) => {
+        const n = cg[g.key] || 0;
+        if (!n && g.key !== "oper") return;
+        gbox.appendChild(mark(g.label, n, null, state.genres.has(g.key),
+          () => { toggle(state.genres, g.key); render(); }));
+      });
     }
 
     const cc = counts("cause");
